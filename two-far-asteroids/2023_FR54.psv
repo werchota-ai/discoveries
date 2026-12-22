@@ -1,0 +1,99 @@
+# version=2022
+# observatory
+! mpcCode F51
+! name Pan-STARRS 1, Haleakala
+# submitter
+! name M. Werchota
+! institution werchota.ai
+# measurers
+! name M. Werchota
+# telescope
+! name Pan-STARRS1
+! design Reflector
+! aperture 1.8
+! detector CCD
+# software
+! astrometry native PS1 DR2 detection-table positions
+# comment
+! line Pan-STARRS1 warp images and PS1 DR2 detections from STScI MAST.
+! line obsTime: PS1 start (TAI) plus half the exposure, converted to UTC.
+! line Measured with AI assistance (Claude, Anthropic); candidate archival positions.
+! line PS1 headers name no observer; observers block left out pending SARC advice.
+provID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|remarks
+2023 FR54|CCD|F51|2010-01-10T11:04:01.095Z|146.8361940|+19.2829151|0.15|0.15|PS1_DR2|22.57|0.21|Pr|PS1_DR2|PS1 DR2 detectID 110546116460001494, imageID 12115946; S/N 5.3
+2023 FR54|CCD|F51|2010-01-10T11:15:26.972Z|146.8359953|+19.2829393|0.15|0.15|PS1_DR2|22.51|0.21|Pr|PS1_DR2|PS1 DR2 detectID 110546909460001862, imageID 12116846; S/N 5.3
+# observatory
+! mpcCode W84
+! name Cerro Tololo-DECam
+# submitter
+! name M. Werchota
+! institution werchota.ai
+# measurers
+! name M. Werchota
+# telescope
+! name Blanco 4-m DECam
+! design Reflector
+! aperture 4.0
+! detector CCD
+# software
+! astrometry single-image Gaussian fit; quadratic Gaia DR3 fit over the full CCD
+# comment
+! line DECam images from the NOIRLab Astro Data Archive (LS DR9 instcal).
+! line obsTime: header OPENSHUT plus EXPTIME/2 (UTC); shutter sweep about 1 s, not modelled.
+! line Measured with AI assistance (Claude, Anthropic); candidate archival positions.
+! line Headers of 512262 and 512263 give the observer only as DJJ; observers left out pending SARC.
+provID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|remarks
+2023 FR54|CCD|W84|2016-01-17T06:06:13.042Z|153.5172394|+15.6251494|0.10|0.10|Gaia3|||||DECam expnum 512262 CCD S11 (NOIRLab instcal, LS DR9), r, 43 s; S/N 9.4; Gaia DR3 95 stars; DECaLS, NOIRLab prop 2014B-0404
+2023 FR54|CCD|W84|2016-01-17T06:07:46.222Z|153.5172026|+15.6252147|0.15|0.15|Gaia3|||||DECam expnum 512263 CCD S11 (NOIRLab instcal, LS DR9), g, 84 s; S/N 4.9; Gaia DR3 89 stars; DECaLS, NOIRLab prop 2014B-0404
+# observatory
+! mpcCode W84
+! name Cerro Tololo-DECam
+# submitter
+! name M. Werchota
+! institution werchota.ai
+# observers
+! name M. Landriau
+! name A. Prakash
+# measurers
+! name M. Werchota
+# telescope
+! name Blanco 4-m DECam
+! design Reflector
+! aperture 4.0
+! detector CCD
+# software
+! astrometry single-image Gaussian fit; quadratic Gaia DR3 fit over the full CCD
+# comment
+! line DECam images from the NOIRLab Astro Data Archive (LS DR9 instcal).
+! line obsTime: header OPENSHUT plus EXPTIME/2 (UTC); shutter sweep about 1 s, not modelled.
+! line Measured with AI assistance (Claude, Anthropic); candidate archival positions.
+! line 2018 archive headers say WCSCAL Failed; positions use our own full-CCD Gaia DR3 fit.
+provID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|remarks
+2023 FR54|CCD|W84|2018-03-17T02:59:36.034Z|154.6438599|+14.7257202|0.10|0.10|Gaia3|||||DECam expnum 731103 CCD N24 (NOIRLab instcal, LS DR9), r, 71 s; S/N 8.9; Gaia DR3 75 stars; DECaLS, NOIRLab prop 2014B-0404
+2023 FR54|CCD|W84|2018-03-17T03:02:14.345Z|154.6437443|+14.7257018|0.10|0.10|Gaia3|||||DECam expnum 731104 CCD N24 (NOIRLab instcal, LS DR9), g, 186 s; S/N 8.1; Gaia DR3 70 stars; DECaLS, NOIRLab prop 2014B-0404
+# observatory
+! mpcCode T14
+! name Canada-France-Hawaii Telescope, Maunakea
+# submitter
+! name M. Werchota
+! institution werchota.ai
+# observers
+! name C. Crowder
+# measurers
+! name M. Werchota
+# telescope
+! name CFHT MegaCam
+! design Reflector
+! aperture 3.6
+! detector CCD
+# software
+! astrometry background subtraction; single-image Gaussian fit; quadratic Gaia DR3 fit per CCD
+# comment
+! line CFHT MegaCam images from CADC.
+! line obsTime: mean of header SHUTOPEN and SHUTCLOS (UTC); shutter sweep not modelled.
+! line Measured with AI assistance (Claude, Anthropic); candidate archival positions.
+provID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|remarks
+2023 FR54|CCD|T14|2019-03-03T07:49:52.664Z|155.9993028|+14.0011562|0.06|0.06|Gaia3|||||CFHT MegaCam 2376625p ext 10, 19AF18, r, 290 s; S/N 17.5
+2023 FR54|CCD|T14|2019-03-03T08:00:56.923Z|155.9991482|+14.0012110|0.06|0.06|Gaia3|||||CFHT MegaCam 2376627p ext 12, 19AF18, r, 290 s; S/N 24.8
+2023 FR54|CCD|T14|2019-03-03T08:29:28.889Z|155.9987722|+14.0013376|0.06|0.06|Gaia3|||||CFHT MegaCam 2376632p ext 10, 19AF18, i, 210 s; S/N 19.7
+2023 FR54|CCD|T14|2019-03-03T08:37:52.741Z|155.9986486|+14.0013984|0.06|0.06|Gaia3|||||CFHT MegaCam 2376634p ext 12, 19AF18, i, 210 s; S/N 19.3

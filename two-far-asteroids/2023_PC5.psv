@@ -1,0 +1,30 @@
+# version=2022
+# observatory
+! mpcCode T14
+! name Canada-France-Hawaii Telescope, Maunakea
+# submitter
+! name M. Werchota
+! institution werchota.ai
+# observers
+! name L. Wells
+# measurers
+! name M. Werchota
+# telescope
+! name CFHT MegaCam
+! design Reflector
+! aperture 3.6
+! detector CCD
+# software
+! astrometry Gaia DR3 polynomial WCS per CCD; Bramich kernel difference imaging; PSF fit
+# comment
+! line CFHT MegaCam images from CADC.
+! line obsTime: mean of header SHUTOPEN and SHUTCLOS (UTC); shutter sweep not modelled.
+! line Measured with AI assistance (Claude, Anthropic); candidate archival positions.
+provID|mode|stn|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|rmsMag|band|photCat|remarks
+2023 PC5|CCD|T14|2019-06-01T12:19:01.041Z|289.8724045|-19.7845299|0.10|0.10|Gaia3|22.81||Pr|PS1_DR2|CFHT MegaCam 2423234p ext 21 (CCD20), 19AD94, gri.MP9605, 309 s; S/N 20.1-23.0; mag in gri.MP9605 tied to PS1 DR2 r with a g-i colour term
+2023 PC5|CCD|T14|2019-06-01T13:37:03.127Z|289.8713375|-19.7846619|0.10|0.10|Gaia3|22.66||Pr|PS1_DR2|CFHT MegaCam 2423261p ext 21 (CCD20), 19AD94, gri.MP9605, 1067 s; S/N 22.7-23.3; mag in gri.MP9605 tied to PS1 DR2 r with a g-i colour term
+2023 PC5|CCD|T14|2019-06-02T11:53:34.790Z|289.8533638|-19.7870341|0.10|0.10|Gaia3|22.64||Pr|PS1_DR2|CFHT MegaCam 2423451p ext 21 (CCD20), 19AD94, gri.MP9605, 722 s; S/N 21.3-22.4; mag in gri.MP9605 tied to PS1 DR2 r with a g-i colour term
+2023 PC5|CCD|T14|2019-06-02T12:55:12.611Z|289.8525179|-19.7871469|0.10|0.10|Gaia3|22.68||Pr|PS1_DR2|CFHT MegaCam 2423468p ext 21 (CCD20), 19AD94, gri.MP9605, 572 s; S/N 22.6-27.3; mag in gri.MP9605 tied to PS1 DR2 r with a g-i colour term
+2023 PC5|CCD|T14|2019-06-02T13:40:48.773Z|289.8518828|-19.7872293|0.10|0.10|Gaia3|22.57||Pr|PS1_DR2|CFHT MegaCam 2423478p ext 21 (CCD20), 19AD94, gri.MP9605, 30 s; S/N 15.0-15.6; mag in gri.MP9605 tied to PS1 DR2 r with a g-i colour term
+2023 PC5|CCD|T14|2019-06-02T13:42:00.929Z|289.8518701|-19.7872299|0.10|0.10|Gaia3|22.67||Pr|PS1_DR2|CFHT MegaCam 2423479p ext 21 (CCD20), 19AD94, gri.MP9605, 30 s; S/N 12.8-12.9; mag in gri.MP9605 tied to PS1 DR2 r with a g-i colour term
+2023 PC5|CCD|T14|2019-06-02T13:45:28.755Z|289.8518103|-19.7872401|0.10|0.10|Gaia3|22.68||Pr|PS1_DR2|CFHT MegaCam 2423480p ext 21 (CCD20), 19AD94, gri.MP9605, 300 s; S/N 28.2-30.9; mag in gri.MP9605 tied to PS1 DR2 r with a g-i colour term

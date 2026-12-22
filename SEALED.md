@@ -1,0 +1,13 @@
+# Sealed claims
+
+These finds are not published yet, because we are still checking them. Each line is the SHA-256 fingerprint of one unpublished file. When we publish the file, anyone can compute the fingerprint and see that it existed on this date.
+
+| Date | Subject | SHA-256 |
+|---|---|---|
+| 22 Dec 2026 | wartime provenance leads, checked for novelty on 22 Dec 2026 | `13497538e139b0bf86e3ed98e20bf874650c90567def0810ebc0592148a2a454` |
+| 22 Dec 2026 | wartime provenance leads, checked for novelty on 22 Dec 2026 | `bf3408aa9a17964f3d69bb4aa516512f7431e564174cc162d710335d0eee4089` |
+| 22 Dec 2026 | wartime provenance leads, checked for novelty on 22 Dec 2026 | `942e284adc61d44774aae33783e936370d944e72381d921dd22c69fcf0b83c28` |
+| 22 Dec 2026 | mirrored photos, full case file | `1ea6175062e74295eb3d9df6364dfc904e5b225941a7199d6bcfc691e24f6cf3` |
+| 22 Dec 2026 | cipher solution records | `f602d391b95993436bed250ab7ed32abe1e6c094358831804f030931d0990243` |
+| 22 Dec 2026 | cipher solution records | `0910ea03f337193201bddfedfa2a8aae0281eb6ddf40e5d980c00e803cf1c0ae` |
+| 22 Dec 2026 | cipher solution records | `116d423d3d034ed4e0a0c6f630a2aea9d7c2abd3eaf027b73be52026b2cf1e34` |
