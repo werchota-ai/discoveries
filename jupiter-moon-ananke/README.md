@@ -1,6 +1,6 @@
 # Two asteroids in the official catalogue are probably one known moon of Jupiter
 
-**Status: Candidate.** Not yet reported to the Minor Planet Center.
+**Status: Candidate.** Reported to the Minor Planet Center on 22 December 2026, no decision yet.
 
 2023 RU186 and 2023 TC214 are listed as two asteroids. All 43 of their recorded positions lie on the path of Ananke, a moon of Jupiter known since 1951. If this is right, two asteroids that do not exist can be removed, and 43 good positions go back to a known moon. We think this is our strongest space case.
 

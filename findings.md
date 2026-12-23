@@ -16,7 +16,7 @@ Author: Malcolm Werchota, werchota.ai, Bregenz, Austria (malcolm@werchota.ai). S
 | Find | Status | Outside contact | Full proof |
 |---|---|---|---|
 | Jupiter’s lost moon appears in three later sightings that nobody had named | Candidate | Reported to the Minor Planet Center on 22 December 2026, no answer yet | https://portal.werchota.ai/space-finds/lost-moon.html |
-| Two asteroids in the official catalogue are probably one known moon of Jupiter | Candidate | Not yet reported to the Minor Planet Center | https://portal.werchota.ai/space-finds/hidden-moon.html |
+| Two asteroids in the official catalogue are probably one known moon of Jupiter | Candidate | Reported to the Minor Planet Center on 22 December 2026, no decision yet | https://portal.werchota.ai/space-finds/hidden-moon.html |
 | Two asteroids beyond Neptune may have been photographed years before they were found | Candidate | We asked the Minor Planet Center about 2023 FR54 on 14 December 2026, no answer yet | https://portal.werchota.ai/space-finds/asteroids.html |
 | 82 faint asteroids in public telescope pictures that match nothing on record | Candidate | Not yet reported to the Minor Planet Center, which must first accept us as a submitter | https://github.com/werchota-ai/discoveries/tree/main/faint-asteroids-2025 |
 | 2,800 groups of unidentified sightings that each fit one asteroid orbit | Candidate | Not sent to the Minor Planet Center | https://github.com/werchota-ai/discoveries/tree/main/unlinked-asteroid-sightings |
@@ -66,7 +66,7 @@ The 2010 data alone prefer an orbit about 3 expected errors away. Our own new me
 
 ### Two asteroids in the official catalogue are probably one known moon of Jupiter
 
-- Status: **Candidate**. Not yet reported to the Minor Planet Center.
+- Status: **Candidate**. Reported to the Minor Planet Center on 22 December 2026, no decision yet.
 - Identifiers: 2023 RU186 (18 positions), 2023 TC214 (25 positions), both station I41 (Zwicky Transient Facility); Jupiter XII Ananke
 - Full proof: https://portal.werchota.ai/space-finds/hidden-moon.html
 - Data: [All 43 positions compared with Ananke](https://portal.werchota.ai/space-finds/data/ananke_43_positions.csv)
