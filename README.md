@@ -9,6 +9,8 @@ Our AI research harness searches public archives: old newspapers, telescope cata
 | [Jupiter’s lost moon appears in three later sightings that nobody had named](jupiter-lost-moon/) | Candidate |
 | [Two asteroids in the official catalogue are probably one known moon of Jupiter](jupiter-moon-ananke/) | Candidate |
 | [Two asteroids beyond Neptune may have been photographed years before they were found](two-far-asteroids/) | Candidate |
+| [82 faint asteroids in public telescope pictures that match nothing on record](faint-asteroids-2025/) | Candidate |
+| [2,800 groups of unidentified sightings that each fit one asteroid orbit](unlinked-asteroid-sightings/) | Candidate |
 | [A painting at the Met appears to be one the Nazis seized in Vienna in 1938](met-brest-1773/) | Candidate |
 | [Six more museum paintings very probably have a missing wartime chapter](wartime-paintings/) | Candidate |
 | [Vienna 1870: “Meine theuerste Hermine!” Twelve ads, written in numbers](cipher-ads-vienna-1870/) | Passed our sealed test |

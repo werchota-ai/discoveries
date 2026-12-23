@@ -1,6 +1,6 @@
 # What AI found in public archives
 
-Author: Malcolm Werchota, werchota.ai, Bregenz, Austria (malcolm@werchota.ai). Status: 22 December 2026. Website: https://portal.werchota.ai/discoveries/
+Author: Malcolm Werchota, werchota.ai, Bregenz, Austria (malcolm@werchota.ai). Status: 23 December 2026. Website: https://portal.werchota.ai/discoveries/
 
 ## How to read this file
 
@@ -18,6 +18,8 @@ Author: Malcolm Werchota, werchota.ai, Bregenz, Austria (malcolm@werchota.ai). S
 | Jupiter’s lost moon appears in three later sightings that nobody had named | Candidate | Reported to the Minor Planet Center on 22 December 2026, no answer yet | https://portal.werchota.ai/space-finds/lost-moon.html |
 | Two asteroids in the official catalogue are probably one known moon of Jupiter | Candidate | Not yet reported to the Minor Planet Center | https://portal.werchota.ai/space-finds/hidden-moon.html |
 | Two asteroids beyond Neptune may have been photographed years before they were found | Candidate | We asked the Minor Planet Center about 2023 FR54 on 14 December 2026, no answer yet | https://portal.werchota.ai/space-finds/asteroids.html |
+| 82 faint asteroids in public telescope pictures that match nothing on record | Candidate | Not yet reported to the Minor Planet Center, which must first accept us as a submitter | https://github.com/werchota-ai/discoveries/tree/main/faint-asteroids-2025 |
+| 2,800 groups of unidentified sightings that each fit one asteroid orbit | Candidate | Not sent to the Minor Planet Center | https://github.com/werchota-ai/discoveries/tree/main/unlinked-asteroid-sightings |
 | A painting at the Met appears to be one the Nazis seized in Vienna in 1938 | Candidate | We wrote to the museum on 21 December 2026, no answer yet | https://portal.werchota.ai/brest-1773/ |
 | Six more museum paintings very probably have a missing wartime chapter | Candidate | Not yet sent to the museums | https://portal.werchota.ai/wartime-paintings/ |
 | Vienna 1870: “Meine theuerste Hermine!” Twelve ads, written in numbers | Passed our sealed test | Reported by Der Standard on 19 December 2026. No specialist has checked the full reading | https://portal.werchota.ai/wien-1870/ |
@@ -116,6 +118,55 @@ Faint dots sit in the right places: for 2023 FR54 in 2010, 2016, 2018 and 2019, 
 **What is weak or open**
 
 The 2010 pair of 2023 FR54 is faint, about 5.3 times the noise, and weaker in our own pictures. In the second photo there is only 1.9 times the noise at the predicted spot. Without this pair, the record starts in 2016 and is 10.2 years long. We held back photos from nights with a single picture, because one picture cannot show motion, and one photo of 2023 PC5 where a star is in the way.
+
+### 82 faint asteroids in public telescope pictures that match nothing on record
+
+**Status:** Candidate. Not yet reported to the Minor Planet Center, which must first accept us as a submitter.
+
+In about one square degree of public pictures from November 2025 we found 186 moving objects. 82 of them match no catalogued asteroid and no filed sighting we could check. They are faint, ordinary main-belt asteroids, about magnitude 24. None comes near the Earth.
+
+**What we found**
+
+- 82 candidates, magnitude r 23.3 to 24.5, between 2.2 and 3.7 times the Earth's distance from the Sun
+- 57 of them were also found on a fourth night, ten days earlier, near the place the other three nights predicted
+- Pictures: Dark Energy Camera on the 4-metre Blanco telescope in Chile, taken for a study of distant galaxies
+
+**Tests**
+
+- The matching rule was sealed before the full search
+- 52 of 59 known asteroids in the pictures came back without the search being told about them
+- Fake asteroids planted in the pictures came back in 76 to 81% of cases down to magnitude 23.5, and in about half the cases near 24
+- Seven control searches on scrambled data gave no false object
+
+**Weak points:** No independent team has checked this. The orbits rest on 3 to 13 days, so they are preliminary. 25 of the 82 have three nights only. Reports that are still waiting at the Minor Planet Center are invisible to us, so somebody may already have sent some of these. The method is not new: D. Goyal, among others, published similar finds first (https://zenodo.org/records/24278963).
+
+**Identifiers:** DECam, station W84, November 2025. Field and programme are in the sealed files
+
+**Details and data:** https://github.com/werchota-ai/discoveries/tree/main/faint-asteroids-2025
+
+### 2,800 groups of unidentified sightings that each fit one asteroid orbit
+
+**Status:** Candidate. Not sent to the Minor Planet Center.
+
+The Minor Planet Center keeps a public file of sightings that nobody could match to an asteroid. We searched it for sightings that belong together. 2,800 groups each fit one orbit and match no known object we could find. The full list is here for anyone to check or use.
+
+**What we found**
+
+- 272 groups with four or more nights in one season, 2,528 with exactly three
+- 48 of them were also seen in other years
+- 30 more groups are left out, because other people had already published or sent them, or the Minor Planet Center had already identified them
+
+**Tests**
+
+- 3,736 of 4,026 known asteroids hidden in the file came back (92.8%), and no group mixed two objects
+- False skies gave no false group with four or more nights, and between 0.4 and 4 per search with three nights
+- While we worked, the Minor Planet Center itself linked 21 other groups that we had also found. All 21 agreed with ours, and they are not in this list
+
+**Weak points:** This is routine work that others do every day, and we claim neither priority nor discovery credit: under the rules that belongs to the observatories that took the pictures. About 1 in 20 groups may be a known asteroid with a poor orbit (our estimate). Groups with three nights are weaker. We did not look at the pictures. The official file changes every day, so check against the newest copy before use.
+
+**Identifiers:** Isolated Tracklet File (ITF) of the Minor Planet Center; search on the copy of 23 December 2026, 02:27 GMT; all listed sightings still in the copy of 23 December 2026, 03:27 GMT
+
+**Details and data:** https://github.com/werchota-ai/discoveries/tree/main/unlinked-asteroid-sightings
 
 ## Paintings: wartime photographs that match museum pictures
 
