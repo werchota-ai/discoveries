@@ -1,4 +1,6 @@
-# 82 faint asteroids in public telescope pictures that match nothing on record
+# 80 faint asteroids in public telescope pictures that match nothing on record
+
+> **Correction, 23 December 2026:** first published as 82. A wider check against poorly known catalogued asteroids tied two of them to existing data: one is an already catalogued asteroid with a poorly known orbit, one belongs to sightings already in the Minor Planet Center's file of unlinked observations. 80 candidates remain. The text and numbers below describe the first count, and the sealed list is unchanged.
 
 **Status: Candidate.** Not yet reported to the Minor Planet Center, which must first accept us as a submitter.
 
