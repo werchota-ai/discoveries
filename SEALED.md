@@ -13,3 +13,9 @@ These finds are not published yet, because we are still checking them or have no
 | 22 Dec 2026 | cipher solution records | `116d423d3d034ed4e0a0c6f630a2aea9d7c2abd3eaf027b73be52026b2cf1e34` |
 | 23 Dec 2026 | 82 faint asteroid candidates: field, positions and orbits as text | `45ba5fa6ad7f56d073feb10a8b174967c40d28808d143db8934b89064aa6ab0e` |
 | 23 Dec 2026 | 82 faint asteroid candidates: field, positions and orbits as data | `71a07a689cc4faa1f97e971373be268654e02553386eb3cb4a97202d6b92eba4` |
+
+## Asteroid matches, 24 December 2026
+
+[SEALED_asteroid_matches_2026-12-24.txt](SEALED_asteroid_matches_2026-12-24.txt) holds one fingerprint for each of 7,407 asteroid matches that are ready but not reported to the Minor Planet Center yet: 259 lost asteroids, 724 asteroids with two names, 2,239 groups without a name and 4,185 well-known asteroids. All of them are candidates.
+
+When we report a match, we open its line on the [open list](https://portal.werchota.ai/asteroid-list/). Anyone can then compute the fingerprint and compare it with this file. The file is a copy from the day of sealing and will not be changed.
