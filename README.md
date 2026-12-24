@@ -60,6 +60,17 @@ Each find also keeps its older status:
 - **Solved earlier by someone else:** somebody was first, and we name them.
 - **Early lead:** not a finished find.
 
+## How we work
+
+1. **We write down what we expect before we look.** Where we can, we seal the rule first, so we can't bend it later.
+2. **We hide something from ourselves.** In the cipher finds, for example, one message is kept back, and the key has to read it.
+3. **A second checker tries to prove us wrong.** Often that is another AI model or a separate program.
+4. **We search for earlier work.** If somebody was first, we say so and name them.
+5. **Only outsiders can confirm a find.** That may be the Minor Planet Center, a museum or a specialist. Until then it stays a candidate.
+6. **We show what didn't work,** in [findings.md](findings.md) and under Corrections below.
+
+The dated news, the open corrections and the clear labels were inspired by [Brandon Lang's collection](https://github.com/yoitsblang/discoveries). Have a look at that work too.
+
 ## News
 
 <!-- news -->
