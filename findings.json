@@ -2,17 +2,158 @@
  "title": "What AI found in public archives",
  "author": "Malcolm Werchota, werchota.ai",
  "contact": "malcolm@werchota.ai",
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "url": "https://portal.werchota.ai/discoveries/",
+ "licence": "CC BY 4.0 for our own texts and data",
+ "certainty_meaning": {
+  "Solid": "The find holds in two separate ways, for example a sealed test and an independent repeat.",
+  "Likely": "Our own checks passed, but one independent proof is missing.",
+  "Early lead": "It fits, but there is too little to call it a find.",
+  "Known before us": "Somebody was first, and we name them.",
+  "Confirmed": "Someone outside our team has checked it and agrees. No find is here yet."
+ },
  "status_meaning": {
   "Candidate": "only our own checks, no outside confirmation",
-  "Passed our sealed test": "the key also opened data locked away before solving; no outside confirmation of the reading"
+  "Passed our sealed test": "the key also opened data locked away before solving; no outside confirmation of the reading",
+  "Solved earlier by someone else": "somebody was first, and we name them",
+  "Early lead": "it fits, but there is too little to call it a find"
+ },
+ "topics": {
+  "space": "Space",
+  "art": "Paintings",
+  "ads": "Ciphers",
+  "data": "Old data"
  },
  "finds": [
   {
+   "id": "open-asteroid-list",
+   "group": "space",
+   "folder": "lost-asteroids-open-list",
+   "title": "Open list: 142 lost asteroids and comets may have turned up again",
+   "plain": "Known asteroids that were lost seem to appear among nameless sightings from other years.",
+   "certainty": "Likely",
+   "certainty_reason": "Every line has its own result. 41 of the 142 have not passed our stricter test so far.",
+   "found": "2026-12-24",
+   "status": "Candidate",
+   "status_detail": "Reported to the Minor Planet Center. 6 are now in its data, and we don’t know whether that came from our report",
+   "summary": "Telescopes see many asteroids for only a few weeks and then lose them. When a nameless sighting from another year fits the path of a lost one, we report the match to the Minor Planet Center, the world’s register of asteroids, and list it. The list keeps changing, so it lives on our website and this folder explains its files. The numbers here are from 24 December 2026, 19:35 CET.",
+   "facts": [
+    "142 matches are on the list, 3 of them comets. We have reported 143, and 1 is held back",
+    "6 of them are now in the Center’s data",
+    "Typically 7 years passed without a sighting. The longest silence lasted 22 years"
+   ],
+   "tests": [
+    "One orbit must fit the old and the new sightings",
+    "Each new night is hidden in turn, and the others must still point to it",
+    "The new sightings are moved to 100 wrong places in the sky. A match passes if at most 1 of them fits too",
+    "Our public program rejected the one match we had made wrong on purpose"
+   ],
+   "weak_points": "We reported the matches before the stricter test was done, and 41 of the 142 have not passed it so far. Not proven isn’t the same as wrong: often the new nights are too few or too close together to rule out chance. A match brings no discovery credit, because the asteroid keeps its name and its discoverer. Others search the same public data, and so does the Center itself. The Center decides.",
+   "identifiers": "Names of all asteroids and comets are in the list; Isolated Tracklet File of the Minor Planet Center",
+   "proof": "https://portal.werchota.ai/asteroid-list/",
+   "data": [
+    {
+     "name": "The list as a table (CSV)",
+     "url": "https://portal.werchota.ai/asteroid-list/matches.csv"
+    },
+    {
+     "name": "Everything, with all sightings (JSON)",
+     "url": "https://portal.werchota.ai/asteroid-list/matches.json"
+    },
+    {
+     "name": "The checking program (Python)",
+     "url": "https://portal.werchota.ai/asteroid-list/check_match.py"
+    }
+   ],
+   "check": [
+    "Download [check_match.py](https://portal.werchota.ai/asteroid-list/check_match.py). You need Python 3.10 or newer and `pip install numpy scipy jplephem`.",
+    "Test one match: `python check_match.py \"2020 XW24\"`. The first run downloads 32 MB of planet positions from NASA/JPL.",
+    "Test a wrong match on purpose: `python check_match.py \"2020 XW24\" --swap \"2016 AS287\"`. It must be rejected.",
+    "The program gets the known sightings from the Minor Planet Center, not from us. With `--leftovers itf.txt.gz` it also compares our copy of the new ones with the [official file](https://www.minorplanetcenter.net/iau/ITF/itf.txt.gz).",
+    "A borderline match may pass here and still be “not proven” on the list. The list keeps the stricter answer."
+   ]
+  },
+  {
+   "id": "faint-asteroids-2025",
+   "group": "space",
+   "folder": "faint-asteroids-2025",
+   "title": "80 faint asteroids in public telescope pictures that match nothing on record",
+   "plain": "Moving dots in public pictures from November 2025 that fit no asteroid we could look up.",
+   "certainty": "Likely",
+   "certainty_reason": "Our own control tests passed, but no independent team has looked.",
+   "found": "2026-12-23",
+   "status": "Candidate",
+   "status_detail": "Not yet reported to the Minor Planet Center, which must first accept us as a submitter",
+   "summary": "In about one square degree of public pictures from November 2025 we found 186 moving objects. 80 of them match no catalogued asteroid and no filed sighting we could check. They are faint, ordinary main-belt asteroids, about magnitude 24. None comes near the Earth.",
+   "facts": [
+    "80 candidates remain of the 82 in our first count, after a wider check tied two to existing data",
+    "First count of 82: magnitude r 23.3 to 24.5, between 2.2 and 3.7 times the Earth’s distance from the Sun",
+    "First count of 82: 57 were also found on a fourth night, ten days earlier, near the place the other three nights predicted",
+    "Pictures: Dark Energy Camera on the 4-metre Blanco telescope in Chile"
+   ],
+   "tests": [
+    "The matching rule was sealed before the full search",
+    "52 of 59 known asteroids in the pictures came back without the search being told about them",
+    "Artificial asteroids planted in the pictures came back in 76 to 81% of cases down to magnitude 23.5, and in about half the cases near 24",
+    "Seven control searches on scrambled data gave no false object"
+   ],
+   "weak_points": "No independent team has checked this. The orbits rest on 3 to 13 days, so they are preliminary. 25 of the first 82 have three nights only. Reports that are still waiting at the Minor Planet Center are invisible to us, so somebody may already have sent some of these. The method is not new: D. Goyal, among others, published similar finds first (https://zenodo.org/records/24278963).",
+   "identifiers": "DECam, station W84, November 2025. Field and programme are in the sealed files",
+   "proof": "https://github.com/werchota-ai/discoveries/tree/main/faint-asteroids-2025",
+   "data": [],
+   "check": [
+    "Today you can check only one thing: that our list existed on 23 December 2026. Its fingerprints are in [SEALED.md](../SEALED.md).",
+    "When we publish the files, compute their SHA-256 and compare.",
+    "Then look up the objects at the Minor Planet Center and tell us which ones were already known."
+   ]
+  },
+  {
+   "id": "unlinked-sightings",
+   "group": "space",
+   "folder": "unlinked-asteroid-sightings",
+   "title": "2,800 groups of unidentified sightings that each fit one asteroid orbit",
+   "plain": "Leftover sightings from several nights that seem to belong together, listed for anyone to use.",
+   "certainty": "Likely",
+   "certainty_reason": "Our tests passed for the list as a whole. About 1 in 20 groups may still be a known asteroid.",
+   "found": "2026-12-23",
+   "status": "Candidate",
+   "status_detail": "Not sent to the Minor Planet Center",
+   "summary": "The Minor Planet Center keeps a public file of sightings that nobody could match to an asteroid. We searched it for sightings that belong together. 2,800 groups each fit one orbit and match no known object we could find. The full list is here for anyone to check or use.",
+   "facts": [
+    "272 groups with four or more nights in one season, 2,528 with exactly three",
+    "48 of them were also seen in other years",
+    "30 more groups are left out, because other people had already published or sent them, or the Minor Planet Center had already identified them"
+   ],
+   "tests": [
+    "3,736 of 4,026 known asteroids hidden in the file came back (92.8%), and no group mixed two objects",
+    "False skies gave no false group with four or more nights, and between 0.4 and 4 per search with three nights",
+    "While we worked, the Minor Planet Center itself linked 21 other groups that we had also found. All 21 agreed with ours, and they are not in this list"
+   ],
+   "weak_points": "This is routine work that others do every day, and we claim neither priority nor discovery credit: under the rules that belongs to the observatories that took the pictures. About 1 in 20 groups may be a known asteroid with a poor orbit (our estimate). Groups with three nights are weaker. We did not look at the pictures. The official file changes every day, so check against the newest copy before use.",
+   "identifiers": "Isolated Tracklet File (ITF) of the Minor Planet Center; search on the copy of 23 December 2026, 02:27 GMT; all listed sightings still in the copy of 23 December 2026, 03:27 GMT",
+   "proof": "https://github.com/werchota-ai/discoveries/tree/main/unlinked-asteroid-sightings",
+   "data": [
+    {
+     "name": "All 2,800 groups with sighting names and preliminary orbits (CSV)",
+     "file": "candidates.csv",
+     "url": "https://github.com/werchota-ai/discoveries/blob/main/unlinked-asteroid-sightings/candidates.csv"
+    }
+   ],
+   "check": [
+    "Pick a group from [candidates.csv](candidates.csv) and find its sightings by name in the [official file](https://www.minorplanetcenter.net/iau/ITF/itf.txt.gz) (123 MB).",
+    "Fit one orbit. The misfit should be close to `rms_arcsec`.",
+    "Check first whether the sightings are still in the file. If not, somebody has already matched them."
+   ]
+  },
+  {
    "id": "lost-moon",
    "group": "space",
+   "folder": "jupiter-lost-moon",
    "title": "Jupiter’s lost moon appears in three later sightings that nobody had named",
+   "plain": "Three nameless sightings from 2018, 2024 and 2026 fit a small moon that was lost after 2010.",
+   "certainty": "Likely",
+   "certainty_reason": "A second program gave the same orbit, but it knew which trails to test, and the 2010 data alone lean another way.",
+   "found": "2026-12-22",
    "status": "Candidate",
    "status_detail": "Reported to the Minor Planet Center on 22 December 2026, no answer yet",
    "summary": "S/2010 J 6 is a moon of Jupiter, roughly 3 kilometres wide. It was photographed for seven weeks in autumn 2010. That was too short to predict its path, so it was lost. We searched the public file of 8.9 million unidentified sightings. Three unnamed trails, from 2018, 2024 and 2026, fit the orbit of this moon.",
@@ -33,24 +174,70 @@
    "data": [
     {
      "name": "Residuals of all 36 measurements",
+     "file": "s2010j6_residuals.txt",
      "url": "https://portal.werchota.ai/space-finds/data/s2010j6_residuals.txt"
     },
     {
      "name": "Photo measurements",
+     "file": "s2010j6_photos.csv",
      "url": "https://portal.werchota.ai/space-finds/data/s2010j6_photos.csv"
     },
     {
      "name": "Residuals of the 2010 positions measured again",
+     "file": "s2010j6_2010_remeasured.csv",
      "url": "https://portal.werchota.ai/space-finds/data/s2010j6_2010_remeasured.csv"
     }
+   ],
+   "check": [
+    "Find the three trails je0342a, j2c107a and j1167c8 in the Minor Planet Center’s [public file of leftover sightings](https://www.minorplanetcenter.net/iau/ITF/itf.txt.gz) (123 MB).",
+    "Fit one orbit around Jupiter through them and the 2010 measurements of S/2010 J 6. Compare your misses with [s2010j6_residuals.txt](s2010j6_residuals.txt).",
+    "Hide one year and predict it from the others.",
+    "The photos of May 2018 are public. Our measurements are in [s2010j6_photos.csv](s2010j6_photos.csv)."
+   ]
+  },
+  {
+   "id": "saturn-moons",
+   "group": "space",
+   "folder": "saturn-three-moons",
+   "title": "Three small moons of Saturn may be in files from 2004 to 2007",
+   "plain": "Unnamed trails fit three moons, 12 to 19 years before their first official sightings.",
+   "certainty": "Early lead",
+   "certainty_reason": "The trails fit well, but there are few of them, and we could not see the photos.",
+   "found": "2026-12-22",
+   "status": "Early lead",
+   "status_detail": "Not a finished find",
+   "summary": "The public file of leftover sightings holds dots that were recorded on Maunakea in Hawaii between 2004 and 2007. Some of them fit three small moons of Saturn that were only announced later. The trails are 12 to 19 years older than the first official sightings.",
+   "facts": [
+    "S/2023 S 22: 3 nights in the winter of 2004/05, miss 0.30 arcseconds. The official path is off by 4,900 to 5,600 arcseconds, so a real match would help most here",
+    "S/2019 S 32: 5 nights from 2004 to 2007, miss 0.40 arcseconds. The best supported of the three",
+    "S/2019 S 39: 2 nights in 2006 and 2007, miss 0.25 arcseconds"
+   ],
+   "tests": [
+    "The same sealed rule as for Jupiter’s lost moon: position, speed, direction and brightness must fit on at least two nights, and one orbit must fit everything within 1.5 arcseconds",
+    "The file holds 5,844 one-night trails near Saturn. 215 control runs on better-known moons gave no false pair, and 100 extra time shifts for S/2023 S 22 gave none either",
+    "Each trail was compared with the published measurements of all 393 irregular moons"
+   ],
+   "weak_points": "There are few nights, and S/2023 S 22 rests on a single season. The original photos sit in an archive that needs an account, so we have not seen them. Specialists may already have these: in 2025 a team led by Edward Ashton wrote that many of Saturn’s new moons were matched to pictures from 2004 to 2007, without listing which. We found four more matches (S/2019 S 6, S 7, S 12 and S 24) that may already be known, and we do not count them.",
+   "identifiers": "S/2023 S 22; S/2019 S 32; S/2019 S 39; Isolated Tracklet File of the Minor Planet Center, copy of 22 December 2026",
+   "proof": "https://portal.werchota.ai/space-finds/saturn.html",
+   "data": [],
+   "check": [
+    "Ask [NASA/JPL Horizons](https://ssd.jpl.nasa.gov/horizons/) where the three moons were between 2004 and 2007, seen from Maunakea.",
+    "Look for unnamed trails near these places in the [public file of leftover sightings](https://www.minorplanetcenter.net/iau/ITF/itf.txt.gz) (123 MB).",
+    "If you have access to the original photos, look at the dots. That would settle more than any calculation."
    ]
   },
   {
    "id": "ananke",
    "group": "space",
+   "folder": "jupiter-moon-ananke",
    "title": "Two asteroids in the official catalogue are probably one known moon of Jupiter",
+   "plain": "Two entries in the asteroid register seem to be one moon of Jupiter that has been known since 1951.",
+   "certainty": "Solid",
+   "certainty_reason": "Two separate calculations, from NASA/JPL and from IMCCE in France, put all 43 positions on Ananke. The Minor Planet Center has not decided yet.",
+   "found": "2026-12-21",
    "status": "Candidate",
-   "status_detail": "Not yet reported to the Minor Planet Center",
+   "status_detail": "Reported to the Minor Planet Center on 22 December 2026, no decision yet",
    "summary": "2023 RU186 and 2023 TC214 are listed as two asteroids. All 43 of their recorded positions lie on the path of Ananke, a moon of Jupiter known since 1951. If this is right, two asteroids that do not exist can be removed, and 43 good positions go back to a known moon. We think this is our strongest space case.",
    "facts": [
     "43 of 43 positions match Ananke, typically within 0.12 arcseconds",
@@ -68,14 +255,26 @@
    "data": [
     {
      "name": "All 43 positions compared with Ananke",
+     "file": "ananke_43_positions.csv",
      "url": "https://portal.werchota.ai/space-finds/data/ananke_43_positions.csv"
     }
+   ],
+   "check": [
+    "Take the 43 filed positions from [ananke_43_positions.csv](ananke_43_positions.csv), or look up 2023 RU186 and 2023 TC214 at the Minor Planet Center.",
+    "Ask [NASA/JPL Horizons](https://ssd.jpl.nasa.gov/horizons/) where Ananke was, seen from station I41, at each time.",
+    "Subtract. Our differences are in the last columns of the file, so you can compare line by line.",
+    "Then shift the times by one hour. The match should break."
    ]
   },
   {
    "id": "far-asteroids",
    "group": "space",
+   "folder": "two-far-asteroids",
    "title": "Two asteroids beyond Neptune may have been photographed years before they were found",
+   "plain": "Old archive photos seem to show two distant asteroids years before they were discovered.",
+   "certainty": "Likely",
+   "certainty_reason": "One orbit fits old and new positions, and a second AI model measured the photos again. The faint 2010 pair is the weak spot.",
+   "found": "2026-12-14",
    "status": "Candidate",
    "status_detail": "We asked the Minor Planet Center about 2023 FR54 on 14 December 2026, no answer yet",
    "summary": "2023 FR54 and 2023 PC5 were both found in 2023. We calculated where they should have been in older archive photos, and looked. Faint dots sit in the right places: for 2023 FR54 in 2010, 2016, 2018 and 2019, for 2023 PC5 in 2019. Older sightings make the predicted path much sharper.",
@@ -95,92 +294,119 @@
    "data": [
     {
      "name": "2023 FR54 measurements (ADES)",
+     "file": "2023_FR54.psv",
      "url": "https://portal.werchota.ai/space-finds/data/2023_FR54.psv"
     },
     {
      "name": "2023 PC5 measurements (ADES)",
+     "file": "2023_PC5.psv",
      "url": "https://portal.werchota.ai/space-finds/data/2023_PC5.psv"
     }
+   ],
+   "check": [
+    "Take the positions from [2023_FR54.psv](2023_FR54.psv) and [2023_PC5.psv](2023_PC5.psv). The format is ADES, which the Minor Planet Center uses.",
+    "Fit one orbit through them and the known sightings from the Minor Planet Center.",
+    "Leave out one night at a time and see whether the others still point to it.",
+    "Test the 2010 pair of 2023 FR54 separately. It is the weakest part."
    ]
   },
   {
-   "id": "faint-asteroids-2025",
-   "group": "space",
-   "title": "82 faint asteroids in public telescope pictures that match nothing on record",
+   "id": "museum-gaps",
+   "group": "art",
+   "folder": "museum-gaps",
+   "title": "Old catalogues seem to add to, or correct, the records of 14 museum paintings",
+   "plain": "Old auction catalogues and files seem to add or correct something for 14 paintings in eight museums.",
+   "certainty": "Likely",
+   "certainty_reason": "The photographs agree, but nobody has looked at the backs of the paintings, and one case rests on words only.",
+   "found": "2026-12-23",
    "status": "Candidate",
-   "status_detail": "Not yet reported to the Minor Planet Center, which must first accept us as a submitter",
-   "summary": "In about one square degree of public pictures from November 2025 we found 186 moving objects. 82 of them match no catalogued asteroid and no filed sighting we could check. They are faint, ordinary main-belt asteroids, about magnitude 24. None comes near the Earth.",
+   "status_detail": "No museum has confirmed it",
+   "summary": "Museums write down where a painting has been. Often some years are missing. We compared old auction catalogues and files with the pictures and records of museums. For 14 paintings in eight museums an old source seems to add something or correct something. A sale in the years 1933 to 1945 proves nothing by itself, but it shows where to look.",
    "facts": [
-    "82 candidates, magnitude r 23.3 to 24.5, between 2.2 and 3.7 times the Earth's distance from the Sun",
-    "57 of them were also found on a fourth night, ten days earlier, near the place the other three nights predicted",
-    "Pictures: Dark Energy Camera on the 4-metre Blanco telescope in Chile, taken for a study of distant galaxies"
+    "Stuttgart: a Monet, “acquired 1952” on the museum’s page, was very probably lot 189 in Berlin in January 1943. 907 points agree, more than for any other pair here",
+    "Minneapolis: a landscape by Roos seems to be on Vienna file card AR 743, from the collection of Alphonse Rothschild, released on 16 October 1947. The museum’s old catalogues already print “Rothschild, Frankfurt”, so part of this was known",
+    "Minneapolis: a Hamburg catalogue plate of 1940 seems to show another version of the Backhuysen, not the museum’s canvas",
+    "Amsterdam: “The Raising of Lazarus” was probably offered in Vienna on 3 October 1944 as an early work by Rembrandt",
+    "Chicago: a hunting scene by Paul Bril was very probably offered in Stuttgart in May 1943 under another painter’s name",
+    "Zürich and Berlin: two pairs of paintings very probably stood next to each other in auctions of 1938 and 1933",
+    "Cleveland: in a photograph of 1919, part of a Courbet looks dark where there are grass and rocks today",
+    "Two public databases, one German and one French, seem to have crossed some of their entries"
    ],
    "tests": [
-    "The matching rule was sealed before the full search",
-    "52 of 59 known asteroids in the pictures came back without the search being told about them",
-    "Fake asteroids planted in the pictures came back in 76 to 81% of cases down to magnitude 23.5, and in about half the cases near 24",
-    "Seven control searches on scrambled data gave no false object"
+    "Up to 0.30% of the picture width counts as the same canvas, 0.80% or more as another version, and anything between stays open",
+    "The largest search compared 33,575 catalogue pictures with about 42,300 museum paintings",
+    "17 known cases were planned as a control. Nine could not be tested, and the other eight all came back, three of them only after we repaired a mistake in our program",
+    "14 matches could not be right, because the museum already owned the work before the sale. None passed all the tests",
+    "The rules were locked before we looked at the results. Once we had to change them afterwards, and we noted it"
    ],
-   "weak_points": "No independent team has checked this. The orbits rest on 3 to 13 days, so they are preliminary. 25 of the 82 have three nights only. Reports that are still waiting at the Minor Planet Center are invisible to us, so somebody may already have sent some of these. The method is not new: D. Goyal, among others, published similar finds first (https://zenodo.org/records/24278963).",
-   "identifiers": "DECam, station W84, November 2025. Field and programme are in the sealed files",
-   "proof": "https://github.com/werchota-ai/discoveries/tree/main/faint-asteroids-2025",
-   "data": []
-  },
-  {
-   "id": "unlinked-sightings",
-   "group": "space",
-   "title": "2,800 groups of unidentified sightings that each fit one asteroid orbit",
-   "status": "Candidate",
-   "status_detail": "Not sent to the Minor Planet Center",
-   "summary": "The Minor Planet Center keeps a public file of sightings that nobody could match to an asteroid. We searched it for sightings that belong together. 2,800 groups each fit one orbit and match no known object we could find. The full list is here for anyone to check or use.",
-   "facts": [
-    "272 groups with four or more nights in one season, 2,528 with exactly three",
-    "48 of them were also seen in other years",
-    "30 more groups are left out, because other people had already published or sent them, or the Minor Planet Center had already identified them"
-   ],
-   "tests": [
-    "3,736 of 4,026 known asteroids hidden in the file came back (92.8%), and no group mixed two objects",
-    "False skies gave no false group with four or more nights, and between 0.4 and 4 per search with three nights",
-    "While we worked, the Minor Planet Center itself linked 21 other groups that we had also found. All 21 agreed with ours, and they are not in this list"
-   ],
-   "weak_points": "This is routine work that others do every day, and we claim neither priority nor discovery credit: under the rules that belongs to the observatories that took the pictures. About 1 in 20 groups may be a known asteroid with a poor orbit (our estimate). Groups with three nights are weaker. We did not look at the pictures. The official file changes every day, so check against the newest copy before use.",
-   "identifiers": "Isolated Tracklet File (ITF) of the Minor Planet Center; search on the copy of 23 December 2026, 02:27 GMT; all listed sightings still in the copy of 23 December 2026, 03:27 GMT",
-   "proof": "https://github.com/werchota-ai/discoveries/tree/main/unlinked-asteroid-sightings",
+   "weak_points": "We compared photographs, not paintings. A very exact copy can pass our test: in a trial it happened with 3 of 38 known pairs of twins. The Roos has 3 of 12 testable cracks that do not fit. One bird is missing on the old plate of the Chicago picture. A long feather on the old plate of the Amsterdam panel cannot be seen today. The Bern case has no photograph. For the Courbet there are three simple explanations: later painting, cleaning, or a retouched photograph. Several standard books were not available to us. We make no claim about who owns a painting, and the museums may know more in their files.",
+   "identifiers": "Inventory numbers, sales and lots are in the table; database entries LI001956, LI002487, LI001616, LI001617, LI000262, LI004000 (Linz database) and MNR 571, MNR 681 (French state list)",
+   "proof": "https://portal.werchota.ai/museum-gaps/",
    "data": [
     {
-     "name": "All 2,800 groups with sighting names and preliminary orbits (CSV)",
-     "url": "https://github.com/werchota-ai/discoveries/blob/main/unlinked-asteroid-sightings/candidates.csv"
+     "name": "All 14 works with sale, lot, points and link (CSV)",
+     "file": "museum-gaps.csv",
+     "url": "https://portal.werchota.ai/museum-gaps/data/museum-gaps.csv"
     }
+   ],
+   "check": [
+    "Open a link in the last column of the table. It leads to the old catalogue page.",
+    "Open the museum’s page for the inventory number and compare the pictures. Small things are best: a leaf, a rock, a crack.",
+    "Look for what does not fit. We list the bird, the feather and the light patch because they speak against us."
    ]
   },
   {
-   "id": "brest",
+   "id": "vienna-museums",
    "group": "art",
-   "title": "A painting at the Met appears to be one the Nazis seized in Vienna in 1938",
+   "folder": "vienna-museums",
+   "title": "Twelve works in three Vienna museums are probably in auction catalogues of 1939 to 1944",
+   "plain": "Old catalogue photos give an auction and a lot number for works whose past is not clear.",
+   "certainty": "Likely",
+   "certainty_reason": "The pictures agree, but no museum has confirmed it, and two works needed a separate judgement.",
+   "found": "2026-12-23",
    "status": "Candidate",
-   "status_detail": "We wrote to the museum on 21 December 2026, no answer yet",
-   "summary": "“The Outer Harbor of Brest” by Henri Joseph van Blarenberghe, 1773, belongs to the Metropolitan Museum of Art in New York. Its catalogue says it was bought in Brest in the 1920s. A photograph taken in Vienna about 1938 shows the same harbour, from the seized collection of Alphonse Rothschild. The cracks in the old paint match like a fingerprint. If it is one canvas, the two histories cannot both be right.",
+   "status_detail": "No museum has confirmed it",
+   "summary": "For some works in three Vienna museums it is not clear who owned them before. The years that matter are 1938 to 1945. An old sale is a clue. We compared old catalogue photos with the museums’ photos. Twelve works are very probably in catalogues from 1939 to 1944. For each we now know the auction and the lot number. A thirteenth, by Pettenkofen, comes from an earlier search.",
    "facts": [
-    "12 cracks were traced separately in both photographs",
-    "1,580 matching points between the two pictures",
-    "Both records describe a harbour by van Blarenberghe, signed 1773, about 74 × 107 cm",
-    "Wartime records: Rothschild inventory AR 734, Linz database LI006479, Munich card 9209, released in Austria in 1947"
+    "Nine works are in the Wien Museum, two in the Kunsthistorisches Museum and one in the MAK, plus the Pettenkofen in the Wien Museum",
+    "For eleven pictures the calculation and the eye agree. For two of them, the Janscha and the Fertbauer, the printed size does not quite fit",
+    "The ivory group and the tapestry fail our numerical rule for flat pictures, and we judge them in another way",
+    "The works came from a list of 1,580 with an unresolved status in Austria’s public art database, plus works whose heirs are being sought"
    ],
    "tests": [
-    "We laid the New York cracks on the Vienna photo at the true position and at 98 wrong ones. Eleven of twelve fit best at the true position, and the long vertical crack came third",
-    "Each step in the painting’s history is labelled as document, museum’s claim, our analysis, our assumption or open"
+    "21,950 photos from 469 catalogues were compared",
+    "The rule asks for 12 matching points, a scatter of at most 0.10% of the picture width, at least 30 test patches, three marks the eye can find again, and sizes that fit",
+    "Eleven known pairs were run as a control, eight of them documented independently. All eleven came back",
+    "600 works that were in US museums before 1933 could not match. In the main run none reached 12 points. In an extra run one reached 16 but clearly failed the second test",
+    "There was one false alarm, two prints from the same copper plate. None of the works here is a print"
    ],
-   "weak_points": "No conservator has compared the two. A second version of the picture has to be ruled out. We have not seen the document that names who received the painting in 1947, and a possible dealer record from 1949 is not verified. What happened between 1947 and 1959 is not documented. The painter’s catalogue raisonné and the museum’s own file have not been read. We make no claim about who owns the painting.",
-   "identifiers": "The Metropolitan Museum of Art 1978.493; Rothschild AR 734; Linz LI006479; Munich CCP 9209; Vienna file Zl. 6240/47",
-   "proof": "https://portal.werchota.ai/brest-1773/",
-   "data": []
+   "weak_points": "A sale in these years does not prove that a work was taken from someone. We do not know who owned the works before, or whether anyone was forced to sell. For most of them we do not know whether they sold at the auction. For the Bison, “April 1941, Dorotheum” was already in print, and for the Kupfer the auction house. A tapestry can be woven twice: five known second weavings looked clearly different in the test, but we could not test two pieces from one workshop. We say nothing about who owns a work today, and the museums may know more than they publish.",
+   "identifiers": "Inventory numbers, sales and lots are in the table",
+   "proof": "https://portal.werchota.ai/vienna-museums/",
+   "data": [
+    {
+     "name": "All 13 works with sale, lot, sizes, points and links (CSV)",
+     "file": "vienna-museums.csv",
+     "url": "https://portal.werchota.ai/vienna-museums/data/vienna-museums.csv"
+    }
+   ],
+   "check": [
+    "Open [vienna-museums.csv](vienna-museums.csv). Each line links the catalogue text, the catalogue plate, the museum’s page where there is one, and the entry in the public art database.",
+    "Compare the plate with the museum’s photo, then the two sizes.",
+    "If you know one of these works from another sale or collection, please write to the museum, and to us."
+   ]
   },
   {
    "id": "wartime-paintings",
    "group": "art",
+   "folder": "wartime-paintings",
    "title": "Six more museum paintings very probably have a missing wartime chapter",
+   "plain": "Six works in New York, Montreal and Stockholm match photos of art that Nazi officials took or bought.",
+   "certainty": "Likely",
+   "certainty_reason": "Two different picture tests agree, but no museum or specialist has checked it.",
+   "found": "2026-12-22",
    "status": "Candidate",
-   "status_detail": "Not yet sent to the museums",
+   "status_detail": "No museum has confirmed it",
    "summary": "Nazi officials photographed the art they took or bought. We let the pictures search, without names or titles, and compared them with paintings in museums today. Six canvases and panels in New York, Montreal and Stockholm match. Their published histories, as far as we could read them, do not mention this.",
    "facts": [
     "The Met, “Nuns at Work” (1982.60.13): bought by the dealer Hildebrand Gurlitt in France in 1943 for Hitler’s planned Linz museum",
@@ -197,12 +423,359 @@
    "weak_points": "No museum, conservator or provenance specialist has checked these. The records show that all six went back to France after the war. Nothing here says who owns a painting today, or that a museum did something wrong. The Montreal “Christ” is 118.8 cm high today, but 113 cm in the wartime record. The Met’s text for “Nuns at Work” has changed since June 2026, and we have not read the new version.",
    "identifiers": "Linz 3112 / Munich 19457 (probably also MNR 325, our assumption); ERR R 341 and R 340; Linz 1625 / Munich 11668; ERR R 860; ERR M.W. 11 / Munich 5978",
    "proof": "https://portal.werchota.ai/wartime-paintings/",
-   "data": []
+   "data": [],
+   "check": [
+    "Open the [full page](https://portal.werchota.ai/wartime-paintings/) and compare the pairs of pictures.",
+    "Look up the wartime numbers listed under “Data” and compare size, painter and subject with the museum’s own page.",
+    "Look for differences in the brushwork. A good copy shares the composition, but not every stroke."
+   ]
+  },
+  {
+   "id": "mirrored-photos",
+   "group": "art",
+   "folder": "mirrored-museum-photos",
+   "title": "Ten museum paintings whose photo is the wrong way round",
+   "plain": "Ten public photos of paintings are mirror images, most likely a slip when they were scanned.",
+   "certainty": "Solid",
+   "certainty_reason": "Each of the ten rests on two signs: a picture test, and a signature, a ship’s name or other photos that agree.",
+   "found": "2026-12-22",
+   "status": "Candidate",
+   "status_detail": "The owners of the photos have not confirmed it yet",
+   "summary": "We compared public photos of about 10,900 paintings. For ten paintings, one photo is a mirror image of the painting. A mirrored photo is a slip in the scanning room. It says nothing bad about the painting or its history. “New” means that we found no published note about it.",
+   "facts": [
+    "Ten paintings, listed in the table with the sign that proves each one",
+    "Eight of the ten photos come from one place, the photo library of the Dutch Cultural Heritage Agency (RCE)",
+    "In our test, about 1 in 42 of its photos on Wikimedia Commons had a mirrored file, against about 1 in 850 for all paintings"
+   ],
+   "tests": [
+    "The proof is a painter’s signature or a ship’s name that reads correctly only in the other photo, or two other photos that agree against the odd one",
+    "A picture test counts matching points twice, once mirrored and once as published. The table gives both counts"
+   ],
+   "weak_points": "Eight more paintings look mirrored too, but a strict second proof is missing, so they are not in this table. Some museum pages could not be opened. “Seen online” describes 22 December 2026.",
+   "identifiers": "Inventory numbers and NK numbers are in the table",
+   "proof": "https://github.com/werchota-ai/discoveries/tree/main/mirrored-museum-photos",
+   "data": [],
+   "check": [
+    "Open the photo named in the table and look for the signature or the ship’s name.",
+    "Flip the photo. If the letters now read correctly, it was published the wrong way round.",
+    "For numbers 6 and 7, the mirrored and the correct photos stand side by side on the official Dutch portal."
+   ]
+  },
+  {
+   "id": "brest",
+   "group": "art",
+   "folder": "met-brest-1773",
+   "title": "A painting at the Met appears to be one the Nazis seized in Vienna in 1938",
+   "plain": "The cracks in the paint match a photograph taken in Vienna about 1938.",
+   "certainty": "Likely",
+   "certainty_reason": "The cracks and the old records point to the same painting, but no conservator has compared the two, and a second version is not ruled out.",
+   "found": "2026-12-21",
+   "status": "Candidate",
+   "status_detail": "We wrote to the museum on 21 December 2026. No outside specialist has confirmed it",
+   "summary": "“The Outer Harbor of Brest” by Henri Joseph van Blarenberghe, 1773, belongs to the Metropolitan Museum of Art in New York. Its catalogue says it was bought in Brest in the 1920s. A photograph taken in Vienna about 1938 shows the same harbour, from the seized collection of Alphonse Rothschild. The cracks in the old paint match like a fingerprint. If it is one canvas, the two histories cannot both be right.",
+   "facts": [
+    "12 cracks were traced separately in both photographs",
+    "1,580 matching points between the two pictures",
+    "Both records describe a harbour by van Blarenberghe, signed 1773, about 74 × 107 cm",
+    "Wartime records: Rothschild inventory AR 734, Linz database LI006479, Munich card 9209, released in Austria in 1947"
+   ],
+   "tests": [
+    "We laid the New York cracks on the Vienna photo at the true position and at 98 wrong ones. Eleven of twelve fit best at the true position, and the long vertical crack came third",
+    "Each step in the painting’s history is labelled as document, museum’s claim, our analysis, our assumption or open"
+   ],
+   "weak_points": "No conservator has compared the two. A second version of the picture has to be ruled out. We have not seen the document that names who received the painting in 1947, and a possible dealer record from 1949 is not verified. What happened between 1947 and 1959 is not documented. The painter’s catalogue raisonné and the museum’s own file have not been read. We make no claim about who owns the painting.",
+   "identifiers": "The Metropolitan Museum of Art 1978.493; Rothschild AR 734; Linz LI006479; Munich CCP 9209; Vienna file Zl. 6240/47",
+   "proof": "https://portal.werchota.ai/brest-1773/",
+   "data": [],
+   "check": [
+    "Open the [full page](https://portal.werchota.ai/brest-1773/) and lay the two photographs over each other.",
+    "Trace the cracks yourself in one photo, then look for them in the other.",
+    "Compare the entries: the museum’s 1978.493, Rothschild AR 734, and LI006479 in the Linz database.",
+    "The best test is not open to us: a look at the back of the painting."
+   ]
+  },
+  {
+   "id": "sacramento-1894",
+   "group": "ads",
+   "folder": "cipher-ads-sacramento-1894",
+   "title": "Sacramento 1894 to 1896: thirteen secret ads that seem to be love messages",
+   "plain": "One secret alphabet turns thirteen newspaper ads into love messages.",
+   "certainty": "Solid",
+   "certainty_reason": "A locked ad opened letter by letter, and a second program with another word list found the same alphabet. No outside expert has checked it.",
+   "found": "2026-12-23",
+   "status": "Passed our sealed test",
+   "status_detail": "A candidate reading. No specialist has checked it",
+   "summary": "In the 1890s people put short private notes in newspapers. Thirteen of these notes in The Record-Union of Sacramento, California, were written in a secret alphabet. Swap each letter for another one, always in the same way, and they turn into English: “Maybe busy, but come or write. Love and kisses.” We do not know who wrote them, and we are not looking.",
+   "facts": [
+    "7 May 1894 to 24 March 1896, thirteen ads in fifteen printings, 563 letters",
+    "One swap alphabet works for all thirteen. They set up meetings, ask for letters, say goodbye and at last talk about rings",
+    "Of 132 printed words, 24 are marked: 19 with repaired letters, four pieces joined to two words, and one left open"
+   ],
+   "tests": [
+    "The ad of 21 August 1895 was locked away. The alphabet from the others read all 37 letters: “Saturday sure at twelve or before have rings”",
+    "The best of 200,000 random alphabets fits 12 of these 37 letters",
+    "The ad of 3 September 1895 was found after the alphabet was fixed. All 36 letters read without a repair",
+    "A second program with its own copy of the ads and another word list ended in the same alphabet in 51 of 60 random starts"
+   ],
+   "weak_points": "All readings of the page pictures were made by AI models, and a person should check them. The two letters “sp” in the first ad stay open. “Changte” may be “chance” or “change”, and “giver” is read as “river”. The ad of 11 January 1895 needs five repairs and is the least certain. That one pair is behind all ads is an assumption. We found no earlier solution, but we could not search every archive.",
+   "identifiers": "The Record-Union (Sacramento, Calif.), LCCN sn82015104, Library of Congress, Chronicling America",
+   "proof": "https://portal.werchota.ai/sacramento-1894/",
+   "data": [
+    {
+     "name": "Method and controls",
+     "file": "METHOD.md",
+     "url": "https://portal.werchota.ai/sacramento-1894/assets/data/METHOD.md"
+    },
+    {
+     "name": "All thirteen ads with date, page, reading and link (CSV)",
+     "file": "ads.csv",
+     "url": "https://portal.werchota.ai/sacramento-1894/assets/data/ads.csv"
+    },
+    {
+     "name": "All 563 letters with their reading (CSV)",
+     "file": "letters.csv",
+     "url": "https://portal.werchota.ai/sacramento-1894/assets/data/letters.csv"
+    },
+    {
+     "name": "The alphabet (CSV)",
+     "file": "key.csv",
+     "url": "https://portal.werchota.ai/sacramento-1894/assets/data/key.csv"
+    },
+    {
+     "name": "Our copy of the ads, the input for the program (TSV)",
+     "file": "transcript.tsv",
+     "url": "https://portal.werchota.ai/sacramento-1894/assets/data/transcript.tsv"
+    },
+    {
+     "name": "The solving program (Python)",
+     "file": "solve.py",
+     "url": "https://portal.werchota.ai/sacramento-1894/assets/data/solve.py"
+    },
+    {
+     "name": "The output of the program (JSON)",
+     "file": "solution.json",
+     "url": "https://portal.werchota.ai/sacramento-1894/assets/data/solution.json"
+    }
+   ],
+   "check": [
+    "Install Python with `pip install numpy wordfreq`, go into this folder and run `python solve.py 60`. It takes about ten seconds and finds the alphabet again.",
+    "For a test without a computer, take the alphabet in [key.csv](key.csv) and read one ad from [ads.csv](ads.csv) by hand. Each line links the newspaper page.",
+    "Check our copy of the letters against the scans. That is where an error is most likely."
+   ]
+  },
+  {
+   "id": "france-1893",
+   "group": "ads",
+   "folder": "cipher-ads-paris-marseille-1893-1905",
+   "title": "Paris and Marseille 1893 to 1905: five series, until a newspaper refused cipher",
+   "plain": "252 coded ads in three French newspapers can be read with four simple keys.",
+   "certainty": "Likely",
+   "certainty_reason": "All five sealed ads opened, but the repeat solves used the same AI model as the first one.",
+   "found": "2026-12-18",
+   "status": "Passed our sealed test",
+   "status_detail": "No specialist has checked the reading",
+   "summary": "Five series of coded ads in L’Écho de Paris, Le Journal and Le Petit Marseillais. Lovers arrange meetings and signals, such as a pink ribbon on a curtain. On 9 November 1905 L’Écho de Paris refused enciphered messages and asked for plain text.",
+   "facts": [
+    "252 ads in five series",
+    "Four different simple keys: three alphabet shifts, one letter-to-digit table, partly mixed with plain text"
+   ],
+   "tests": [
+    "The last ad of each series was sealed. All five turned into French, and five scrambled decoys into nonsense",
+    "Five blind solves reached the same result"
+   ],
+   "weak_points": "Only two of the five forecasts clearly matched, and one matched in part. For three series, the kind of key was known before the test. The five blind solves used the same model as the first solver. We found no earlier published solution, but a private or printed one may exist.",
+   "identifiers": "L’Écho de Paris, Le Journal, Le Petit Marseillais, BnF / Gallica",
+   "proof": "https://portal.werchota.ai/paris-1905/",
+   "data": [
+    {
+     "name": "All 252 ads as data (JSON)",
+     "file": "France1905_alle_Anzeigen.json",
+     "url": "https://portal.werchota.ai/paris-1905/assets/France1905_alle_Anzeigen.json"
+    }
+   ],
+   "check": [
+    "Open [France1905_alle_Anzeigen.json](France1905_alle_Anzeigen.json). It holds the cipher text, our reading and a link to the newspaper page at Gallica for the ads.",
+    "Take one series and find its key without looking at our reading.",
+    "Apply your key to the last ad of the series. That is the one we had locked away."
+   ],
+   "example": "`Ls ! u. f’ lty. …` is the start of a passage that reads “Ah ! Je t’aime comme un fou. Je suis ta chose pour la vie.” (English: “Ah! I love you like a madman. I am yours for life.”)."
+  },
+  {
+   "id": "figaro",
+   "group": "ads",
+   "folder": "cipher-ads-le-figaro-1876-1900",
+   "title": "Le Figaro 1876 to 1900: an independent check of solutions that Daniel Navarro Leiva published first",
+   "plain": "We solved these ads too, but Daniel Navarro Leiva had published most of them first.",
+   "certainty": "Known before us",
+   "certainty_reason": "Daniel Navarro Leiva published 49 of the 54 solutions before we did.",
+   "found": "2026-12-18",
+   "status": "Solved earlier by someone else",
+   "status_detail": "No specialist has checked the readings",
+   "summary": "Correction, 22 December 2026: Daniel Navarro Leiva had already solved 49 of the 54 ads on our page and published the solutions on GitHub between 7 and 13 December 2026. Ours date from 18 and 19 December. The credit belongs to Navarro Leiva. We started from the 864 ads that Didier Müller’s collection of 4,054 still listed as undeciphered, and compared our readings only with Müller’s site. We found them without knowing Navarro Leiva’s work, so they serve as an independent check. Most of the remaining ads are not ciphers with a key at all.",
+   "facts": [
+    "4 series read and tested on a sealed ad. Three have a letter key. The fourth is written in the initials of Catholic prayers",
+    "Navarro Leiva’s solutions are public at github.com/Dani-Navarr0/Ciphers. For only five ads did we find no solution older than ours: three addressed to “Marie” (1886 to 1888), one of 4 August 1896 and one of 24 September 1881",
+    "Many remaining ads are private codebooks, initials or agreed signals. Without the shared book, no key opens them"
+   ],
+   "tests": [
+    "Blind readers judged 33 of 35 small-ad readings fluent, and all 30 decoys gibberish",
+    "Five other series did not pass the sealed test. Two of them look like dictionary codes, where the exact book is missing"
+   ],
+   "weak_points": "One of the four series (F04) passed only after the solver had added a rule from the failed first round, so that test was no longer blind. The readers knew our proposed key and belong to the same model family as the solver. Our first check for earlier solutions covered only Müller’s site and missed Navarro Leiva’s.",
+   "identifiers": "Collection Didier Müller, apprendre-en-ligne.net; Le Figaro, BnF / Gallica",
+   "proof": "https://portal.werchota.ai/figaro-1876-1900/",
+   "data": [
+    {
+     "name": "All readings as data (JSON)",
+     "file": "Figaro1876_lectures.json",
+     "url": "https://portal.werchota.ai/figaro-1876-1900/assets/Figaro1876_lectures.json"
+    }
+   ],
+   "check": [
+    "Compare our readings in [Figaro1876_lectures.json](Figaro1876_lectures.json) with Navarro Leiva’s at [github.com/Dani-Navarr0/Ciphers](https://github.com/Dani-Navarr0/Ciphers).",
+    "Look for differences. Two solutions made separately are most useful where they disagree.",
+    "If you know an older solution for one of the five remaining ads, please tell us."
+   ],
+   "example": "`t675e4 6 m’i5285 …` is the start of a passage that reads “Samedi à l’heure que tu écriras, devant le 10 du boulevard des Invalides, en voiture fermée. Ton Georges.” (English: “Saturday at the hour you write, outside no. 10 boulevard des Invalides, in a closed carriage. Your Georges.”)."
+  },
+  {
+   "id": "linz-1877",
+   "group": "ads",
+   "folder": "cipher-ads-linz-1877",
+   "title": "Linz 1877: longing for “my dearest Kobold”, and fear of meeting her fiancé",
+   "plain": "Three shifted love letters to “Kobold”, who is engaged to someone else.",
+   "certainty": "Solid",
+   "certainty_reason": "The same shift opened the sealed ad, and another AI model found it without help. No specialist has checked it.",
+   "found": "2026-12-17",
+   "status": "Passed our sealed test",
+   "status_detail": "No specialist has checked the reading",
+   "summary": "Three ads headed “Z. V. Z.” in the Linz Tages-Post. Every letter was replaced by the one before it in the alphabet. The third asks for a date, “so that I do not run into your fiancé”.",
+   "facts": [
+    "29 July to 18 August 1877, 2,248 cipher letters",
+    "814 of 814 letters in the two open ads follow the same shift",
+    "Key: Caesar shift of one"
+   ],
+   "tests": [
+    "The third ad was sealed. The same key gave 51 lines of fluent German",
+    "A new reading from the scans agrees in 2,252 of 2,260 letters. A blind solve found the same key"
+   ],
+   "weak_points": "The shift was already known from the search, so the sealed test only shows that all lines turn into German. “814 of 814” counts letters under the shift, and the reading needs about a dozen small repairs. Whether the meetings took place is unknown.",
+   "identifiers": "(Linzer) Tages-Post, ANNO / Austrian National Library",
+   "proof": "https://portal.werchota.ai/linz-1877/",
+   "data": [],
+   "check": [
+    "Open the [first ad](https://anno.onb.ac.at/cgi-content/anno?aid=tpt&datum=18770729&seite=6) on page 6 of the Tages-Post of 29 July 1877.",
+    "Replace every letter by the next one in the alphabet. German appears.",
+    "Compare with our reading on the [full page](https://portal.werchota.ai/linz-1877/) (German)."
+   ],
+   "example": "`ldhmd rdgmrtbgs mzbg chq …` is the start of a passage that reads “Meine Sehnsucht nach dir, mein teuerster Kobold, wird immer größer” (English: “My longing for you, my dearest Kobold, grows ever greater”)."
+  },
+  {
+   "id": "cologne-1887",
+   "group": "ads",
+   "folder": "cipher-ads-cologne-1887",
+   "title": "Cologne 1887: a correspondence in eight ads, and the question “Is 7 possible?”",
+   "plain": "Eight ads that hide only the delicate sentences behind a shift of four letters.",
+   "certainty": "Solid",
+   "certainty_reason": "The sealed ad opened with the same key, and another AI model found the key without a hint. No specialist has checked it.",
+   "found": "2026-12-17",
+   "status": "Passed our sealed test",
+   "status_detail": "No specialist has checked the reading",
+   "summary": "Eight ads headed “H. D. 4.” in the Kölnische Zeitung. Harmless words stand in clear, and the delicate sentences are shifted. The two write about letters, a messenger who cannot come, and the numbers 3, 4, 5 and 7.",
+   "facts": [
+    "16 July to 11 August 1887",
+    "425 of 537 letters in the seven open ads are shifted",
+    "Key: four places on, in an alphabet without J"
+   ],
+   "tests": [
+    "The last ad was sealed. It gave: “All went well. My dearest! Many sweet kisses!!!”",
+    "Gemini read the scans again: 548 of 551 letters the same. A blind solve found the same key"
+   ],
+   "weak_points": "The forecast expected talk about a meeting, and that was wrong. The ads never say what the numbers count. Some lines disappear into the binding.",
+   "identifiers": "Kölnische Zeitung, ULB Bonn / Deutsches Zeitungsportal",
+   "proof": "https://portal.werchota.ai/koeln-1887/",
+   "data": [],
+   "check": [
+    "The [full page](https://portal.werchota.ai/koeln-1887/) (German) shows each ad and links each newspaper page.",
+    "Write the alphabet without J and move each shifted letter four places. “Eyd Wydpa” becomes “Ich achte” (I respect).",
+    "Some words are printed in clear, so you can see where the shift starts and stops."
+   ],
+   "example": "`Eyd Wydpa Zeyd …` is the start of a passage that reads “Ich achte dich, sonst würde [ich] nicht nach deinem Besitz streben.” (English: “I respect you, otherwise I would not strive to make you mine.”)."
+  },
+  {
+   "id": "teplitz-1886",
+   "group": "ads",
+   "folder": "cipher-ads-teplitz-1886",
+   "title": "Teplitz 1886: “Meine Marie!”, a storm, and her answer with a place to meet",
+   "plain": "Two ads to Marie and her answer, all shifted by twelve letters.",
+   "certainty": "Solid",
+   "certainty_reason": "Marie’s answer opened with the same key, and another AI model found the key from the cipher text alone. No specialist has checked it.",
+   "found": "2026-12-17",
+   "status": "Passed our sealed test",
+   "status_detail": "No specialist has checked the reading",
+   "summary": "Three ads in the Teplitz-Schönauer Anzeiger, in what is now Teplice in the Czech Republic. “X.” writes to Marie twice. The third ad is her answer: a song from a novel, and “Thursday 9 in the evening, Kurgarten”.",
+   "facts": [
+    "6 January to 3 February 1886, 628 cipher letters",
+    "310 of 310 letters in the two open ads follow the same shift",
+    "Key: Caesar shift of twelve"
+   ],
+   "tests": [
+    "Marie’s answer was sealed before solving and opened with the same key",
+    "Gemini read the letters again from the scans: 630 of 631 identical",
+    "A separate Gemini run, given only the cipher text of the two open ads, found the same shift and the same text"
+   ],
+   "weak_points": "The solver had a hint that the shift was twelve. The forecast for the sealed ad was right only about the key. “310 of 310” counts letters under the shift, and the reading needs about a dozen small repairs.",
+   "identifiers": "Teplitz-Schönauer Anzeiger, ANNO / Austrian National Library",
+   "proof": "https://portal.werchota.ai/teplitz-1886/",
+   "data": [],
+   "check": [
+    "Open the [first ad](https://anno.onb.ac.at/cgi-content/anno?aid=tsa&datum=18860106&seite=12) on page 12 of the Teplitz-Schönauer Anzeiger of 6 January 1886.",
+    "Move every letter twelve places back: Q becomes E, Z becomes N.",
+    "Compare with our reading on the [full page](https://portal.werchota.ai/teplitz-1886/) (German)."
+   ],
+   "example": "`Yquzq Ymduq …` is the start of a passage that reads “Meine Marie! Ein furchtbarer Sturm hat unsere Liebe zu entfesseln gesucht.” (English: “My Marie! A terrible storm has tried to unchain our love.”)."
+  },
+  {
+   "id": "vienna-1875",
+   "group": "ads",
+   "folder": "cipher-ads-vienna-1875",
+   "title": "Vienna 1875: “Ich liebe dich mit Verzweiflung”, hidden in a number square",
+   "plain": "Three ads made only of numbers turn into love letters with a small alphabet square.",
+   "certainty": "Solid",
+   "certainty_reason": "The sealed ad opened with the same key, and another AI model found the key without seeing ours. No specialist has checked it.",
+   "found": "2026-12-15",
+   "status": "Passed our sealed test",
+   "status_detail": "Reported by Der Standard on 19 December 2026. No specialist has checked the reading",
+   "summary": "Three ads in the Fremden-Blatt consist of numbers only. The first digit gives the row of a small alphabet square, the second the place in the row. One thanks “Adelma” and is signed Hans. Another ends “Meine Hera! Dein Omaho”.",
+   "facts": [
+    "17 October to 30 November 1875, 504 number groups in total",
+    "289 of 290 groups in the two open ads have a reading",
+    "0 of 10,000 random keys score as well"
+   ],
+   "tests": [
+    "The third ad was sealed. With the same key, all 214 groups gave coherent German",
+    "A second model read the numbers again from the scans with 0 differences in 290 groups. A third solved it blind"
+   ],
+   "weak_points": "Three numbers are read as printing errors. The forecast for the sealed ad was right only about the key.",
+   "identifiers": "Fremden-Blatt nos. 18880, 19768, 20255, ANNO / Austrian National Library",
+   "proof": "https://portal.werchota.ai/wien-1875/",
+   "data": [],
+   "check": [
+    "The [full page](https://portal.werchota.ai/wien-1875/) (German) shows the square, each ad and a link to each newspaper page. The [first ad](https://anno.onb.ac.at/cgi-content/anno?aid=fdb&datum=18751017&seite=14) is on page 14 of 17 October 1875.",
+    "Write the alphabet into a square with five rows. The first digit is the row, the second the place in the row.",
+    "Read the numbers from the scan and look each one up."
+   ],
+   "example": "`11 14 21 34 35 11 …` is the start of a passage that reads “Adelma! Dank, Himmelsstern! Ich liebe dich mit Verzweiflung, mit Wonne.” (English: “Adelma! Thank you, star of heaven! I love you with despair, with bliss.”)."
   },
   {
    "id": "vienna-1870",
    "group": "ads",
+   "folder": "cipher-ads-vienna-1870",
    "title": "Vienna 1870: “Meine theuerste Hermine!” Twelve ads, written in numbers",
+   "plain": "Twelve love letters in a newspaper, written in numbers, can be read again.",
+   "certainty": "Likely",
+   "certainty_reason": "The sealed ad opened, but nobody has solved the ads a second time without knowing our key.",
+   "found": "2026-12-14",
    "status": "Passed our sealed test",
    "status_detail": "Reported by Der Standard on 19 December 2026. No specialist has checked the full reading",
    "summary": "Twelve ads in the Neue Freie Presse mix German words with numbers. Each number stands for a letter. They are love letters to “Hermine”, signed first “Pepi”, then “Rubin”. On 6 November an unfamiliar voice warns them both.",
@@ -222,181 +795,130 @@
      "name": "Newspaper article (German)",
      "url": "https://www.derstandard.at/story/3000000354959/ki-knackt-amouroese-wiener-geheimbotschaften-aus-dem-19-jahrhundert"
     }
+   ],
+   "check": [
+    "The [full page](https://portal.werchota.ai/wien-1870/) (German) shows the key, each ad and a link to each newspaper page. The [first ad](https://anno.onb.ac.at/cgi-content/anno?aid=nfp&datum=18701012&seite=16) is on page 16 of 12 October 1870.",
+    "Read the numbers from the scan yourself and apply the key.",
+    "Better still: solve the eleven open ads without our key, then try the twelfth."
+   ],
+   "example": "`48 12 31 25 12 · 2 22 12 4 12 23 18 2 12 · 22 12 23 48 31 25 12` is the start of a passage that reads “Meine theuerste Hermine!” (English: “My dearest Hermine!”)."
+  },
+  {
+   "id": "uganda-rain",
+   "group": "data",
+   "folder": "uganda-rain-1911-1930",
+   "title": "Uganda’s rain, 1911 to 1930",
+   "plain": "Old printed rain tables hold gauges that are missing in the public typed archive.",
+   "certainty": "Early lead",
+   "certainty_reason": "Only two of the years are read so far.",
+   "found": "2026-12-16",
+   "status": "Early lead",
+   "status_detail": "Not a finished find",
+   "summary": "Printed colonial yearbooks list monthly rain for 41 to 71 gauges a year. For the two years we checked, NOAA’s public typed archive holds only part of them.",
+   "facts": [
+    "1925: the typed archive holds 14 of 51 gauges",
+    "1930: the typed archive holds 17 of 65 gauges"
+   ],
+   "tests": [
+    "In a sealed test, the joint reading of three AI models matched the scans in 358 of 360 cells",
+    "Where a table prints yearly totals, they check each row. They held in all 30 rows we tested"
+   ],
+   "weak_points": "Only 1925 and 1930 are read so far, and other archives may hold more. Only 28.5 percent of the archive’s raw values match directly, mostly because of unit conversion. Some final corrections were made by hand, and not every mismatch was inspected.",
+   "identifiers": "Printed colonial yearbooks of Uganda, 1911 to 1930; NOAA’s public typed archive",
+   "proof": "https://portal.werchota.ai/discoveries/",
+   "data": [],
+   "check": [
+    "Find the rain table of 1925 or 1930 in the printed yearbook and count the gauges.",
+    "Look for the same stations in NOAA’s typed archive, and mind the unit conversion.",
+    "Add up the twelve months of a row and compare with the printed yearly total."
    ]
   },
   {
-   "id": "vienna-1875",
-   "group": "ads",
-   "title": "Vienna 1875: “Ich liebe dich mit Verzweiflung”, hidden in a number square",
-   "status": "Passed our sealed test",
-   "status_detail": "Reported by Der Standard on 19 December 2026. No specialist has checked the reading",
-   "summary": "Three ads in the Fremden-Blatt consist of numbers only. The first digit gives the row of a small alphabet square, the second the place in the row. One thanks “Adelma” and is signed Hans. Another ends “Meine Hera! Dein Omaho”.",
+   "id": "st-gallen",
+   "group": "data",
+   "folder": "st-gallen-torn-page",
+   "title": "A torn page in St. Gallen",
+   "plain": "Two pieces of parchment in different volumes look like one leaf.",
+   "certainty": "Early lead",
+   "certainty_reason": "No manuscript expert has checked the pair, and our method missed two of three known joins.",
+   "found": "2026-12-15",
+   "status": "Early lead",
+   "status_detail": "Not a finished find",
+   "summary": "Two pieces of parchment in different volumes (Cod. Sang. 1397.19 and 1398a.11) look like one leaf. The text runs on across the cuts on the back.",
    "facts": [
-    "17 October to 30 November 1875, 504 number groups in total",
-    "289 of 290 groups in the two open ads have a reading",
-    "0 of 10,000 random keys score as well"
+    "Only the link between the two volumes may be new. The text and the order of the other pieces were already published by others"
    ],
    "tests": [
-    "The third ad was sealed. With the same key, all 214 groups gave coherent German",
-    "A second model read the numbers again from the scans with 0 differences in 290 groups. A third solved it blind"
+    "In the blind test, the AI found only 1 of 3 known joins, but fell for none of 10 traps"
    ],
-   "weak_points": "Three numbers are read as printing errors. The forecast for the sealed ad was right only about the key.",
-   "identifiers": "Fremden-Blatt nos. 18880, 19768, 20255, ANNO / Austrian National Library",
-   "proof": "https://portal.werchota.ai/wien-1875/",
-   "data": []
-  },
-  {
-   "id": "linz-1877",
-   "group": "ads",
-   "title": "Linz 1877: longing for “my dearest Kobold”, and fear of meeting her fiancé",
-   "status": "Passed our sealed test",
-   "status_detail": "No specialist has checked the reading",
-   "summary": "Three ads headed “Z. V. Z.” in the Linz Tages-Post. Every letter was replaced by the one before it in the alphabet. The third asks for a date, “so that I do not run into your fiancé”.",
-   "facts": [
-    "29 July to 18 August 1877, 2,248 cipher letters",
-    "814 of 814 letters in the two open ads follow the same shift",
-    "Key: Caesar shift of one"
-   ],
-   "tests": [
-    "The third ad was sealed. The same key gave 51 lines of fluent German",
-    "A new reading from the scans agrees in 2,252 of 2,260 letters. A blind solve found the same key"
-   ],
-   "weak_points": "The shift was already known from the search, so the sealed test only shows that all lines turn into German. “814 of 814” counts letters under the shift, and the reading needs about a dozen small repairs. Whether the meetings took place is unknown.",
-   "identifiers": "(Linzer) Tages-Post, ANNO / Austrian National Library",
-   "proof": "https://portal.werchota.ai/linz-1877/",
-   "data": []
-  },
-  {
-   "id": "teplitz-1886",
-   "group": "ads",
-   "title": "Teplitz 1886: “Meine Marie!”, a storm, and her answer with a place to meet",
-   "status": "Passed our sealed test",
-   "status_detail": "No specialist has checked the reading",
-   "summary": "Three ads in the Teplitz-Schönauer Anzeiger, in what is now Teplice in the Czech Republic. “X.” writes to Marie twice. The third ad is her answer: a song from a novel, and “Thursday 9 in the evening, Kurgarten”.",
-   "facts": [
-    "6 January to 3 February 1886, 628 cipher letters",
-    "310 of 310 letters in the two open ads follow the same shift",
-    "Key: Caesar shift of twelve"
-   ],
-   "tests": [
-    "Marie’s answer was sealed before solving and opened with the same key",
-    "Gemini read the letters again from the scans: 630 of 631 identical"
-   ],
-   "weak_points": "The solver had a hint that the shift was twelve. The forecast for the sealed ad was right only about the key. “310 of 310” counts letters under the shift, and the reading needs about a dozen small repairs.",
-   "identifiers": "Teplitz-Schönauer Anzeiger, ANNO / Austrian National Library",
-   "proof": "https://portal.werchota.ai/teplitz-1886/",
-   "data": []
-  },
-  {
-   "id": "cologne-1887",
-   "group": "ads",
-   "title": "Cologne 1887: a correspondence in eight ads, and the question “Is 7 possible?”",
-   "status": "Passed our sealed test",
-   "status_detail": "No specialist has checked the reading",
-   "summary": "Eight ads headed “H. D. 4.” in the Kölnische Zeitung. Harmless words stand in clear, and the delicate sentences are shifted. The two write about letters, a messenger who cannot come, and the numbers 3, 4, 5 and 7.",
-   "facts": [
-    "16 July to 11 August 1887",
-    "425 of 537 letters in the seven open ads are shifted",
-    "Key: four places on, in an alphabet without J"
-   ],
-   "tests": [
-    "The last ad was sealed. It gave: “All went well. My dearest! Many sweet kisses!!!”",
-    "Gemini read the scans again: 548 of 551 letters the same. A blind solve found the same key"
-   ],
-   "weak_points": "The forecast expected talk about a meeting, and that was wrong. The ads never say what the numbers count. Some lines disappear into the binding.",
-   "identifiers": "Kölnische Zeitung, ULB Bonn / Deutsches Zeitungsportal",
-   "proof": "https://portal.werchota.ai/koeln-1887/",
-   "data": []
-  },
-  {
-   "id": "france-1893",
-   "group": "ads",
-   "title": "Paris and Marseille 1893 to 1905: five series, until a newspaper refused cipher",
-   "status": "Passed our sealed test",
-   "status_detail": "No specialist has checked the reading",
-   "summary": "Five series of coded ads in L’Écho de Paris, Le Journal and Le Petit Marseillais. Lovers arrange meetings and signals, such as a pink ribbon on a curtain. On 9 November 1905 L’Écho de Paris refused enciphered messages and asked for plain text.",
-   "facts": [
-    "252 ads in five series",
-    "Four different simple keys: three alphabet shifts, one letter-to-digit table, partly mixed with plain text"
-   ],
-   "tests": [
-    "The last ad of each series was sealed. All five turned into French, and five scrambled decoys into nonsense",
-    "Five blind solves reached the same result"
-   ],
-   "weak_points": "Only two of the five forecasts clearly matched, and one matched in part. For three series, the kind of key was known before the test. The five blind solves used the same model as the first solver. We found no earlier published solution, but a private or printed one may exist.",
-   "identifiers": "L’Écho de Paris, Le Journal, Le Petit Marseillais, BnF / Gallica",
-   "proof": "https://portal.werchota.ai/paris-1905/",
-   "data": [
-    {
-     "name": "All 252 ads as data (JSON)",
-     "url": "https://portal.werchota.ai/paris-1905/assets/France1905_alle_Anzeigen.json"
-    }
-   ]
-  },
-  {
-   "id": "figaro",
-   "group": "ads",
-   "title": "Le Figaro 1876 to 1900: an independent check of solutions that Daniel Navarro Leiva published first",
-   "status": "Solved earlier by someone else",
-   "status_detail": "No specialist has checked the readings",
-   "summary": "Correction, 22 December 2026: Daniel Navarro Leiva had already solved 49 of the 54 ads on our page and published the solutions on GitHub between 7 and 13 December 2026. Ours date from 18 and 19 December. The credit is his. We started from the 864 ads that Didier Müller’s collection of 4,054 still listed as undeciphered, and compared our readings only with his site. We found them without knowing Navarro Leiva’s work, so they serve as an independent check. Most of the remaining ads are not ciphers with a key at all.",
-   "facts": [
-    "4 series read and tested on a sealed ad. Three have a letter key. The fourth is written in the initials of Catholic prayers",
-    "Navarro Leiva’s solutions are public at github.com/Dani-Navarr0/Ciphers. For only five ads did we find no solution older than ours: three addressed to “Marie” (1886 to 1888), one of 4 August 1896 and one of 24 September 1881",
-    "Many remaining ads are private codebooks, initials or agreed signals. Without the shared book, no key opens them"
-   ],
-   "tests": [
-    "Blind readers judged 33 of 35 small-ad readings fluent, and all 30 decoys gibberish",
-    "Five other series did not pass the sealed test. Two of them look like dictionary codes, where the exact book is missing"
-   ],
-   "weak_points": "One of the four series (F04) passed only after the solver had added a rule from the failed first round, so that test was no longer blind. The readers knew our proposed key and belong to the same model family as the solver. Our first check for earlier solutions covered only Müller’s site and missed Navarro Leiva’s.",
-   "identifiers": "Collection Didier Müller, apprendre-en-ligne.net; Le Figaro, BnF / Gallica",
-   "proof": "https://portal.werchota.ai/figaro-1876-1900/",
-   "data": [
-    {
-     "name": "All readings as data (JSON)",
-     "url": "https://portal.werchota.ai/figaro-1876-1900/assets/Figaro1876_lectures.json"
-    }
+   "weak_points": "No manuscript expert has checked the pair, and our literature search is not complete.",
+   "identifiers": "Cod. Sang. 1397.19 and Cod. Sang. 1398a.11, St. Gallen",
+   "proof": "https://portal.werchota.ai/discoveries/",
+   "data": [],
+   "check": [
+    "Look up the two shelf marks and put the pictures of the backs side by side.",
+    "Read across the cut. The sentences should run on.",
+    "If you know a publication that already joins the two, please tell us."
    ]
   }
  ],
+ "news": [
+  {
+   "date": "2026-12-24",
+   "text": "This front page is new: one table, one scale for how sure we are, and the same five sections for every find."
+  },
+  {
+   "date": "2026-12-24",
+   "text": "Our [open list of lost asteroids](lost-asteroids-open-list/) is public: 142 matches, and 6 of them are now in the Minor Planet Center’s data. We don’t know whether that came from our report."
+  },
+  {
+   "date": "2026-12-23",
+   "text": "New pages: [14 museum paintings](museum-gaps/), [works in three Vienna museums](vienna-museums/) and [thirteen secret ads from Sacramento](cipher-ads-sacramento-1894/)."
+  },
+  {
+   "date": "2026-12-23",
+   "text": "[Faint asteroids](faint-asteroids-2025/) and [2,800 groups of nameless sightings](unlinked-asteroid-sightings/) added to this collection."
+  },
+  {
+   "date": "2026-12-22",
+   "text": "This collection went public. On the same day we reported [Jupiter’s lost moon](jupiter-lost-moon/) and [the Ananke mix-up](jupiter-moon-ananke/) to the Minor Planet Center."
+  },
+  {
+   "date": "2026-12-21",
+   "text": "We wrote to the Metropolitan Museum of Art about [the harbour of Brest](met-brest-1773/)."
+  },
+  {
+   "date": "2026-12-20",
+   "text": "The page on [Le Figaro](cipher-ads-le-figaro-1876-1900/) went online."
+  },
+  {
+   "date": "2026-12-19",
+   "text": "The Austrian newspaper Der Standard [reported](https://www.derstandard.at/story/3000000354959/ki-knackt-amouroese-wiener-geheimbotschaften-aus-dem-19-jahrhundert) on the secret ads of [Vienna 1870](cipher-ads-vienna-1870/) and [1875](cipher-ads-vienna-1875/). The pages on [Paris and Marseille](cipher-ads-paris-marseille-1893-1905/) and [Linz 1877](cipher-ads-linz-1877/) went online."
+  },
+  {
+   "date": "2026-12-17",
+   "text": "The pages on [Cologne 1887](cipher-ads-cologne-1887/) and [Teplitz 1886](cipher-ads-teplitz-1886/) went online."
+  },
+  {
+   "date": "2026-12-14",
+   "text": "We asked the Minor Planet Center about [2023 FR54](two-far-asteroids/)."
+  }
+ ],
+ "corrections": [
+  {
+   "date": "2026-12-24",
+   "text": "findings.json and findings.md had fallen behind. They still said 82 faint asteroids and called the Ananke pair “not yet reported”, and the mirrored photos were missing. All three are fixed, and a [check script](tools/check.py) now compares the files."
+  },
+  {
+   "date": "2026-12-23",
+   "text": "[Faint asteroids](faint-asteroids-2025/): 80, not 82. One was already catalogued, and one belongs to sightings that were already on file."
+  },
+  {
+   "date": "2026-12-22",
+   "text": "[Le Figaro](cipher-ads-le-figaro-1876-1900/): Daniel Navarro Leiva had solved 49 of the 54 ads before us. The credit belongs to Navarro Leiva."
+  }
+ ],
  "leads": [
-  {
-   "title": "Three small moons of Saturn in files from 2004 to 2007",
-   "observed": "S/2023 S 22, S/2019 S 32 and S/2019 S 39 match unnamed trails recorded 12 to 19 years before their first official sightings.",
-   "missing": "Few nights, and we could not see the photos. The teams who study these moons may already know.",
-   "page": "https://portal.werchota.ai/space-finds/saturn.html"
-  },
-  {
-   "title": "Uganda’s rain, 1911 to 1930",
-   "observed": "Printed colonial yearbooks list monthly rain for 41 to 71 gauges a year. For the two years we checked, NOAA’s public typed archive holds 14 of 51 (1925) and 17 of 65 (1930). In a sealed test, the joint reading of three AI models matched the scans in 358 of 360 cells.",
-   "missing": "Only 1925 and 1930 are read so far, and other archives may hold more. Only 28.5 percent of the archive’s raw values match directly, mostly because of unit conversion. Some final corrections were made by hand, and not every mismatch was inspected.",
-   "page": null
-  },
-  {
-   "title": "A torn page in St. Gallen",
-   "observed": "Two pieces of parchment in different volumes (Cod. Sang. 1397.19 and 1398a.11) look like one leaf. The text runs on across the cuts on the back. The text and the order of the other pieces were already published by others. Only the link between the two volumes may be new.",
-   "missing": "In the blind test, the AI found only 1 of 3 known joins, but fell for none of 10 traps. No manuscript expert has checked the pair, and our literature search is not complete.",
-   "page": null
-  },
-  {
-   "title": "A painting in Minneapolis, very probably from Vienna",
-   "observed": "“Roman Landscape” by Roos (Minneapolis Institute of Art, 61.64) appears to be Alphonse Rothschild’s AR 743, seized in 1938 and released in 1947. 9 of 12 cracks match.",
-   "missing": "The museum already names a Rothschild owner in Frankfurt. This would correct a record, not reopen a story.",
-   "page": null
-  },
-  {
-   "title": "A “Raising of Lazarus” on sale in wartime Vienna",
-   "observed": "A fragment in the Rijksmuseum (SK-A-4019) appears in a Vienna auction of 3 October 1944, lot 107, as an early Rembrandt.",
-   "missing": "It would add one step to a known history. The museum has not checked it.",
-   "page": null
-  },
-  {
-   "title": "Courbet’s last large Alpine picture, changed after his death?",
-   "observed": "A 1919 sale photo of “Les Dents du Midi” (Cleveland, 1964.420) shows a dark, empty patch where there is grass and rock today.",
-   "missing": "Someone may have painted it in, or cleaned it. Only the museum’s conservation file can tell.",
-   "page": null
-  },
   {
    "title": "A missing niche in a St. Jerome",
    "observed": "In a 1947 photo of Ercole de’ Roberti’s panel (Getty, 96.PB.14), a stone block has a grooved dark niche. By about 1960 it is smooth.",

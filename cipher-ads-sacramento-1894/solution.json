@@ -1,0 +1,159 @@
+{
+ "all": {
+  "score": -1951.908401687031,
+  "restarts": 60,
+  "restarts_reaching_best": 51.0,
+  "next_distinct": -2735.684235688931,
+  "key": {
+   "a": "l",
+   "b": "i",
+   "c": "j",
+   "d": "o",
+   "e": "m",
+   "f": "u",
+   "g": "n",
+   "h": "b",
+   "i": "p",
+   "j": "v",
+   "l": "d",
+   "m": "h",
+   "n": "a",
+   "o": "g",
+   "p": "e",
+   "q": "x",
+   "r": "t",
+   "s": "r",
+   "t": "w",
+   "u": "y",
+   "w": "c",
+   "x": "f",
+   "y": "s",
+   "z": "k"
+  },
+  "count": {
+   "a": 31,
+   "b": 23,
+   "c": 1,
+   "d": 48,
+   "e": 12,
+   "f": 18,
+   "g": 26,
+   "h": 4,
+   "i": 2,
+   "j": 11,
+   "l": 19,
+   "m": 23,
+   "n": 44,
+   "o": 19,
+   "p": 75,
+   "q": 1,
+   "r": 44,
+   "s": 36,
+   "t": 12,
+   "u": 17,
+   "w": 12,
+   "x": 11,
+   "y": 32,
+   "z": 6
+  },
+  "not_seen": [
+   "k",
+   "v"
+  ],
+  "plain": {
+   "1894-05-07": "is all hope gone heard sp last night thursday without fail",
+   "1894-05-29": "whas the matter lillie drive to giver must see you",
+   "1894-06-18": "wrote letter wanted ro see you wroie soon goodbye dyrling",
+   "1895-01-11": "come te he deat and savd he some trouble come soon",
+   "1895-05-07": "th ank you i understand fare well",
+   "1895-05-28": "thanks for song go saturdac hales at eleven",
+   "1895-08-21": "saturday sure at twelve or before have rings",
+   "1895-08-30": "look for me saturdyy eve call me if alright",
+   "1895-09-14": "come monday at ten hales must see you last changte",
+   "1895-11-14": "saturday or never take choice show two lights friday at seven thirty",
+   "1895-11-18": "you have chosen god forgjve you we are done farewell",
+   "1896-03-23": "will you meet to talk exchage lings rokens etc if agreeable recognige all or noting for me"
+  }
+ },
+ "locked": {
+  "1894-05-07": {
+   "plain": "is all hoje gone heard sj last night thursday without fail",
+   "word_letters": 42,
+   "letters": 48
+  },
+  "1894-05-29": {
+   "plain": "whas the matter lillie drive to giver must see you",
+   "word_letters": 26,
+   "letters": 41
+  },
+  "1894-06-18": {
+   "plain": "wrote letter wanted ro see you wroie soon goodbye dyrling",
+   "word_letters": 36,
+   "letters": 48
+  },
+  "1895-01-11": {
+   "plain": "come te he deat and savd he some trouble come soon",
+   "word_letters": 32,
+   "letters": 40
+  },
+  "1895-05-07": {
+   "plain": "th ank you i understand fare well",
+   "word_letters": 24,
+   "letters": 27
+  },
+  "1895-05-28": {
+   "plain": "thanks for song go saturdac hales at eleven",
+   "word_letters": 23,
+   "letters": 36
+  },
+  "1895-08-21": {
+   "plain": "saturday sure at twelve or before have rings",
+   "word_letters": 37,
+   "letters": 37
+  },
+  "1895-08-30": {
+   "plain": "look for me saturdyy eve call me if alright",
+   "word_letters": 27,
+   "letters": 35
+  },
+  "1895-09-14": {
+   "plain": "come monday at ten hales must see you last changte",
+   "word_letters": 29,
+   "letters": 41
+  },
+  "1895-11-14": {
+   "plain": "saturday or never take choice show two lights friday at seven thirty",
+   "word_letters": 57,
+   "letters": 57
+  },
+  "1895-11-18": {
+   "plain": "you have chosen god forgzve you we are done farewell",
+   "word_letters": 36,
+   "letters": 43
+  },
+  "1896-03-23": {
+   "plain": "will you meet to talk exchage lings rokens etc if agreeable recognige all or noting for me",
+   "word_letters": 38,
+   "letters": 74
+  }
+ },
+ "random_keys": {
+  "n": 200000,
+  "max_word_letters": 12,
+  "reaching_real": 0,
+  "real_word_letters": 37,
+  "real_score": -133.83040576147658,
+  "best_random_score": -215.6023756262383
+ },
+ "scrambled_training": {
+  "n": 200,
+  "max_word_letters": 12,
+  "best_score": -213.53989898990028
+ },
+ "late_ad": {
+  "date": "1895-09-03",
+  "plain": "maybe busy but come or write love and kisses",
+  "word_letters": 36,
+  "letters": 36
+ }
+}

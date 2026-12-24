@@ -4,36 +4,94 @@ Our AI research harness searches public archives: old newspapers, telescope cata
 
 **Please try to prove us wrong.** Open an issue if a find is wrong, or if somebody was first. We will correct it and give the credit.
 
-| Find | Status |
-|---|---|
-| [Jupiter’s lost moon appears in three later sightings that nobody had named](jupiter-lost-moon/) | Candidate |
-| [Two asteroids in the official catalogue are probably one known moon of Jupiter](jupiter-moon-ananke/) | Candidate |
-| [Two asteroids beyond Neptune may have been photographed years before they were found](two-far-asteroids/) | Candidate |
-| [80 faint asteroids in public telescope pictures that match nothing on record](faint-asteroids-2025/) | Candidate |
-| [2,800 groups of unidentified sightings that each fit one asteroid orbit](unlinked-asteroid-sightings/) | Candidate |
-| [A painting at the Met appears to be one the Nazis seized in Vienna in 1938](met-brest-1773/) | Candidate |
-| [Six more museum paintings very probably have a missing wartime chapter](wartime-paintings/) | Candidate |
-| [Vienna 1870: “Meine theuerste Hermine!” Twelve ads, written in numbers](cipher-ads-vienna-1870/) | Passed our sealed test |
-| [Vienna 1875: “Ich liebe dich mit Verzweiflung”, hidden in a number square](cipher-ads-vienna-1875/) | Passed our sealed test |
-| [Linz 1877: longing for “my dearest Kobold”, and fear of meeting her fiancé](cipher-ads-linz-1877/) | Passed our sealed test |
-| [Teplitz 1886: “Meine Marie!”, a storm, and her answer with a place to meet](cipher-ads-teplitz-1886/) | Passed our sealed test |
-| [Cologne 1887: a correspondence in eight ads, and the question “Is 7 possible?”](cipher-ads-cologne-1887/) | Passed our sealed test |
-| [Paris and Marseille 1893 to 1905: five series, until a newspaper refused cipher](cipher-ads-paris-marseille-1893-1905/) | Passed our sealed test |
-| [Le Figaro 1876 to 1900: an independent check of solutions that Daniel Navarro Leiva published first](cipher-ads-le-figaro-1876-1900/) | Solved earlier by someone else |
-| [Ten museum paintings whose photo is the wrong way round](mirrored-museum-photos/) | Candidate |
+## The finds
 
-## What the status means
+Newest first in each topic. Every find has its own folder with the same five sections: in plain words, in depth, what is not proven, how to check it yourself, and data.
+
+<!-- finds -->
+| Find | In one line | How sure | Found |
+|---|---|---|---|
+| **Space** | | | |
+| [Open list: 142 lost asteroids and comets may have turned up again](lost-asteroids-open-list/) | Known asteroids that were lost seem to appear among nameless sightings from other years. | Likely | 24 Dec 2026 |
+| [80 faint asteroids in public telescope pictures that match nothing on record](faint-asteroids-2025/) | Moving dots in public pictures from November 2025 that fit no asteroid we could look up. | Likely | 23 Dec 2026 |
+| [2,800 groups of unidentified sightings that each fit one asteroid orbit](unlinked-asteroid-sightings/) | Leftover sightings from several nights that seem to belong together, listed for anyone to use. | Likely | 23 Dec 2026 |
+| [Jupiter’s lost moon appears in three later sightings that nobody had named](jupiter-lost-moon/) | Three nameless sightings from 2018, 2024 and 2026 fit a small moon that was lost after 2010. | Likely | 22 Dec 2026 |
+| [Three small moons of Saturn may be in files from 2004 to 2007](saturn-three-moons/) | Unnamed trails fit three moons, 12 to 19 years before their first official sightings. | Early lead | 22 Dec 2026 |
+| [Two asteroids in the official catalogue are probably one known moon of Jupiter](jupiter-moon-ananke/) | Two entries in the asteroid register seem to be one moon of Jupiter that has been known since 1951. | Solid | 21 Dec 2026 |
+| [Two asteroids beyond Neptune may have been photographed years before they were found](two-far-asteroids/) | Old archive photos seem to show two distant asteroids years before they were discovered. | Likely | 14 Dec 2026 |
+| **Paintings** | | | |
+| [Old catalogues seem to add to, or correct, the records of 14 museum paintings](museum-gaps/) | Old auction catalogues and files seem to add or correct something for 14 paintings in eight museums. | Likely | 23 Dec 2026 |
+| [Twelve works in three Vienna museums are probably in auction catalogues of 1939 to 1944](vienna-museums/) | Old catalogue photos give an auction and a lot number for works whose past is not clear. | Likely | 23 Dec 2026 |
+| [Six more museum paintings very probably have a missing wartime chapter](wartime-paintings/) | Six works in New York, Montreal and Stockholm match photos of art that Nazi officials took or bought. | Likely | 22 Dec 2026 |
+| [Ten museum paintings whose photo is the wrong way round](mirrored-museum-photos/) | Ten public photos of paintings are mirror images, most likely a slip when they were scanned. | Solid | 22 Dec 2026 |
+| [A painting at the Met appears to be one the Nazis seized in Vienna in 1938](met-brest-1773/) | The cracks in the paint match a photograph taken in Vienna about 1938. | Likely | 21 Dec 2026 |
+| **Ciphers** | | | |
+| [Sacramento 1894 to 1896: thirteen secret ads that seem to be love messages](cipher-ads-sacramento-1894/) | One secret alphabet turns thirteen newspaper ads into love messages. | Solid | 23 Dec 2026 |
+| [Paris and Marseille 1893 to 1905: five series, until a newspaper refused cipher](cipher-ads-paris-marseille-1893-1905/) | 252 coded ads in three French newspapers can be read with four simple keys. | Likely | 18 Dec 2026 |
+| [Le Figaro 1876 to 1900: an independent check of solutions that Daniel Navarro Leiva published first](cipher-ads-le-figaro-1876-1900/) | We solved these ads too, but Daniel Navarro Leiva had published most of them first. | Known before us | 18 Dec 2026 |
+| [Linz 1877: longing for “my dearest Kobold”, and fear of meeting her fiancé](cipher-ads-linz-1877/) | Three shifted love letters to “Kobold”, who is engaged to someone else. | Solid | 17 Dec 2026 |
+| [Cologne 1887: a correspondence in eight ads, and the question “Is 7 possible?”](cipher-ads-cologne-1887/) | Eight ads that hide only the delicate sentences behind a shift of four letters. | Solid | 17 Dec 2026 |
+| [Teplitz 1886: “Meine Marie!”, a storm, and her answer with a place to meet](cipher-ads-teplitz-1886/) | Two ads to Marie and her answer, all shifted by twelve letters. | Solid | 17 Dec 2026 |
+| [Vienna 1875: “Ich liebe dich mit Verzweiflung”, hidden in a number square](cipher-ads-vienna-1875/) | Three ads made only of numbers turn into love letters with a small alphabet square. | Solid | 15 Dec 2026 |
+| [Vienna 1870: “Meine theuerste Hermine!” Twelve ads, written in numbers](cipher-ads-vienna-1870/) | Twelve love letters in a newspaper, written in numbers, can be read again. | Likely | 14 Dec 2026 |
+| **Old data** | | | |
+| [Uganda’s rain, 1911 to 1930](uganda-rain-1911-1930/) | Old printed rain tables hold gauges that are missing in the public typed archive. | Early lead | 16 Dec 2026 |
+| [A torn page in St. Gallen](st-gallen-torn-page/) | Two pieces of parchment in different volumes look like one leaf. | Early lead | 15 Dec 2026 |
+<!-- /finds -->
+
+## How sure we are
+
+<!-- scale -->
+| Word | What it means | Finds |
+|---|---|---|
+| **Solid** | The find holds in two separate ways, for example a sealed test and an independent repeat. | 7 |
+| **Likely** | Our own checks passed, but one independent proof is missing. | 11 |
+| **Early lead** | It fits, but there is too little to call it a find. | 3 |
+| **Known before us** | Somebody was first, and we name them. | 1 |
+| **Confirmed** | Someone outside our team has checked it and agrees. No find is here yet. | 0 |
+<!-- /scale -->
+
+This is our own judgement, and each find gives its reason. We are not neutral about our own work, so please read “What is not proven” first.
+
+Each find also keeps its older status:
 
 - **Candidate:** only we have checked it. No specialist has confirmed it.
 - **Passed our sealed test:** we hid one message, found the key without it, and the key then read the hidden message.
 - **Solved earlier by someone else:** somebody was first, and we name them.
+- **Early lead:** not a finished find.
+
+## News
+
+<!-- news -->
+- **24 Dec 2026:** This front page is new: one table, one scale for how sure we are, and the same five sections for every find.
+- **24 Dec 2026:** Our [open list of lost asteroids](lost-asteroids-open-list/) is public: 142 matches, and 6 of them are now in the Minor Planet Center’s data. We don’t know whether that came from our report.
+- **23 Dec 2026:** New pages: [14 museum paintings](museum-gaps/), [works in three Vienna museums](vienna-museums/) and [thirteen secret ads from Sacramento](cipher-ads-sacramento-1894/).
+- **23 Dec 2026:** [Faint asteroids](faint-asteroids-2025/) and [2,800 groups of nameless sightings](unlinked-asteroid-sightings/) added to this collection.
+- **22 Dec 2026:** This collection went public. On the same day we reported [Jupiter’s lost moon](jupiter-lost-moon/) and [the Ananke mix-up](jupiter-moon-ananke/) to the Minor Planet Center.
+- **21 Dec 2026:** We wrote to the Metropolitan Museum of Art about [the harbour of Brest](met-brest-1773/).
+- **20 Dec 2026:** The page on [Le Figaro](cipher-ads-le-figaro-1876-1900/) went online.
+- **19 Dec 2026:** The Austrian newspaper Der Standard [reported](https://www.derstandard.at/story/3000000354959/ki-knackt-amouroese-wiener-geheimbotschaften-aus-dem-19-jahrhundert) on the secret ads of [Vienna 1870](cipher-ads-vienna-1870/) and [1875](cipher-ads-vienna-1875/). The pages on [Paris and Marseille](cipher-ads-paris-marseille-1893-1905/) and [Linz 1877](cipher-ads-linz-1877/) went online.
+- **17 Dec 2026:** The pages on [Cologne 1887](cipher-ads-cologne-1887/) and [Teplitz 1886](cipher-ads-teplitz-1886/) went online.
+- **14 Dec 2026:** We asked the Minor Planet Center about [2023 FR54](two-far-asteroids/).
+<!-- /news -->
+
+## Corrections
+
+We leave mistakes visible and say what changed.
+
+<!-- corrections -->
+- **24 Dec 2026:** findings.json and findings.md had fallen behind. They still said 82 faint asteroids and called the Ananke pair “not yet reported”, and the mirrored photos were missing. All three are fixed, and a [check script](tools/check.py) now compares the files.
+- **23 Dec 2026:** [Faint asteroids](faint-asteroids-2025/): 80, not 82. One was already catalogued, and one belongs to sightings that were already on file.
+- **22 Dec 2026:** [Le Figaro](cipher-ads-le-figaro-1876-1900/): Daniel Navarro Leiva had solved 49 of the 54 ads before us. The credit belongs to Navarro Leiva.
+<!-- /corrections -->
 
 ## Files
 
-- [findings.md](findings.md): all finds, tests, weak points, early leads and failed ideas in plain text
+- [findings.md](findings.md): all finds, tests, weak points and failed ideas in plain text
 - [findings.json](findings.json): the same as structured data
 - [SEALED.md](SEALED.md): fingerprints of finds that we are still checking
-- One subfolder per find, with its own README and data files
+- [tools/check.py](tools/check.py): checks that folders, lists and links agree. Run `python3 tools/check.py`
+- One folder per find, with its own README and data files
 
 Pictures are not included, because many belong to museums, libraries and newspapers. The linked pages show them with their credits.
 
