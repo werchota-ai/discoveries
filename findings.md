@@ -409,7 +409,7 @@ In the 19th century, couples who could not meet openly used the personal ads. Ma
 ### Madrid 1891 to 1909: “Mucho te quiero. Estoy muy triste.”
 
 - Status: **Candidate**. Only our own checks. No specialist has checked the readings.
-- How sure: **Likely**. Jacinto’s ads read well, but we have not seen the printed pages, and many words are missing in El Liberal. No native speaker or specialist has checked the readings.
+- How sure: **Likely**. Nine ads read on the printed page fit the keys, but one reader copied them, and the other ads rest on digitised text with many gaps. No native speaker or specialist has checked the readings.
 - Found: 25 Dec 2026
 - Identifiers: La Correspondencia de España, 22 and 24 September 1891; El Liberal (Madrid), 1908 to 1909; Biblioteca Nacional de España
 - Full proof: https://portal.werchota.ai/madrid-1891-1909/
@@ -423,6 +423,7 @@ In September 1891 Jacinto wrote in La Correspondencia de España: “I love you 
 
 - Jacinto, 22 and 24 September 1891: two digits are one letter
 - El Liberal, 16 May 1908 to 23 August 1909: the message runs from the end to the beginning, some words are also reversed, and digits are vowels (1 u, 2 o, 3 i, 4 e, 5 a)
+- In one ad, 23 August 1909, four more digits are letters (6 c, 7 r, 8 l, 9 m). They are learned from that short ad alone
 - The table has 37 dates. One of them, 10 January 1908, may belong to somebody else
 
 Example: `2035-291227-3034-22351434-1927` reads “Mucho te quiero” (English: “I love you very much”).
@@ -431,11 +432,12 @@ Example: `2035-291227-3034-22351434-1927` reads “Mucho te quiero” (English: 
 
 - Jacinto: the ad of 24 September was set aside and opened after the key was fixed. It read well. We had seen its numbers before, but took no letters from it
 - Jacinto: the best of 20,000 random keys was clearly worse
-- El Liberal: of all 120 ways to give five digits to five vowels, ours makes 46 of 166 coded words into dictionary words, the next best 28. No ad was set aside
+- Jacinto, printed page of 22 September: all 254 signs fit the key without a correction. The seven places where the digitised text did not fit were machine errors
+- El Liberal: of all 120 ways to give five digits to five vowels, ours turns 120 of 127 coded words from seven printed ads into words found in the newspaper, the next best 89. No ad was set aside
 
 **What is not proven**
 
-Everything rests on digitised text; we have not seen the printed pages. We cannot be sure that all the El Liberal ads are by one writer: the signature stands on ten dates, and the same digits for vowels appear in another paper in 1911. Gaps are marked […], guesses [ ] or (?).
+One reader, our AI, copied the nine printed ads; an independent second reading is missing. The other ads rest on digitised text. We cannot be sure that all the El Liberal ads are by one writer: the signature stands on eleven dates, and the same digits for vowels appear in another paper in 1911. Gaps are marked […], guesses [ ] or (?).
 
 ### Sacramento 1894 to 1896: thirteen secret ads that seem to be love messages
 
