@@ -35,6 +35,7 @@ Newest first in each topic. Every find has its own folder with the same five sec
 | [Vienna 1875: “Ich liebe dich mit Verzweiflung”, hidden in a number square](cipher-ads-vienna-1875/) | Three ads made only of numbers turn into love letters with a small alphabet square. | Solid | 15 Dec 2026 |
 | [Vienna 1870: “Meine theuerste Hermine!” Twelve ads, written in numbers](cipher-ads-vienna-1870/) | Twelve love letters in a newspaper, written in numbers, can be read again. | Likely | 14 Dec 2026 |
 | **Old data** | | | |
+| [Right number, wrong unit: bridges, dams and protected areas in three public databases](wrong-units-charts-dams/) | On US sea charts, 15 bridges are stored with feet as metres, so the chart shows three times the room there is. | Solid | 25 Dec 2026 |
 | [Uganda’s rain, 1911 to 1930](uganda-rain-1911-1930/) | Old printed rain tables hold gauges that are missing in the public typed archive. | Early lead | 16 Dec 2026 |
 | [A torn page in St. Gallen](st-gallen-torn-page/) | Two pieces of parchment in different volumes look like one leaf. | Early lead | 15 Dec 2026 |
 <!-- /finds -->
@@ -44,7 +45,7 @@ Newest first in each topic. Every find has its own folder with the same five sec
 <!-- scale -->
 | Word | What it means | Finds |
 |---|---|---|
-| **Solid** | The find holds in two separate ways, for example a sealed test and an independent repeat. | 7 |
+| **Solid** | The find holds in two separate ways, for example a sealed test and an independent repeat. | 8 |
 | **Likely** | Our own checks passed, but one independent proof is missing. | 11 |
 | **Early lead** | It fits, but there is too little to call it a find. | 3 |
 | **Known before us** | Somebody was first, and we name them. | 1 |
@@ -74,6 +75,7 @@ The dated news, the open corrections and the clear labels were inspired by [Bran
 ## News
 
 <!-- news -->
+- **25 Dec 2026:** New: [wrong units on sea charts, in the US list of dams and in the list of protected areas](wrong-units-charts-dams/). We wrote to the owners of all three on the same day.
 - **24 Dec 2026:** This front page is new: one table, one scale for how sure we are, and the same five sections for every find.
 - **24 Dec 2026:** Our [open list of lost asteroids](lost-asteroids-open-list/) is public: 142 matches, and 6 of them are now in the Minor Planet Center’s data. We don’t know whether that came from our report.
 - **23 Dec 2026:** New pages: [14 museum paintings](museum-gaps/), [works in three Vienna museums](vienna-museums/) and [thirteen secret ads from Sacramento](cipher-ads-sacramento-1894/).

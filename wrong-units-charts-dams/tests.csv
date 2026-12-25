@@ -1,0 +1,11 @@
+case,test,objects,factor,at_factor,expected_by_chance
+sea charts,"same bridge on two NOAA charts: fixed height",,3.2808,14,0.5
+sea charts,"same bridge on two NOAA charts: closed height",,3.2808,4,0
+sea charts,"same bridge on two NOAA charts: open height",,3.2808,3,0
+sea charts,"same bridge on two NOAA charts: width",,3.2808,23,2.0
+dams,Georgia against ResNet,2264,640,1008,110
+dams,Missouri against ResNet,2721,640,604,79
+dams,"Missouri: national number equal to the state's acre number",5253,640,4541,
+protected areas,"all sites: reported against mapped area",455899,100,10063,33
+protected areas,India,185908,100,9982,29
+protected areas,South Africa,1785,100,42,0

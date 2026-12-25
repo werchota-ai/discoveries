@@ -1,0 +1,31 @@
+nid_id,name,state,county,listed_square_miles,listed_divided_by_640,best_river_network_square_miles,fits_river_network_within_factor_2
+GA05026,H. C. Dodson INC. Irrigation Pond,GA,Tift,820.0,1.2812,1.3541,yes
+GA00104,Crawford Lake Dam,GA,Carroll,2100.0,3.2812,3.3547,yes
+GA03306,Akins Lake Dam,GA,Bulloch,745.0,1.1641,1.1697,yes
+GA01231,Stone Big Pond Dam,GA,Tattnall,436.0,0.6813,0.6729,yes
+GA03045,Ballinger Lake Dam,GA,Lee,266.0,0.4156,0.3983,yes
+GA04603,Napier Pond Dam,GA,Wilkinson,16020.0,25.0312,25.1323,yes
+GA03042,Horsehead Creek Lake Dam,GA,Macon,6660.0,10.4062,9.7334,yes
+GA01979,Lake Dow Dam,GA,Henry,2194.0,3.4281,3.4356,yes
+GA03440,Pate Pond Dam,GA,Irwin,385.0,0.6016,0.6496,yes
+GA00118,Tara Lake Dam,GA,Carroll,2489.0,3.8891,3.6606,yes
+GA04904,Andrews Lake Dam,GA,Randolph,2093.0,3.2703,3.2845,yes
+GA04326,Middle Oconee-Walnut Creek WS Structure # 16,GA,Jackson,695.0,1.0859,1.0853,yes
+GA01547,Collins Lake Dam,GA,Butts,278.0,0.4344,0.4318,yes
+GA05153,Melody Lake Dam,GA,Newton,280.0,0.4375,0.4136,yes
+GA00697,Sharp Mountain Creek W/S Str. #22,GA,Pickens,2357.0,3.6828,3.584,yes
+MO10552,Turkey Farm Lake Dam,MO,Boone,70.0,0.1094,1.8841,no
+MO20248,Warrensburg Country Club Lake Dam,MO,Johnson,750.0,1.1719,0.3216,no
+MO51430,Moniteau Creek WS Dam M- 58,MO,Howard,262.4,0.41,0.2771,yes
+MO11635,Peterson Lake Dam,MO,Saline,27.0,0.0422,0.37,no
+MO30767,Peters Lake Dam,MO,Franklin,70.0,0.1094,0.4237,no
+MO10458,Panther Creek Watershed Dam F- 10,MO,Harrison,295.0,0.4609,0.3776,yes
+MO51410,Thomas Dam,MO,Monroe,80.0,0.125,0.3107,no
+MO50318,Troublesome Creek Watershed Dam S- 58,MO,Lewis,100.0,0.1562,0.546,no
+MO30415,Porter Lake Dam,MO,Jefferson,150.0,0.2344,0.234,yes
+MO20722,Norfleet Lake Dam,MO,Henry,200.0,0.3125,0.2284,yes
+MO31601,Ahmad Lake Dam,MO,Gasconade,16.0,0.025,0.99,no
+MO50607,Delbert Lee Cobb Dam,MO,Cape Girardeau,121.6,0.19,0.5241,no
+MO20559,Martens Lake Dam,MO,Bates,155.0,0.2422,0.2234,yes
+MO51078,Big Creek-Hurricane Creek R-  1,MO,Carroll,120.32,0.188,0.3825,no
+MO51269,Moniteau Creek WS Dam M- 94,MO,Randolph,165.0,0.2578,0.2003,yes

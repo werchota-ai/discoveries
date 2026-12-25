@@ -1,6 +1,6 @@
 # What AI found in public archives
 
-Author: Malcolm Werchota, werchota.ai, Bregenz, Austria (malcolm@werchota.ai). Status: 24 December 2026. Website: https://portal.werchota.ai/discoveries/
+Author: Malcolm Werchota, werchota.ai, Bregenz, Austria (malcolm@werchota.ai). Status: 25 December 2026. Website: https://portal.werchota.ai/discoveries/
 
 This file is built from findings.json. Please do not edit it by hand.
 
@@ -38,6 +38,7 @@ This file is built from findings.json. Please do not edit it by hand.
 | Teplitz 1886: “Meine Marie!”, a storm, and her answer with a place to meet | Solid | Passed our sealed test | No specialist has checked the reading | https://portal.werchota.ai/teplitz-1886/ |
 | Vienna 1875: “Ich liebe dich mit Verzweiflung”, hidden in a number square | Solid | Passed our sealed test | Reported by Der Standard on 19 December 2026. No specialist has checked the reading | https://portal.werchota.ai/wien-1875/ |
 | Vienna 1870: “Meine theuerste Hermine!” Twelve ads, written in numbers | Likely | Passed our sealed test | Reported by Der Standard on 19 December 2026. No specialist has checked the full reading | https://portal.werchota.ai/wien-1870/ |
+| Right number, wrong unit: bridges, dams and protected areas in three public databases | Solid | Candidate | Reported to the three owners on 25 December 2026, no answer on the point yet | https://portal.werchota.ai/wrong-units/ |
 | Uganda’s rain, 1911 to 1930 | Early lead | Early lead | Not a finished find | https://portal.werchota.ai/discoveries/ |
 | A torn page in St. Gallen | Early lead | Early lead | Not a finished find | https://portal.werchota.ai/discoveries/ |
 
@@ -641,6 +642,41 @@ Part of the key shifts by one place after the first ad (the letters R to W), and
 
 Old paper holds numbers and texts that are hard to search.
 
+### Right number, wrong unit: bridges, dams and protected areas in three public databases
+
+- Status: **Candidate**. Reported to the three owners on 25 December 2026, no answer on the point yet.
+- How sure: **Solid**. Each case holds in two separate ways: a pile at one fixed factor, and official sources that give the same number in the other unit.
+- Found: 25 Dec 2026
+- Identifiers: NOAA ENC cells such as US5BIXEC, NID numbers and page addresses are in the tables
+- Full proof: https://portal.werchota.ai/wrong-units/
+- Folder: https://github.com/werchota-ai/discoveries/tree/main/wrong-units-charts-dams
+- Data: [The 15 bridges (CSV)](https://github.com/werchota-ai/discoveries/blob/main/wrong-units-charts-dams/bridges.csv)
+- Data: [Power cables and dangers (CSV)](https://github.com/werchota-ai/discoveries/blob/main/wrong-units-charts-dams/dangers.csv)
+- Data: [What stood there on 25 December 2026, with checksums (CSV)](https://github.com/werchota-ai/discoveries/blob/main/wrong-units-charts-dams/proof.csv)
+- Data: [All tests (CSV)](https://github.com/werchota-ai/discoveries/blob/main/wrong-units-charts-dams/tests.csv)
+- Data: [30 dams read by hand (CSV)](https://github.com/werchota-ai/discoveries/blob/main/wrong-units-charts-dams/dams_30_by_hand.csv)
+- Data: [Program: clearances and depths in one chart cell](https://github.com/werchota-ai/discoveries/blob/main/wrong-units-charts-dams/check_cell.py)
+- Data: [Program: the national dam list against Missouri's list](https://github.com/werchota-ai/discoveries/blob/main/wrong-units-charts-dams/check_dams.py)
+
+In three big public databases some numbers are right, but the unit is wrong. On official US sea charts, some bridge heights in feet are stored as metres. A bridge that is 20 feet high then looks 20 metres high. In the US dam list, acres stand in a column for square miles. In the world list of protected areas, hectares stand in a column for square kilometres.
+
+**What we found**
+
+- **Sea charts (NOAA ENC):** for seven bridges we found only the wrong height in the chart files
+- For eight more bridges, one chart file is wrong and another NOAA chart file has the right height
+- **Dams (US National Inventory of Dams):** 4,541 of 5,253 Missouri dams have the very same number as the state's own list, and the state's list is in acres. In Georgia about 900 of 2,264 tested dams show the same factor
+- **Protected areas (WDPA, December 2026):** 10,063 sites have a reported area 100 times their mapped area, 9,982 of them in India. In one state, Karnataka, 9,652 forests add up to 3.38 million km², and the whole state has 0.19 million
+
+**How we tested it**
+
+- Same object in two public sources, one number divided by the other. A unit slip makes a pile at one fixed factor: 3.28, 640 or 100
+- By chance we would expect 33 protected areas at the factor 100. There are 10,063. The other tests are in [tests.csv](https://github.com/werchota-ai/discoveries/blob/main/wrong-units-charts-dams/tests.csv)
+- The rules were written down before the confirming sources were opened. Two separate programs did the counting
+
+**What is not proven**
+
+These are our own checks. We did not measure any bridge, cable or depth. For most cables we have one second source, the paper chart. Seven of the thirteen dangers rest on a second chart from the same survey, without the survey report. Bridges change, and a book can be old. We read the chart files, not every app that shows them. That tables were handed over in one unit and stored in another is our assumption. For Georgia we have no state list, so "about 900" is the pile minus chance. For India the reported area is not fully independent of the mapped one, so the sum for the state counts more than the ratio.
+
 ### Uganda’s rain, 1911 to 1930
 
 - Status: **Early lead**. Not a finished find.
@@ -691,6 +727,7 @@ No manuscript expert has checked the pair, and our literature search is not comp
 
 ## News
 
+- **25 Dec 2026:** New: [wrong units on sea charts, in the US list of dams and in the list of protected areas](https://github.com/werchota-ai/discoveries/blob/main/wrong-units-charts-dams/). We wrote to the owners of all three on the same day.
 - **24 Dec 2026:** This front page is new: one table, one scale for how sure we are, and the same five sections for every find.
 - **24 Dec 2026:** Our [open list of lost asteroids](https://github.com/werchota-ai/discoveries/blob/main/lost-asteroids-open-list/) is public: 142 matches, and 6 of them are now in the Minor Planet Center’s data. We don’t know whether that came from our report.
 - **23 Dec 2026:** New pages: [14 museum paintings](https://github.com/werchota-ai/discoveries/blob/main/museum-gaps/), [works in three Vienna museums](https://github.com/werchota-ai/discoveries/blob/main/vienna-museums/) and [thirteen secret ads from Sacramento](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-sacramento-1894/).
