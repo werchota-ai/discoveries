@@ -32,8 +32,9 @@ In September 1891 Jacinto wrote in La Correspondencia de España: “I love you 
 
 We found no earlier reading of these ads, but our search can have missed one. In 2009 Paulino Valderas Braojos [solved the coded signature](https://elmatenavegante.blogspot.com/2009/04/mensajes-cifrados-1.html) of another Spanish love ad.
 
-Others wrote about such ads without solving a code:
+Others wrote about ads like these without solving a code:
 
+- Elena Leal Abad, University of Seville: [the language of 1,389 commercial ads](https://idus.us.es/server/api/core/bitstreams/ca562d89-6010-408d-9368-178e60add787/content) in La Correspondencia de España, 1860 to 1925.
 - Eduardo Bravo, 2020: [ads in Mundo Gráfico](http://www.agenteprovocador.es/publicaciones/anuncios-telegraficos-el-wallapop-twitter-tinder-y-grindr-de-principios-del-siglo-xx), one of them with words in code (“Hgm2”, “nospung”, “Noptxy”). We know of no solution.
 - Joaquín Barberá and Enrique López Marín, 1892: in the play [¡Mañana… será otro día!](https://archive.org/details/maanaserotrodabo02valv) a character reads the Avisos útiles of La Correspondencia in case Adela has written.
 - Adrià Molina, Joana Maria Pujadas-Mora, Paul Puschmann and Josep Lladós, 2024: [a method](https://doi.org/10.1080/1081602X.2024.2416946) for pulling marriage ads out of a digitised Spanish newspaper.
