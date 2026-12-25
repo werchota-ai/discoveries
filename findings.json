@@ -495,6 +495,50 @@
    ]
   },
   {
+   "id": "madrid-1891",
+   "group": "ads",
+   "folder": "cipher-ads-madrid-1891-1909",
+   "title": "Madrid 1891 to 1909: “Mucho te quiero. Estoy muy triste.”",
+   "plain": "A man called Jacinto wrote to a woman through a Madrid newspaper, in numbers. Another man did the same in El Liberal, in more than thirty ads.",
+   "certainty": "Likely",
+   "certainty_reason": "Jacinto’s ads read well, but we have not seen the printed pages, and many words are missing in El Liberal. No native speaker or specialist has checked the readings.",
+   "found": "2026-12-25",
+   "status": "Candidate",
+   "status_detail": "Only our own checks. No specialist has checked the readings",
+   "summary": "In September 1891 Jacinto wrote in La Correspondencia de España: “I love you very much. I am very sad.” From 1908 to 1909 a man who sometimes signed “H. de S.” placed ads in El Liberal. We found no answer from her.",
+   "facts": [
+    "Jacinto, 22 and 24 September 1891: two digits are one letter",
+    "El Liberal, 16 May 1908 to 23 August 1909: the message runs from the end to the beginning, some words are also reversed, and digits are vowels (1 u, 2 o, 3 i, 4 e, 5 a)",
+    "The table has 37 dates. One of them, 10 January 1908, may belong to somebody else"
+   ],
+   "tests": [
+    "Jacinto: the ad of 24 September was set aside and opened after the key was fixed. It read well. We had seen its numbers before, but took no letters from it",
+    "Jacinto: the best of 20,000 random keys was clearly worse",
+    "El Liberal: of all 120 ways to give five digits to five vowels, ours makes 46 of 166 coded words into dictionary words, the next best 28. No ad was set aside"
+   ],
+   "weak_points": "Everything rests on digitised text; we have not seen the printed pages. We cannot be sure that all the El Liberal ads are by one writer: the signature stands on ten dates, and the same digits for vowels appear in another paper in 1911. Gaps are marked […], guesses [ ] or (?).",
+   "identifiers": "La Correspondencia de España, 22 and 24 September 1891; El Liberal (Madrid), 1908 to 1909; Biblioteca Nacional de España",
+   "proof": "https://portal.werchota.ai/madrid-1891-1909/",
+   "data": [
+    {
+     "name": "Table of 37 dates in El Liberal",
+     "file": "el_liberal_1908_1909.csv",
+     "url": "https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-madrid-1891-1909/el_liberal_1908_1909.csv"
+    },
+    {
+     "name": "Small program that turns Jacinto’s digits into letters",
+     "file": "decode.py",
+     "url": "https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-madrid-1891-1909/decode.py"
+    }
+   ],
+   "check": [
+    "Run `python3 decode.py`. It turns the uncorrected digits into letters.",
+    "Compare with [the table of 37 dates](el_liberal_1908_1909.csv): digitised text, our reading and two translations.",
+    "Look up the issues in the [newspaper library of the Biblioteca Nacional de España](https://hemerotecadigital.bne.es/). If the printed page says something else, please tell us."
+   ],
+   "example": "`2035-291227-3034-22351434-1927` reads “Mucho te quiero” (English: “I love you very much”)."
+  },
+  {
    "id": "sacramento-1894",
    "group": "ads",
    "folder": "cipher-ads-sacramento-1894",
@@ -932,6 +976,10 @@
   }
  ],
  "news": [
+  {
+   "date": "2026-12-25",
+   "text": "New: [secret love ads in two Madrid newspapers, 1891 to 1909](cipher-ads-madrid-1891-1909/), with all 37 dates from El Liberal as a table."
+  },
   {
    "date": "2026-12-25",
    "text": "New: [wrong units on sea charts, in the US list of dams and in the list of protected areas](wrong-units-charts-dams/). We wrote to the owners of all three on the same day."

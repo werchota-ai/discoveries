@@ -26,6 +26,7 @@ Newest first in each topic. Every find has its own folder with the same five sec
 | [Ten museum paintings whose photo is the wrong way round](mirrored-museum-photos/) | Ten public photos of paintings are mirror images, most likely a slip when they were scanned. | Solid | 22 Dec 2026 |
 | [A painting at the Met appears to be one the Nazis seized in Vienna in 1938](met-brest-1773/) | The cracks in the paint match a photograph taken in Vienna about 1938. | Likely | 21 Dec 2026 |
 | **Ciphers** | | | |
+| [Madrid 1891 to 1909: “Mucho te quiero. Estoy muy triste.”](cipher-ads-madrid-1891-1909/) | A man called Jacinto wrote to a woman through a Madrid newspaper, in numbers. Another man did the same in El Liberal, in more than thirty ads. | Likely | 25 Dec 2026 |
 | [Sacramento 1894 to 1896: thirteen secret ads that seem to be love messages](cipher-ads-sacramento-1894/) | One secret alphabet turns thirteen newspaper ads into love messages. | Solid | 23 Dec 2026 |
 | [Paris and Marseille 1893 to 1905: five series, until a newspaper refused cipher](cipher-ads-paris-marseille-1893-1905/) | 252 coded ads in three French newspapers can be read with four simple keys. | Likely | 18 Dec 2026 |
 | [Le Figaro 1876 to 1900: an independent check of solutions that Daniel Navarro Leiva published first](cipher-ads-le-figaro-1876-1900/) | We solved these ads too, but Daniel Navarro Leiva had published most of them first. | Known before us | 18 Dec 2026 |
@@ -46,7 +47,7 @@ Newest first in each topic. Every find has its own folder with the same five sec
 | Word | What it means | Finds |
 |---|---|---|
 | **Solid** | The find holds in two separate ways, for example a sealed test and an independent repeat. | 8 |
-| **Likely** | Our own checks passed, but one independent proof is missing. | 11 |
+| **Likely** | Our own checks passed, but one independent proof is missing. | 12 |
 | **Early lead** | It fits, but there is too little to call it a find. | 3 |
 | **Known before us** | Somebody was first, and we name them. | 1 |
 | **Confirmed** | Someone outside our team has checked it and agrees. No find is here yet. | 0 |
@@ -75,6 +76,7 @@ The dated news, the open corrections and the clear labels were inspired by [Bran
 ## News
 
 <!-- news -->
+- **25 Dec 2026:** New: [secret love ads in two Madrid newspapers, 1891 to 1909](cipher-ads-madrid-1891-1909/), with all 37 dates from El Liberal as a table.
 - **25 Dec 2026:** New: [wrong units on sea charts, in the US list of dams and in the list of protected areas](wrong-units-charts-dams/). We wrote to the owners of all three on the same day.
 - **24 Dec 2026:** This front page is new: one table, one scale for how sure we are, and the same five sections for every find.
 - **24 Dec 2026:** Our [open list of lost asteroids](lost-asteroids-open-list/) is public: 142 matches, and 6 of them are now in the Minor Planet Center’s data. We don’t know whether that came from our report.

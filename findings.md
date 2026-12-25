@@ -30,6 +30,7 @@ This file is built from findings.json. Please do not edit it by hand.
 | Six more museum paintings very probably have a missing wartime chapter | Likely | Candidate | No museum has confirmed it | https://portal.werchota.ai/wartime-paintings/ |
 | Ten museum paintings whose photo is the wrong way round | Solid | Candidate | The owners of the photos have not confirmed it yet | https://github.com/werchota-ai/discoveries/tree/main/mirrored-museum-photos |
 | A painting at the Met appears to be one the Nazis seized in Vienna in 1938 | Likely | Candidate | We wrote to the museum on 21 December 2026. No outside specialist has confirmed it | https://portal.werchota.ai/brest-1773/ |
+| Madrid 1891 to 1909: “Mucho te quiero. Estoy muy triste.” | Likely | Candidate | Only our own checks. No specialist has checked the readings | https://portal.werchota.ai/madrid-1891-1909/ |
 | Sacramento 1894 to 1896: thirteen secret ads that seem to be love messages | Solid | Passed our sealed test | A candidate reading. No specialist has checked it | https://portal.werchota.ai/sacramento-1894/ |
 | Paris and Marseille 1893 to 1905: five series, until a newspaper refused cipher | Likely | Passed our sealed test | No specialist has checked the reading | https://portal.werchota.ai/paris-1905/ |
 | Le Figaro 1876 to 1900: an independent check of solutions that Daniel Navarro Leiva published first | Known before us | Solved earlier by someone else | No specialist has checked the readings | https://portal.werchota.ai/figaro-1876-1900/ |
@@ -405,6 +406,37 @@ No conservator has compared the two. A second version of the picture has to be r
 
 In the 19th century, couples who could not meet openly used the personal ads. Many of these messages had stayed unread, as far as we know.
 
+### Madrid 1891 to 1909: “Mucho te quiero. Estoy muy triste.”
+
+- Status: **Candidate**. Only our own checks. No specialist has checked the readings.
+- How sure: **Likely**. Jacinto’s ads read well, but we have not seen the printed pages, and many words are missing in El Liberal. No native speaker or specialist has checked the readings.
+- Found: 25 Dec 2026
+- Identifiers: La Correspondencia de España, 22 and 24 September 1891; El Liberal (Madrid), 1908 to 1909; Biblioteca Nacional de España
+- Full proof: https://portal.werchota.ai/madrid-1891-1909/
+- Folder: https://github.com/werchota-ai/discoveries/tree/main/cipher-ads-madrid-1891-1909
+- Data: [Table of 37 dates in El Liberal](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-madrid-1891-1909/el_liberal_1908_1909.csv)
+- Data: [Small program that turns Jacinto’s digits into letters](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-madrid-1891-1909/decode.py)
+
+In September 1891 Jacinto wrote in La Correspondencia de España: “I love you very much. I am very sad.” From 1908 to 1909 a man who sometimes signed “H. de S.” placed ads in El Liberal. We found no answer from her.
+
+**What we found**
+
+- Jacinto, 22 and 24 September 1891: two digits are one letter
+- El Liberal, 16 May 1908 to 23 August 1909: the message runs from the end to the beginning, some words are also reversed, and digits are vowels (1 u, 2 o, 3 i, 4 e, 5 a)
+- The table has 37 dates. One of them, 10 January 1908, may belong to somebody else
+
+Example: `2035-291227-3034-22351434-1927` reads “Mucho te quiero” (English: “I love you very much”).
+
+**How we tested it**
+
+- Jacinto: the ad of 24 September was set aside and opened after the key was fixed. It read well. We had seen its numbers before, but took no letters from it
+- Jacinto: the best of 20,000 random keys was clearly worse
+- El Liberal: of all 120 ways to give five digits to five vowels, ours makes 46 of 166 coded words into dictionary words, the next best 28. No ad was set aside
+
+**What is not proven**
+
+Everything rests on digitised text; we have not seen the printed pages. We cannot be sure that all the El Liberal ads are by one writer: the signature stands on ten dates, and the same digits for vowels appear in another paper in 1911. Gaps are marked […], guesses [ ] or (?).
+
 ### Sacramento 1894 to 1896: thirteen secret ads that seem to be love messages
 
 - Status: **Passed our sealed test**. A candidate reading. No specialist has checked it.
@@ -727,6 +759,7 @@ No manuscript expert has checked the pair, and our literature search is not comp
 
 ## News
 
+- **25 Dec 2026:** New: [secret love ads in two Madrid newspapers, 1891 to 1909](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-madrid-1891-1909/), with all 37 dates from El Liberal as a table.
 - **25 Dec 2026:** New: [wrong units on sea charts, in the US list of dams and in the list of protected areas](https://github.com/werchota-ai/discoveries/blob/main/wrong-units-charts-dams/). We wrote to the owners of all three on the same day.
 - **24 Dec 2026:** This front page is new: one table, one scale for how sure we are, and the same five sections for every find.
 - **24 Dec 2026:** Our [open list of lost asteroids](https://github.com/werchota-ai/discoveries/blob/main/lost-asteroids-open-list/) is public: 142 matches, and 6 of them are now in the Minor Planet Center’s data. We don’t know whether that came from our report.
