@@ -1,6 +1,6 @@
 # What AI found in public archives
 
-Author: Malcolm Werchota, werchota.ai, Bregenz, Austria (malcolm@werchota.ai). Status: 25 December 2026. Website: https://portal.werchota.ai/discoveries/
+Author: Malcolm Werchota, werchota.ai, Bregenz, Austria (malcolm@werchota.ai). Status: 28 December 2026. Website: https://portal.werchota.ai/discoveries/
 
 This file is built from findings.json. Please do not edit it by hand.
 
@@ -33,7 +33,7 @@ This file is built from findings.json. Please do not edit it by hand.
 | Madrid 1891 to 1909: “Mucho te quiero. Estoy muy triste.” | Likely | Candidate | Only our own checks. No specialist has checked the readings | https://portal.werchota.ai/madrid-1891-1909/ |
 | Sacramento 1894 to 1896: thirteen secret ads that seem to be love messages | Solid | Passed our sealed test | A candidate reading. No specialist has checked it | https://portal.werchota.ai/sacramento-1894/ |
 | Paris and Marseille 1893 to 1905: five series, until a newspaper refused cipher | Likely | Passed our sealed test | No specialist has checked the reading | https://portal.werchota.ai/paris-1905/ |
-| Le Figaro 1876 to 1900: an independent check of solutions that Daniel Navarro Leiva published first | Known before us | Solved earlier by someone else | No specialist has checked the readings | https://portal.werchota.ai/figaro-1876-1900/ |
+| Le Figaro 1876 to 1900: an independent check of solutions that Daniel Navarro Leiva published first | Known before us | Solved earlier by someone else | Didier Müller has looked at the four ads of 1886 to 1888 and of 1896 and improved our reading. No outside expert has checked the others | https://portal.werchota.ai/figaro-1876-1900/ |
 | Linz 1877: longing for “my dearest Kobold”, and fear of meeting her fiancé | Solid | Passed our sealed test | No specialist has checked the reading | https://portal.werchota.ai/linz-1877/ |
 | Cologne 1887: a correspondence in eight ads, and the question “Is 7 possible?” | Solid | Passed our sealed test | No specialist has checked the reading | https://portal.werchota.ai/koeln-1887/ |
 | Teplitz 1886: “Meine Marie!”, a storm, and her answer with a place to meet | Solid | Passed our sealed test | No specialist has checked the reading | https://portal.werchota.ai/teplitz-1886/ |
@@ -347,7 +347,7 @@ Nazi officials photographed the art they took or bought. We let the pictures sea
 
 **What is not proven**
 
-No museum, conservator or provenance specialist has checked these. The records show that all six went back to France after the war. Nothing here says who owns a painting today, or that a museum did something wrong. The Montreal “Christ” is 118.8 cm high today, but 113 cm in the wartime record. The Met’s text for “Nuns at Work” has changed since June 2026, and we have not read the new version.
+No museum, conservator or provenance specialist has checked these. The records show that all six went back to France after the war. Nothing here says who owns a painting today, or that a museum did something wrong. The Montreal “Christ” is 118.8 cm high today, but 113 cm in the wartime record. We read the Met’s text for “Nuns at Work” again on 26 December 2026: it still begins in Rome in 1953.
 
 ### Ten museum paintings whose photo is the wrong way round
 
@@ -504,7 +504,7 @@ Only two of the five forecasts clearly matched, and one matched in part. For thr
 
 ### Le Figaro 1876 to 1900: an independent check of solutions that Daniel Navarro Leiva published first
 
-- Status: **Solved earlier by someone else**. No specialist has checked the readings.
+- Status: **Solved earlier by someone else**. Didier Müller has looked at the four ads of 1886 to 1888 and of 1896 and improved our reading. No outside expert has checked the others.
 - How sure: **Known before us**. Daniel Navarro Leiva published 49 of the 54 solutions before we did.
 - Found: 18 Dec 2026
 - Identifiers: Collection Didier Müller, apprendre-en-ligne.net; Le Figaro, BnF / Gallica
@@ -516,7 +516,7 @@ Correction, 22 December 2026: Daniel Navarro Leiva had already solved 49 of the 
 
 **What we found**
 
-- 4 series read and tested on a sealed ad. Three have a letter key. The fourth is written in the initials of Catholic prayers
+- 4 series read and tested on a sealed ad. Three have a letter key. The fourth cuts each word to its first letter: a declaration of love whose phrases recall prayers (corrected on 26 December 2026 after a remark by Didier Müller)
 - Navarro Leiva’s solutions are public at github.com/Dani-Navarr0/Ciphers. For only five ads did we find no solution older than ours: three addressed to “Marie” (1886 to 1888), one of 4 August 1896 and one of 24 September 1881
 - Many remaining ads are private codebooks, initials or agreed signals. Without the shared book, no key opens them
 
@@ -776,6 +776,8 @@ No manuscript expert has checked the pair, and our literature search is not comp
 
 ## Corrections
 
+- **28 Dec 2026:** [Le Figaro](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-le-figaro-1876-1900/): we had read the ads to “Marie” (1886 to 1888) as prayers. Didier Müller corrected us on 26 December 2026: it is more likely a declaration of love to a woman called Marie.
+- **28 Dec 2026:** [Wartime paintings](https://github.com/werchota-ai/discoveries/blob/main/wartime-paintings/): we had written that the Met’s text for “Nuns at Work” has changed and that we had not read the new version. We read it again on 26 December 2026: it still begins in Rome in 1953.
 - **24 Dec 2026:** findings.json and findings.md had fallen behind. They still said 82 faint asteroids and called the Ananke pair “not yet reported”, and the mirrored photos were missing. All three are fixed, and a [check script](https://github.com/werchota-ai/discoveries/blob/main/tools/check.py) now compares the files.
 - **23 Dec 2026:** [Faint asteroids](https://github.com/werchota-ai/discoveries/blob/main/faint-asteroids-2025/): 80, not 82. One was already catalogued, and one belongs to sightings that were already on file.
 - **22 Dec 2026:** [Le Figaro](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-le-figaro-1876-1900/): Daniel Navarro Leiva had solved 49 of the 54 ads before us. The credit belongs to Navarro Leiva.

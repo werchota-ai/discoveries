@@ -1,8 +1,10 @@
 # Le Figaro 1876 to 1900: an independent check of solutions that Daniel Navarro Leiva published first
 
 > **Correction, 22 December 2026:** Daniel Navarro Leiva had solved 49 of the 54 ads before us. The credit belongs to Navarro Leiva.
+>
+> **Correction, 26 December 2026:** We had read the ads to “Marie” (1886 to 1888) as prayers. Didier Müller corrected us: it is more likely a declaration of love to a woman called Marie.
 
-**Status: Solved earlier by someone else.** No specialist has checked the readings.
+**Status: Solved earlier by someone else.** Didier Müller has looked at the four ads of 1886 to 1888 and of 1896 and improved our reading. No outside expert has checked the others.
 
 **Certainty: Known before us.** Daniel Navarro Leiva published 49 of the 54 solutions before we did.
 
@@ -14,7 +16,7 @@ Correction, 22 December 2026: Daniel Navarro Leiva had already solved 49 of the 
 
 ### What we found
 
-- 4 series read and tested on a sealed ad. Three have a letter key. The fourth is written in the initials of Catholic prayers
+- 4 series read and tested on a sealed ad. Three have a letter key. The fourth cuts each word to its first letter: a declaration of love whose phrases recall prayers (corrected on 26 December 2026 after a remark by Didier Müller)
 - Navarro Leiva’s solutions are public at github.com/Dani-Navarr0/Ciphers. For only five ads did we find no solution older than ours: three addressed to “Marie” (1886 to 1888), one of 4 August 1896 and one of 24 September 1881
 - Many remaining ads are private codebooks, initials or agreed signals. Without the shared book, no key opens them
 

@@ -95,6 +95,8 @@ The dated news, the open corrections and the clear labels were inspired by [Bran
 We leave mistakes visible and say what changed.
 
 <!-- corrections -->
+- **28 Dec 2026:** [Le Figaro](cipher-ads-le-figaro-1876-1900/): we had read the ads to “Marie” (1886 to 1888) as prayers. Didier Müller corrected us on 26 December 2026: it is more likely a declaration of love to a woman called Marie.
+- **28 Dec 2026:** [Wartime paintings](wartime-paintings/): we had written that the Met’s text for “Nuns at Work” has changed and that we had not read the new version. We read it again on 26 December 2026: it still begins in Rome in 1953.
 - **24 Dec 2026:** findings.json and findings.md had fallen behind. They still said 82 faint asteroids and called the Ananke pair “not yet reported”, and the mirrored photos were missing. All three are fixed, and a [check script](tools/check.py) now compares the files.
 - **23 Dec 2026:** [Faint asteroids](faint-asteroids-2025/): 80, not 82. One was already catalogued, and one belongs to sightings that were already on file.
 - **22 Dec 2026:** [Le Figaro](cipher-ads-le-figaro-1876-1900/): Daniel Navarro Leiva had solved 49 of the 54 ads before us. The credit belongs to Navarro Leiva.

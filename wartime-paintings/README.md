@@ -26,7 +26,7 @@ Nazi officials photographed the art they took or bought. We let the pictures sea
 
 ## What is not proven
 
-No museum, conservator or provenance specialist has checked these. The records show that all six went back to France after the war. Nothing here says who owns a painting today, or that a museum did something wrong. The Montreal “Christ” is 118.8 cm high today, but 113 cm in the wartime record. The Met’s text for “Nuns at Work” has changed since June 2026, and we have not read the new version.
+No museum, conservator or provenance specialist has checked these. The records show that all six went back to France after the war. Nothing here says who owns a painting today, or that a museum did something wrong. The Montreal “Christ” is 118.8 cm high today, but 113 cm in the wartime record. We read the Met’s text for “Nuns at Work” again on 26 December 2026: it still begins in Rome in 1953.
 
 ## How to check it yourself
 

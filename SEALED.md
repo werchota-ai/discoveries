@@ -19,3 +19,7 @@ These finds are not published yet, because we are still checking them or have no
 [SEALED_asteroid_matches_2026-12-24.txt](SEALED_asteroid_matches_2026-12-24.txt) holds one fingerprint for each of 7,407 asteroid matches that are ready but not reported to the Minor Planet Center yet: 259 lost asteroids, 724 asteroids with two names, 2,239 groups without a name and 4,185 well-known asteroids. All of them are candidates.
 
 When we report a match, we open its line on the [open list](https://portal.werchota.ai/asteroid-list/). Anyone can then compute the fingerprint and compare it with this file. The file is a copy from the day of sealing and will not be changed.
+
+## Asteroid matches, 25 December 2026
+
+[SEALED_asteroid_matches_2026-12-25.txt](SEALED_asteroid_matches_2026-12-25.txt) holds the fingerprints of 336 more lost asteroids, L0260 to L0595. They were sealed on 25 December 2026 and added here on 28 December 2026. All of them are candidates, and none is reported to the Minor Planet Center yet. The rules are the same as above: we open a line when we report the match, and this file will not be changed.
