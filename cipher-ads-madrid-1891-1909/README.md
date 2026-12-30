@@ -41,6 +41,10 @@ Others wrote about ads like these without solving a code:
 - Joaquín Barberá and Enrique López Marín, 1892: in the play [¡Mañana… será otro día!](https://archive.org/details/maanaserotrodabo02valv) a character reads the Avisos útiles of La Correspondencia in case Adela has written.
 - Adrià Molina, Joana Maria Pujadas-Mora, Paul Puschmann and Josep Lladós, 2024: [a method](https://doi.org/10.1080/1081602X.2024.2416946) for pulling marriage ads out of a digitised Spanish newspaper.
 
+### Published by others
+
+The GitHub user coforfe published many of the same El Liberal notices of 1908 to 1909 on 29 December 2026 at 12:28 CET ([cyphersolver, no. 4994](https://github.com/dbourdeau/cyphersolver/issues/4994), [own collection](https://github.com/coforfe/anuncios-en-clave)). 21 of our 37 dates are in both tables (compared on 30 December 2026). Our page has been public since 25 December 2026. Where the two readings differ, please compare both with the printed page. This is not a race: several people with similar tools now read such texts at about the same time.
+
 ## What is not proven
 
 One reader, our AI, copied the nine printed ads; an independent second reading is missing. The other ads rest on digitised text. We cannot be sure that all the El Liberal ads are by one writer: the signature stands on eleven dates, and the same digits for vowels appear in another paper in 1911. Gaps are marked […], guesses [ ] or (?).

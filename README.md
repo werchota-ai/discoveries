@@ -26,6 +26,10 @@ Newest first in each topic. Every find has its own folder with the same five sec
 | [Ten museum paintings whose photo is the wrong way round](mirrored-museum-photos/) | Ten public photos of paintings are mirror images, most likely a slip when they were scanned. | Solid | 22 Dec 2026 |
 | [A painting at the Met appears to be one the Nazis seized in Vienna in 1938](met-brest-1773/) | The cracks in the paint match a photograph taken in Vienna about 1938. | Likely | 21 Dec 2026 |
 | **Ciphers** | | | |
+| [New York and Chicago 1871 to 1879: “Letter concealed in box of bonbon 14th by express”](cipher-ads-new-york-1876/) | Five short coded notices in two American newspapers can be read with four simple keys. One was published by somebody else hours before us. | Likely | 26 Dec 2026 |
+| [Oslo 1913: “I love you more than life”, three “Halo!” notices and four from other years](cipher-ads-oslo-1913/) | A man wrote to a woman through Aftenposten in a secret alphabet. Notices from Stavanger, Arendal and Oslo hide their words in numbers. | Likely | 26 Dec 2026 |
+| [Gothenburg 1874: “Many children, and a big house”, a stranger’s wish in secret numbers](cipher-ads-gothenburg-1874/) | Alfred congratulated Ada in a newspaper, in numbers. Three days later a stranger who had solved the code answered in it. | Likely | 26 Dec 2026 |
+| [Copenhagen 1866 and 1873: “Father is at home”, and a circle of friends whose key got out](cipher-ads-copenhagen-1866/) | Jacobo and Julie arranged a meeting in numbers. Seven years later a circle of friends used another number code, until the key was out. | Likely | 26 Dec 2026 |
 | [Madrid 1891 to 1909: “Mucho te quiero. Estoy muy triste.”](cipher-ads-madrid-1891-1909/) | A man called Jacinto wrote to a woman through a Madrid newspaper, in numbers. Another man did the same in El Liberal, in more than thirty ads. | Likely | 25 Dec 2026 |
 | [Sacramento 1894 to 1896: thirteen secret ads that seem to be love messages](cipher-ads-sacramento-1894/) | One secret alphabet turns thirteen newspaper ads into love messages. | Solid | 23 Dec 2026 |
 | [Paris and Marseille 1893 to 1905: five series, until a newspaper refused cipher](cipher-ads-paris-marseille-1893-1905/) | 252 coded ads in three French newspapers can be read with four simple keys. | Likely | 18 Dec 2026 |
@@ -47,7 +51,7 @@ Newest first in each topic. Every find has its own folder with the same five sec
 | Word | What it means | Finds |
 |---|---|---|
 | **Solid** | The find holds in two separate ways, for example a sealed test and an independent repeat. | 8 |
-| **Likely** | Our own checks passed, but one independent proof is missing. | 12 |
+| **Likely** | Our own checks passed, but one independent proof is missing. | 16 |
 | **Early lead** | It fits, but there is too little to call it a find. | 3 |
 | **Known before us** | Somebody was first, and we name them. | 1 |
 | **Confirmed** | Someone outside our team has checked it and agrees. No find is here yet. | 0 |
@@ -76,6 +80,8 @@ The dated news, the open corrections and the clear labels were inspired by [Bran
 ## News
 
 <!-- news -->
+- **30 Dec 2026:** New: secret notices from [New York and Chicago](cipher-ads-new-york-1876/), [Oslo](cipher-ads-oslo-1913/), [Gothenburg](cipher-ads-gothenburg-1874/) and [Copenhagen](cipher-ads-copenhagen-1866/), each with the coded text, the key and a small program.
+- **30 Dec 2026:** Others published some of the same notices at about the same time: ajbeling (New York), bryceadams (Oslo and Gothenburg) and coforfe ([Madrid](cipher-ads-madrid-1891-1909/)). Each of these entries now names them, with both times.
 - **25 Dec 2026:** New: [secret love ads in two Madrid newspapers, 1891 to 1909](cipher-ads-madrid-1891-1909/), with all 37 dates from El Liberal as a table.
 - **25 Dec 2026:** New: [wrong units on sea charts, in the US list of dams and in the list of protected areas](wrong-units-charts-dams/). We wrote to the owners of all three on the same day.
 - **24 Dec 2026:** This front page is new: one table, one scale for how sure we are, and the same five sections for every find.

@@ -1,0 +1,95 @@
+key,cipher,plain
+alphabet backwards,A,Z
+alphabet backwards,B,Y
+alphabet backwards,C,X
+alphabet backwards,D,W
+alphabet backwards,E,V
+alphabet backwards,F,U
+alphabet backwards,G,T
+alphabet backwards,H,S
+alphabet backwards,I,R
+alphabet backwards,J,Q
+alphabet backwards,K,P
+alphabet backwards,L,O
+alphabet backwards,M,N
+alphabet backwards,N,M
+alphabet backwards,O,L
+alphabet backwards,P,K
+alphabet backwards,Q,J
+alphabet backwards,R,I
+alphabet backwards,S,H
+alphabet backwards,T,G
+alphabet backwards,U,F
+alphabet backwards,V,E
+alphabet backwards,W,D
+alphabet backwards,X,C
+alphabet backwards,Y,B
+alphabet backwards,Z,A
+one letter back,A,Z
+one letter back,B,A
+one letter back,C,B
+one letter back,D,C
+one letter back,E,D
+one letter back,F,E
+one letter back,G,F
+one letter back,H,G
+one letter back,I,H
+one letter back,J,I
+one letter back,K,J
+one letter back,L,K
+one letter back,M,L
+one letter back,N,M
+one letter back,O,N
+one letter back,P,O
+one letter back,Q,P
+one letter back,R,Q
+one letter back,S,R
+one letter back,T,S
+one letter back,U,T
+one letter back,V,U
+one letter back,W,V
+one letter back,X,W
+one letter back,Y,X
+one letter back,Z,Y
+thirteen letters,A,N
+thirteen letters,B,O
+thirteen letters,C,P
+thirteen letters,D,Q
+thirteen letters,E,R
+thirteen letters,F,S
+thirteen letters,G,T
+thirteen letters,H,U
+thirteen letters,I,V
+thirteen letters,J,W
+thirteen letters,K,X
+thirteen letters,L,Y
+thirteen letters,M,Z
+thirteen letters,N,A
+thirteen letters,O,B
+thirteen letters,P,C
+thirteen letters,Q,D
+thirteen letters,R,E
+thirteen letters,S,F
+thirteen letters,T,G
+thirteen letters,U,H
+thirteen letters,V,I
+thirteen letters,W,J
+thirteen letters,X,K
+thirteen letters,Y,L
+thirteen letters,Z,M
+mixed alphabet,B,F
+mixed alphabet,C,A
+mixed alphabet,D,U
+mixed alphabet,E,P
+mixed alphabet,G,V
+mixed alphabet,K,M
+mixed alphabet,M,C
+mixed alphabet,O,R
+mixed alphabet,P,S
+mixed alphabet,R,D
+mixed alphabet,S,I
+mixed alphabet,T,N
+mixed alphabet,U,O
+mixed alphabet,W,E
+mixed alphabet,X,Y
+mixed alphabet,Y,T

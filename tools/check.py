@@ -74,7 +74,8 @@ for f in finds:
     need(re.findall(r"^## (.*)$", text, re.M) == SECTIONS, f"{name}: the five sections are not all there, or in another order")
     need(text.startswith(f"# {f['title']}\n"), f"{name}: another title than in findings.json")
     parts = [f"**Status: {f['status']}.** {f['status_detail']}.", f"**Certainty: {f['certainty']}.** {f['certainty_reason']}",
-             f["summary"], f["weak_points"], f["identifiers"], *f["facts"], *f["tests"], *f["check"], f.get("example", "")]
+             f["summary"], f["weak_points"], f["identifiers"], *f["facts"], *f["tests"], *f["check"], f.get("example", ""),
+             f.get("public_since", ""), *f.get("published_by_others", [])]
     for part in parts:
         need(part in text, f"{name}: differs from findings.json: {part[:70]}")
     local = {d["file"] for d in f["data"] if "file" in d}

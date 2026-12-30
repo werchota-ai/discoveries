@@ -2,7 +2,7 @@
  "title": "What AI found in public archives",
  "author": "Malcolm Werchota, werchota.ai",
  "contact": "malcolm@werchota.ai",
- "updated": "2026-12-28",
+ "updated": "2026-12-30",
  "url": "https://portal.werchota.ai/discoveries/",
  "licence": "CC BY 4.0 for our own texts and data",
  "certainty_meaning": {
@@ -495,6 +495,234 @@
    ]
   },
   {
+   "id": "new-york-1876",
+   "group": "ads",
+   "folder": "cipher-ads-new-york-1876",
+   "title": "New York and Chicago 1871 to 1879: “Letter concealed in box of bonbon 14th by express”",
+   "plain": "Five short coded notices in two American newspapers can be read with four simple keys. One was published by somebody else hours before us.",
+   "certainty": "Likely",
+   "certainty_reason": "Two AI readers copied the print without knowing our readings, and the keys turn it into English. The bonbon notice has only 24 coded letters, and no outside expert has checked the readings.",
+   "found": "2026-12-26",
+   "public_since": "30 December 2026, 11:58 CET",
+   "status": "Candidate",
+   "status_detail": "Only our own checks. For four of the five we found no earlier solution; ajbeling published the notice of 15 September 1874 a few hours before our page",
+   "summary": "On 5 February 1876 L. asked E. on the front page of the New York Herald: “Letter concealed in box of bonbon 14th by express. Is it safe?” The words that mattered were printed in code. Four more notices from New York and Chicago open with keys that are just as simple. A sixth, of 22 February 1876, is still closed.",
+   "facts": [
+    "New York Herald, 5 February 1876, L. to E.: the alphabet backwards. That “14th” means Valentine’s Day is our guess",
+    "New York Herald, 19 July 1879: “My darling, wait for me at ‘Red Card’, will reach you at 9:32. Love.” Each letter moved by one place",
+    "New York Herald, 15 September 1874, D. to C.: “A great success so far. Trial about 7 or 8 October, four weeks. My lawyer says Allie may go away to England now.” Thirteen places. Known before us, see below",
+    "New York Herald, 6 October 1874, to C.: “Note for Mary Stuart in Post Office Providence.” A mixed alphabet. “Mary” is likely, not certain: Mark or Karl would fit too",
+    "Chicago Tribune, 30 April 1871: “Don’t you want clothes … send money when you feel you can … write soon, very weary.” One place. The print is full of slips, and parts stay open",
+    "Still unsolved: UZOHR YLQQLN and xxlw (or xzlw) in the Herald of 22 February 1876"
+   ],
+   "tests": [
+    "A program searched the machine text of 17.9 million American newspaper pages, up to 1922. The keys for four notices came from that text and were locked before we saw the printed pages",
+    "Two AI readers from different makers copied the letters from the page pictures without knowing our readings",
+    "2,000 scrambled copies of each notice: none did as well for July 1879, September 1874 and Chicago. For the bonbon notice 1 did as well in one copy and 5 in the other",
+    "The key of October 1874 came from the print itself. It was not locked before"
+   ],
+   "published_by_others": [
+    "The GitHub user ajbeling published the notice of 15 September 1874 on 30 December 2026 at 04:25 CET ([cyphersolver, no. 5343](https://github.com/dbourdeau/cyphersolver/pull/5343)). Our page followed on the same day at 11:58 CET. The credit for this notice goes to ajbeling. This is not a race: several people with similar tools now read such texts at about the same time.",
+    "The raw letters of the bonbon notice were already in [Frostbyrne’s list](https://github.com/Frostbyrne/agony-ciphers), without a reading. The blog [yeoldenews](https://yeoldenews.tumblr.com/post/792704848954097664) published the coded exchange of “Josie and Jerry” from the same newspaper in August 2025."
+   ],
+   "weak_points": "For four of the five notices we found no earlier solution, but Google Books has not been searched, and we have not read the whole blog yeoldenews. We repaired letters: four in September 1874 (in “far”, “England”, “ever” and “may”), several in Chicago, among them the whole word “clothes”. In the bonbon notice the print says “conceald”, and one of our two readers saw an O in place of the C in “box”. One reader saw 9:82 for 9:32. That L. and E. of 5 and 22 February are the same people is an assumption, and so is the link between the two notices of 1874. We do not know who wrote them, and we are not looking.",
+   "identifiers": "New York Herald, LCCN sn83030313, 15 September 1874, 6 October 1874, 5 February 1876, 22 February 1876 and 19 July 1879, page 1; Chicago Tribune, LCCN sn82014064, 30 April 1871, page 4; Library of Congress, Chronicling America",
+   "proof": "https://portal.werchota.ai/new-york-1876/",
+   "data": [
+    {
+     "name": "Five notices and the unsolved one, with coded text, reading and link (CSV)",
+     "file": "notices.csv",
+     "url": "https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-new-york-1876/notices.csv"
+    },
+    {
+     "name": "The keys (CSV)",
+     "file": "key.csv",
+     "url": "https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-new-york-1876/key.csv"
+    },
+    {
+     "name": "Small program that turns the coded text into letters (Python)",
+     "file": "decode.py",
+     "url": "https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-new-york-1876/decode.py"
+    }
+   ],
+   "check": [
+    "Run `python3 decode.py`. It applies [the keys](key.csv) to [the table](notices.csv) and repairs nothing, so you see every misprint. In the table, only the words in { } are coded.",
+    "Or take a pencil: write the alphabet, write it backwards below, and read `XLMXVZOW YLC`.",
+    "Each line of the table links the real page at the Library of Congress. In the Herald, look at the left column of page 1. Our copy of the letters is where an error is most likely.",
+    "If you can read UZOHR YLQQLN, please tell us."
+   ],
+   "example": "`YLC` reads “BOX” when the alphabet is written backwards: Y is B, L is O, C is X."
+  },
+  {
+   "id": "oslo-1913",
+   "group": "ads",
+   "folder": "cipher-ads-oslo-1913",
+   "title": "Oslo 1913: “I love you more than life”, three “Halo!” notices and four from other years",
+   "plain": "A man wrote to a woman through Aftenposten in a secret alphabet. Notices from Stavanger, Arendal and Oslo hide their words in numbers.",
+   "certainty": "Likely",
+   "certainty_reason": "A “Halo!” notice that was put aside opened with the key from the other two. No Norwegian speaker has checked the readings, and the short notices rest on simple counting keys.",
+   "found": "2026-12-26",
+   "public_since": "26 December 2026, 23:39 CET",
+   "status": "Passed our sealed test",
+   "status_detail": "The test was done for “Halo!” only. A writer in Aftenposten had solved such a series by 1914, without printing the words",
+   "summary": "In the summer of 1913 three notices headed “Halo!” stood in Aftenposten, Kristiania (now Oslo). Each letter stands for another letter: “A greeting to the most beautiful woman on earth, my lovely little wife. I love you more than life.” Our page also shows coded notices from Stavanger 1878, Arendal 1889 and Oslo 1927. A fourth “Halo!” notice, of 6 August 1913, was found by somebody else.",
+   "facts": [
+    "Aftenposten, 25 July, 3 August and 10 August 1913: 320 letters, 316 of them fit one key. The notice of 10 August is signed N",
+    "Arendal, 15 December 1889: Nils asks Kaja to come down to the jetty on Sunday at half past five. 182 numbers with a mixed key",
+    "Stavanger, 7 and 8 May 1878: “The trip is arranged”, and the next day “Nothing will come of the trip”. 1 is a, 2 is b, and so on",
+    "Oslo, 25 May 1927: “Bin ich im Schlaf bei dir”, almost a line from the German folk song “Wenn ich ein Vöglein wär”. The same counting row, turned round. It is the latest one we can show; there may be later ones"
+   ],
+   "tests": [
+    "Halo!: the key was found with two notices. The third was put aside, and the same key opened it",
+    "The best of 100,000 random keys was clearly worse on that third notice (−4.44 per letter, ours −3.53; closer to zero is more Norwegian)",
+    "Arendal: the key learnt on one half opened the other half. The best of 40,000 random keys was clearly worse",
+    "All notices of our own were read on a picture of the newspaper page"
+   ],
+   "published_by_others": [
+    "A writer in [Aftenposten of 2 August 1914](https://www.nb.no/items/URN:NBN:no-nb_digavis_aftenposten_null_null_19140802_55_386_2) had solved such a “Halo!” series and said so, without printing the words. The credit for that belongs to this writer, and the article led us to the notices. It says only “a paper”; that it means these notices is our assumption.",
+    "The GitHub user bryceadams published the three “Halo!” notices, and a fourth of 6 August 1913 that we did not have, on 29 December 2026 at 19:10 CET ([cyphersolver, no. 5167](https://github.com/dbourdeau/cyphersolver/issues/5167)). The notices from Stavanger 1878 followed in the same minute ([no. 5168](https://github.com/dbourdeau/cyphersolver/issues/5168)). Our page has been public since 26 December 2026, 23:39 CET. The credit for the fourth notice goes to bryceadams. We compared it with the picture of the page, and our key opens it, except that v stands for y there. This is not a race: several people with similar tools now read such texts at about the same time."
+   ],
+   "weak_points": "No Norwegian speaker has checked the readings. “My lovely little wife” does not prove a marriage; it can be a pet name. In “Telefoner til mig fra d. hjem” we take “d.” for “your”. Arendal has several misprints, and the part in [ ] in the table is not certain. We found no earlier published solution up to 26 December 2026, but Google Books and Reddit could not be searched. We do not know who wrote the notices, and we did not look for the people.",
+   "identifiers": "Aftenposten, 25 July, 3, 6 and 10 August 1913 and 25 May 1927; Vestlandske Tidende (Arendal), 15 December 1889; Stavanger Amtstidende, 7 and 8 May 1878; National Library of Norway",
+   "proof": "https://portal.werchota.ai/oslo-1913/",
+   "data": [
+    {
+     "name": "Eight notices with coded text, reading, translation and link (CSV)",
+     "file": "notices.csv",
+     "url": "https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-oslo-1913/notices.csv"
+    },
+    {
+     "name": "The keys (CSV)",
+     "file": "key.csv",
+     "url": "https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-oslo-1913/key.csv"
+    },
+    {
+     "name": "Small program that turns the coded text into letters (Python)",
+     "file": "decode.py",
+     "url": "https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-oslo-1913/decode.py"
+    }
+   ],
+   "check": [
+    "Run `python3 decode.py`. It applies [the keys](key.csv) to [the table](notices.csv) and repairs nothing, so you see every misprint.",
+    "Every line of [the table](notices.csv) links the newspaper page at the National Library of Norway. Compare our copy with the print.",
+    "If you can read Norwegian from around 1900, please look at our readings and tell us what is wrong."
+   ],
+   "example": "`dbddm ryim.` reads “lille kone” (English: “little wife”)."
+  },
+  {
+   "id": "gothenburg-1874",
+   "group": "ads",
+   "folder": "cipher-ads-gothenburg-1874",
+   "title": "Gothenburg 1874: “Many children, and a big house”, a stranger’s wish in secret numbers",
+   "plain": "Alfred congratulated Ada in a newspaper, in numbers. Three days later a stranger who had solved the code answered in it.",
+   "certainty": "Likely",
+   "certainty_reason": "The key from Alfred’s notice opens the stranger’s answer. No Swedish speaker has checked the readings, and the part of 1880 rests on machine text only.",
+   "found": "2026-12-26",
+   "public_since": "26 December 2026, 23:39 CET",
+   "status": "Passed our sealed test",
+   "status_detail": "The test was done for the two notices of 1874. An unknown “teckentydare” (sign-reader) solved the code in 1874",
+   "summary": "On 6 July 1874 Alfred congratulated Ada in Göteborgsposten, in a number code. On 9 July somebody answered in the same numbers: “Alfred and Ada! May the Lord give you good luck, many children, and a big house to hold them, wishes a sign-reader.” Coded notices of 1880 from two Gothenburg newspapers are here too, from machine text.",
+   "facts": [
+    "Göteborgsposten, 6 and 9 July 1874: 219 letters, one mixed key, 1 is e, 2 is b, 3 is h",
+    "Göteborgsposten, 7 August 1880, machine text only: the editors solved two notices, made fun of them and kept the text to themselves. Sophie is angry about gymnasts, and Robert says that the old man will not let him travel. The number of a letter depends on its place in the word",
+    "Göteborgs Handels- och Sjöfartstidning, 28 February to 17 March 1880, machine text only: seven notices. In our analysis their numbers count letters on the pages of a book. We have not found the book",
+    "The table has four texts of 1880, the ones our page shows. The notice of 16 March 1880 is cut short on purpose, because it goes on to name people"
+   ],
+   "tests": [
+    "1874: a program learnt the key from the notice of 6 July only and got 22 of its 23 numbers right",
+    "That key opened the notice of 9 July, which had been put aside: 105 of 107 letters. We corrected two ourselves, the b in “barn” and the u in “hus”",
+    "The best of 40,000 random keys gave nothing like Swedish",
+    "March 1880: the key learnt from two notices opened a third that had been put aside. All three are machine text"
+   ],
+   "published_by_others": [
+    "The unknown “teckentydare” solved Alfred’s code within three days in July 1874. The credit for the solution belongs to this person. The editors of Göteborgsposten solved the two notices of August 1880 and described the system.",
+    "The GitHub user bryceadams published the same two notices of 6 and 9 July 1874 on 29 December 2026 at 17:35 CET ([cyphersolver, no. 5144](https://github.com/dbourdeau/cyphersolver/issues/5144)). Our page has been public since 26 December 2026, 23:39 CET. This is not a race: several people with similar tools now read such texts at about the same time."
+   ],
+   "weak_points": "Everything from 1880 rests on machine text. We have not seen those printed pages, so single numbers and words may be wrong. In the notices of August 1880 three numbers do not fit the rule. No Swedish speaker has checked the readings. What the printed “B—” before “Okändt” means is open. We found no earlier published solution up to 26 December 2026, but Google Books and Reddit could not be searched. We do not know who the people were, and we did not look.",
+   "identifiers": "Göteborgsposten, 6 July 1874, page 3, 9 July 1874, page 4, and 7 August 1880, page 1; Göteborgs Handels- och Sjöfartstidning, 13 March 1880, page 3, and 16 March 1880, page 4; National Library of Sweden",
+   "proof": "https://portal.werchota.ai/gothenburg-1874/",
+   "data": [
+    {
+     "name": "Six texts with coded numbers, reading, translation and link (CSV)",
+     "file": "notices.csv",
+     "url": "https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-gothenburg-1874/notices.csv"
+    },
+    {
+     "name": "The keys (CSV)",
+     "file": "key.csv",
+     "url": "https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-gothenburg-1874/key.csv"
+    },
+    {
+     "name": "Small program that turns the coded text into letters (Python)",
+     "file": "decode.py",
+     "url": "https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-gothenburg-1874/decode.py"
+    }
+   ],
+   "check": [
+    "Run `python3 decode.py`. It applies [the keys](key.csv) to [the table](notices.csv) and repairs nothing, so you see every misprint.",
+    "For 1874, open the printed pages of [6 July](https://digitalt.kb.se/dark-8462524/part/1/page/3) and [9 July](https://digitalt.kb.se/dark-8462657/part/1/page/4) and compare the numbers.",
+    "For 1880, look up the pages at [tidningar.kb.se](https://tidningar.kb.se) and tell us where the print differs from our copy. Damaged numbers are likely: 21 (r) sometimes became 2 (c).",
+    "Do you know a Swedish book of 1880 or earlier with a page 61 that begins “och ändå jag vill icke”, or something close to it? We filled gaps in that line."
+   ],
+   "example": "`9.13.9!` reads “Ada!” with the key of 1874: 9 is a, 13 is d."
+  },
+  {
+   "id": "copenhagen-1866",
+   "group": "ads",
+   "folder": "cipher-ads-copenhagen-1866",
+   "title": "Copenhagen 1866 and 1873: “Father is at home”, and a circle of friends whose key got out",
+   "plain": "Jacobo and Julie arranged a meeting in numbers. Seven years later a circle of friends used another number code, until the key was out.",
+   "certainty": "Likely",
+   "certainty_reason": "Two keys turn 19 printed notices into Danish. One AI reader copied the print, and no Danish speaker or specialist has checked the readings.",
+   "found": "2026-12-26",
+   "public_since": "26 December 2026, 15:38 CET",
+   "status": "Candidate",
+   "status_detail": "Only our own checks. We found no earlier solution, but we could not search everything",
+   "summary": "In May 1866 Jacobo wrote to Julie in Dagstelegraphen that he would come on Sunday. Her answer: “Father is at home. Do not come to the farm, but to the place you know. Your Apricot.” In January 1873 a circle of friends, who call themselves a society, put 17 notices in another number code into Dagens Nyheder. On 17 January E. warned them all: “The key has been betrayed or worked out.”",
+   "facts": [
+    "Dagstelegraphen, 24 and 28 May 1866: two notices, 221 letters. All fit one row that counts backwards from n to a and goes on with o",
+    "The Sunday he meant was 27 May. Her answer was printed on Monday the 28th",
+    "Dagens Nyheder, 8 to 19 January 1873: 17 notices, 3,510 coded letters, one mixed key. Most stand under the heading 61711217, which we cannot explain",
+    "The friends write about lunch, wild boar, a priest in the rain and “the double coachman”. Letters stand for their names"
+   ],
+   "tests": [
+    "1866: the key a program learnt from one notice opens the other",
+    "1873: a program learnt the key from the two notices of 8 January only. It gave 22 of its 23 signs the same letter as our key, and with it the 15 other notices read as Danish",
+    "500 random keys gave nothing like it",
+    "We looked at the printed page of every notice in the table"
+   ],
+   "published_by_others": [
+    "The key of 1873 was out in 1873: E. says so in print, “betrayed or worked out”. So somebody outside the circle may have read these notices then. We found no printed solution.",
+    "We know of nobody who has published these 19 notices. The GitHub user ajbeling published four other coded notices from Copenhagen, of 1889, on 28 December 2026 at 08:04 CET ([cyphersolver, no. 4610](https://github.com/dbourdeau/cyphersolver/issues/4610)). Our page has been public since 26 December 2026, 15:38 CET. This is not a race: several people with similar tools now read such texts at about the same time."
+   ],
+   "weak_points": "One AI reader copied the print; an independent second copy is missing. In the texts of 1873 we corrected about 30 single letters where the print is plainly wrong. Spaces, capitals and punctuation are ours. No Danish speaker has checked the readings, and a Danish reader may hear more in the jokes. That Julie and Jacobo were a couple is an assumption, and the names may be invented. Google Books could not be searched. We do not know who the writers were, and we are not looking for families.",
+   "identifiers": "Dagstelegraphen, 24 and 28 May 1866; Dagens Nyheder, 8 to 19 January 1873; Royal Danish Library, open collection",
+   "proof": "https://portal.werchota.ai/copenhagen-1866/",
+   "data": [
+    {
+     "name": "All 19 notices with coded numbers, reading, translation and link (CSV)",
+     "file": "notices.csv",
+     "url": "https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-copenhagen-1866/notices.csv"
+    },
+    {
+     "name": "The keys (CSV)",
+     "file": "key.csv",
+     "url": "https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-copenhagen-1866/key.csv"
+    },
+    {
+     "name": "Small program that turns the coded text into letters (Python)",
+     "file": "decode.py",
+     "url": "https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-copenhagen-1866/decode.py"
+    }
+   ],
+   "check": [
+    "Run `python3 decode.py`. It applies [the keys](key.csv) to [the table](notices.csv) and repairs nothing, so you see every misprint.",
+    "The Royal Danish Library offers the scans in yearly batches: [Dagstelegraphen](https://loar.kb.dk/handle/1902/7968) and [Dagens Nyheder](https://loar.kb.dk/handle/1902/7920). There is no link to a single page, so search by date.",
+    "[Our page](https://portal.werchota.ai/copenhagen-1866/) shows the clippings beside the letters. If you read old Danish, please tell us what we misheard."
+   ],
+   "example": "`9.14.20.20.10.18` reads “Fatter” (English: “Father”) with the key of 1866: 9 is f, 14 is a, 20 is t."
+  },
+  {
    "id": "madrid-1891",
    "group": "ads",
    "folder": "cipher-ads-madrid-1891-1909",
@@ -538,7 +766,10 @@
     "Compare with [the table of 37 dates](el_liberal_1908_1909.csv): coded text, whether we read it on the printed page or in the digitised text, our reading and two translations.",
     "Look up the issues in the [newspaper library of the Biblioteca Nacional de España](https://hemerotecadigital.bne.es/). If the printed page says something else, please tell us."
    ],
-   "example": "`2035-291227-3034-22351434-1927` reads “Mucho te quiero” (English: “I love you very much”)."
+   "example": "`2035-291227-3034-22351434-1927` reads “Mucho te quiero” (English: “I love you very much”).",
+   "published_by_others": [
+    "The GitHub user coforfe published many of the same El Liberal notices of 1908 to 1909 on 29 December 2026 at 12:28 CET ([cyphersolver, no. 4994](https://github.com/dbourdeau/cyphersolver/issues/4994), [own collection](https://github.com/coforfe/anuncios-en-clave)). 21 of our 37 dates are in both tables (compared on 30 December 2026). Our page has been public since 25 December 2026. Where the two readings differ, please compare both with the printed page. This is not a race: several people with similar tools now read such texts at about the same time."
+   ]
   },
   {
    "id": "sacramento-1894",
@@ -978,6 +1209,14 @@
   }
  ],
  "news": [
+  {
+   "date": "2026-12-30",
+   "text": "New: secret notices from [New York and Chicago](cipher-ads-new-york-1876/), [Oslo](cipher-ads-oslo-1913/), [Gothenburg](cipher-ads-gothenburg-1874/) and [Copenhagen](cipher-ads-copenhagen-1866/), each with the coded text, the key and a small program."
+  },
+  {
+   "date": "2026-12-30",
+   "text": "Others published some of the same notices at about the same time: ajbeling (New York), bryceadams (Oslo and Gothenburg) and coforfe ([Madrid](cipher-ads-madrid-1891-1909/)). Each of these entries now names them, with both times."
+  },
   {
    "date": "2026-12-25",
    "text": "New: [secret love ads in two Madrid newspapers, 1891 to 1909](cipher-ads-madrid-1891-1909/), with all 37 dates from El Liberal as a table."

@@ -78,12 +78,14 @@ def findings_md(data):
         b += [f"## {topic}", INTRO[key]]
         for f in (f for f in data["finds"] if f["group"] == key):
             head = [f"- Status: **{f['status']}**. {f['status_detail']}.", f"- How sure: **{f['certainty']}**. {f['certainty_reason']}", f"- Found: {day(f['found'])}",
+                    *([f"- Page public since: {f['public_since']}"] if "public_since" in f else []),
                     f"- Identifiers: {f['identifiers']}", f"- Full proof: {f['proof']}", f"- Folder: {REPO.replace('/blob/', '/tree/')}{f['folder']}"]
             head += [f"- Data: [{d['name']}]({d['url']})" for d in f["data"]]
             b += [f"### {f['title']}", "\n".join(head), f["summary"],
                   "**What we found**", "\n".join("- " + x for x in f["facts"]),
                   *([f"Example: {f['example']}"] if "example" in f else []),
                   "**How we tested it**", "\n".join("- " + x for x in f["tests"]),
+                  *(["**Published by others**", "\n".join("- " + x for x in f["published_by_others"])] if "published_by_others" in f else []),
                   "**What is not proven**", f["weak_points"]]
     b += ["## News", absolute(dated(data["news"])), "## Corrections", absolute(dated(data["corrections"])), "## Another early lead (not a finished find)"]
     b += [f"**{x['title']}.** {x['observed']} *Still open:* {x['missing']}" for x in data["leads"]]

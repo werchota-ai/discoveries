@@ -1,6 +1,6 @@
 # What AI found in public archives
 
-Author: Malcolm Werchota, werchota.ai, Bregenz, Austria (malcolm@werchota.ai). Status: 28 December 2026. Website: https://portal.werchota.ai/discoveries/
+Author: Malcolm Werchota, werchota.ai, Bregenz, Austria (malcolm@werchota.ai). Status: 30 December 2026. Website: https://portal.werchota.ai/discoveries/
 
 This file is built from findings.json. Please do not edit it by hand.
 
@@ -30,6 +30,10 @@ This file is built from findings.json. Please do not edit it by hand.
 | Six more museum paintings very probably have a missing wartime chapter | Likely | Candidate | No museum has confirmed it | https://portal.werchota.ai/wartime-paintings/ |
 | Ten museum paintings whose photo is the wrong way round | Solid | Candidate | The owners of the photos have not confirmed it yet | https://github.com/werchota-ai/discoveries/tree/main/mirrored-museum-photos |
 | A painting at the Met appears to be one the Nazis seized in Vienna in 1938 | Likely | Candidate | We wrote to the museum on 21 December 2026. No outside specialist has confirmed it | https://portal.werchota.ai/brest-1773/ |
+| New York and Chicago 1871 to 1879: “Letter concealed in box of bonbon 14th by express” | Likely | Candidate | Only our own checks. For four of the five we found no earlier solution; ajbeling published the notice of 15 September 1874 a few hours before our page | https://portal.werchota.ai/new-york-1876/ |
+| Oslo 1913: “I love you more than life”, three “Halo!” notices and four from other years | Likely | Passed our sealed test | The test was done for “Halo!” only. A writer in Aftenposten had solved such a series by 1914, without printing the words | https://portal.werchota.ai/oslo-1913/ |
+| Gothenburg 1874: “Many children, and a big house”, a stranger’s wish in secret numbers | Likely | Passed our sealed test | The test was done for the two notices of 1874. An unknown “teckentydare” (sign-reader) solved the code in 1874 | https://portal.werchota.ai/gothenburg-1874/ |
+| Copenhagen 1866 and 1873: “Father is at home”, and a circle of friends whose key got out | Likely | Candidate | Only our own checks. We found no earlier solution, but we could not search everything | https://portal.werchota.ai/copenhagen-1866/ |
 | Madrid 1891 to 1909: “Mucho te quiero. Estoy muy triste.” | Likely | Candidate | Only our own checks. No specialist has checked the readings | https://portal.werchota.ai/madrid-1891-1909/ |
 | Sacramento 1894 to 1896: thirteen secret ads that seem to be love messages | Solid | Passed our sealed test | A candidate reading. No specialist has checked it | https://portal.werchota.ai/sacramento-1894/ |
 | Paris and Marseille 1893 to 1905: five series, until a newspaper refused cipher | Likely | Passed our sealed test | No specialist has checked the reading | https://portal.werchota.ai/paris-1905/ |
@@ -406,6 +410,168 @@ No conservator has compared the two. A second version of the picture has to be r
 
 In the 19th century, couples who could not meet openly used the personal ads. Many of these messages had stayed unread, as far as we know.
 
+### New York and Chicago 1871 to 1879: “Letter concealed in box of bonbon 14th by express”
+
+- Status: **Candidate**. Only our own checks. For four of the five we found no earlier solution; ajbeling published the notice of 15 September 1874 a few hours before our page.
+- How sure: **Likely**. Two AI readers copied the print without knowing our readings, and the keys turn it into English. The bonbon notice has only 24 coded letters, and no outside expert has checked the readings.
+- Found: 26 Dec 2026
+- Page public since: 30 December 2026, 11:58 CET
+- Identifiers: New York Herald, LCCN sn83030313, 15 September 1874, 6 October 1874, 5 February 1876, 22 February 1876 and 19 July 1879, page 1; Chicago Tribune, LCCN sn82014064, 30 April 1871, page 4; Library of Congress, Chronicling America
+- Full proof: https://portal.werchota.ai/new-york-1876/
+- Folder: https://github.com/werchota-ai/discoveries/tree/main/cipher-ads-new-york-1876
+- Data: [Five notices and the unsolved one, with coded text, reading and link (CSV)](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-new-york-1876/notices.csv)
+- Data: [The keys (CSV)](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-new-york-1876/key.csv)
+- Data: [Small program that turns the coded text into letters (Python)](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-new-york-1876/decode.py)
+
+On 5 February 1876 L. asked E. on the front page of the New York Herald: “Letter concealed in box of bonbon 14th by express. Is it safe?” The words that mattered were printed in code. Four more notices from New York and Chicago open with keys that are just as simple. A sixth, of 22 February 1876, is still closed.
+
+**What we found**
+
+- New York Herald, 5 February 1876, L. to E.: the alphabet backwards. That “14th” means Valentine’s Day is our guess
+- New York Herald, 19 July 1879: “My darling, wait for me at ‘Red Card’, will reach you at 9:32. Love.” Each letter moved by one place
+- New York Herald, 15 September 1874, D. to C.: “A great success so far. Trial about 7 or 8 October, four weeks. My lawyer says Allie may go away to England now.” Thirteen places. Known before us, see below
+- New York Herald, 6 October 1874, to C.: “Note for Mary Stuart in Post Office Providence.” A mixed alphabet. “Mary” is likely, not certain: Mark or Karl would fit too
+- Chicago Tribune, 30 April 1871: “Don’t you want clothes … send money when you feel you can … write soon, very weary.” One place. The print is full of slips, and parts stay open
+- Still unsolved: UZOHR YLQQLN and xxlw (or xzlw) in the Herald of 22 February 1876
+
+Example: `YLC` reads “BOX” when the alphabet is written backwards: Y is B, L is O, C is X.
+
+**How we tested it**
+
+- A program searched the machine text of 17.9 million American newspaper pages, up to 1922. The keys for four notices came from that text and were locked before we saw the printed pages
+- Two AI readers from different makers copied the letters from the page pictures without knowing our readings
+- 2,000 scrambled copies of each notice: none did as well for July 1879, September 1874 and Chicago. For the bonbon notice 1 did as well in one copy and 5 in the other
+- The key of October 1874 came from the print itself. It was not locked before
+
+**Published by others**
+
+- The GitHub user ajbeling published the notice of 15 September 1874 on 30 December 2026 at 04:25 CET ([cyphersolver, no. 5343](https://github.com/dbourdeau/cyphersolver/pull/5343)). Our page followed on the same day at 11:58 CET. The credit for this notice goes to ajbeling. This is not a race: several people with similar tools now read such texts at about the same time.
+- The raw letters of the bonbon notice were already in [Frostbyrne’s list](https://github.com/Frostbyrne/agony-ciphers), without a reading. The blog [yeoldenews](https://yeoldenews.tumblr.com/post/792704848954097664) published the coded exchange of “Josie and Jerry” from the same newspaper in August 2025.
+
+**What is not proven**
+
+For four of the five notices we found no earlier solution, but Google Books has not been searched, and we have not read the whole blog yeoldenews. We repaired letters: four in September 1874 (in “far”, “England”, “ever” and “may”), several in Chicago, among them the whole word “clothes”. In the bonbon notice the print says “conceald”, and one of our two readers saw an O in place of the C in “box”. One reader saw 9:82 for 9:32. That L. and E. of 5 and 22 February are the same people is an assumption, and so is the link between the two notices of 1874. We do not know who wrote them, and we are not looking.
+
+### Oslo 1913: “I love you more than life”, three “Halo!” notices and four from other years
+
+- Status: **Passed our sealed test**. The test was done for “Halo!” only. A writer in Aftenposten had solved such a series by 1914, without printing the words.
+- How sure: **Likely**. A “Halo!” notice that was put aside opened with the key from the other two. No Norwegian speaker has checked the readings, and the short notices rest on simple counting keys.
+- Found: 26 Dec 2026
+- Page public since: 26 December 2026, 23:39 CET
+- Identifiers: Aftenposten, 25 July, 3, 6 and 10 August 1913 and 25 May 1927; Vestlandske Tidende (Arendal), 15 December 1889; Stavanger Amtstidende, 7 and 8 May 1878; National Library of Norway
+- Full proof: https://portal.werchota.ai/oslo-1913/
+- Folder: https://github.com/werchota-ai/discoveries/tree/main/cipher-ads-oslo-1913
+- Data: [Eight notices with coded text, reading, translation and link (CSV)](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-oslo-1913/notices.csv)
+- Data: [The keys (CSV)](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-oslo-1913/key.csv)
+- Data: [Small program that turns the coded text into letters (Python)](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-oslo-1913/decode.py)
+
+In the summer of 1913 three notices headed “Halo!” stood in Aftenposten, Kristiania (now Oslo). Each letter stands for another letter: “A greeting to the most beautiful woman on earth, my lovely little wife. I love you more than life.” Our page also shows coded notices from Stavanger 1878, Arendal 1889 and Oslo 1927. A fourth “Halo!” notice, of 6 August 1913, was found by somebody else.
+
+**What we found**
+
+- Aftenposten, 25 July, 3 August and 10 August 1913: 320 letters, 316 of them fit one key. The notice of 10 August is signed N
+- Arendal, 15 December 1889: Nils asks Kaja to come down to the jetty on Sunday at half past five. 182 numbers with a mixed key
+- Stavanger, 7 and 8 May 1878: “The trip is arranged”, and the next day “Nothing will come of the trip”. 1 is a, 2 is b, and so on
+- Oslo, 25 May 1927: “Bin ich im Schlaf bei dir”, almost a line from the German folk song “Wenn ich ein Vöglein wär”. The same counting row, turned round. It is the latest one we can show; there may be later ones
+
+Example: `dbddm ryim.` reads “lille kone” (English: “little wife”).
+
+**How we tested it**
+
+- Halo!: the key was found with two notices. The third was put aside, and the same key opened it
+- The best of 100,000 random keys was clearly worse on that third notice (−4.44 per letter, ours −3.53; closer to zero is more Norwegian)
+- Arendal: the key learnt on one half opened the other half. The best of 40,000 random keys was clearly worse
+- All notices of our own were read on a picture of the newspaper page
+
+**Published by others**
+
+- A writer in [Aftenposten of 2 August 1914](https://www.nb.no/items/URN:NBN:no-nb_digavis_aftenposten_null_null_19140802_55_386_2) had solved such a “Halo!” series and said so, without printing the words. The credit for that belongs to this writer, and the article led us to the notices. It says only “a paper”; that it means these notices is our assumption.
+- The GitHub user bryceadams published the three “Halo!” notices, and a fourth of 6 August 1913 that we did not have, on 29 December 2026 at 19:10 CET ([cyphersolver, no. 5167](https://github.com/dbourdeau/cyphersolver/issues/5167)). The notices from Stavanger 1878 followed in the same minute ([no. 5168](https://github.com/dbourdeau/cyphersolver/issues/5168)). Our page has been public since 26 December 2026, 23:39 CET. The credit for the fourth notice goes to bryceadams. We compared it with the picture of the page, and our key opens it, except that v stands for y there. This is not a race: several people with similar tools now read such texts at about the same time.
+
+**What is not proven**
+
+No Norwegian speaker has checked the readings. “My lovely little wife” does not prove a marriage; it can be a pet name. In “Telefoner til mig fra d. hjem” we take “d.” for “your”. Arendal has several misprints, and the part in [ ] in the table is not certain. We found no earlier published solution up to 26 December 2026, but Google Books and Reddit could not be searched. We do not know who wrote the notices, and we did not look for the people.
+
+### Gothenburg 1874: “Many children, and a big house”, a stranger’s wish in secret numbers
+
+- Status: **Passed our sealed test**. The test was done for the two notices of 1874. An unknown “teckentydare” (sign-reader) solved the code in 1874.
+- How sure: **Likely**. The key from Alfred’s notice opens the stranger’s answer. No Swedish speaker has checked the readings, and the part of 1880 rests on machine text only.
+- Found: 26 Dec 2026
+- Page public since: 26 December 2026, 23:39 CET
+- Identifiers: Göteborgsposten, 6 July 1874, page 3, 9 July 1874, page 4, and 7 August 1880, page 1; Göteborgs Handels- och Sjöfartstidning, 13 March 1880, page 3, and 16 March 1880, page 4; National Library of Sweden
+- Full proof: https://portal.werchota.ai/gothenburg-1874/
+- Folder: https://github.com/werchota-ai/discoveries/tree/main/cipher-ads-gothenburg-1874
+- Data: [Six texts with coded numbers, reading, translation and link (CSV)](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-gothenburg-1874/notices.csv)
+- Data: [The keys (CSV)](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-gothenburg-1874/key.csv)
+- Data: [Small program that turns the coded text into letters (Python)](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-gothenburg-1874/decode.py)
+
+On 6 July 1874 Alfred congratulated Ada in Göteborgsposten, in a number code. On 9 July somebody answered in the same numbers: “Alfred and Ada! May the Lord give you good luck, many children, and a big house to hold them, wishes a sign-reader.” Coded notices of 1880 from two Gothenburg newspapers are here too, from machine text.
+
+**What we found**
+
+- Göteborgsposten, 6 and 9 July 1874: 219 letters, one mixed key, 1 is e, 2 is b, 3 is h
+- Göteborgsposten, 7 August 1880, machine text only: the editors solved two notices, made fun of them and kept the text to themselves. Sophie is angry about gymnasts, and Robert says that the old man will not let him travel. The number of a letter depends on its place in the word
+- Göteborgs Handels- och Sjöfartstidning, 28 February to 17 March 1880, machine text only: seven notices. In our analysis their numbers count letters on the pages of a book. We have not found the book
+- The table has four texts of 1880, the ones our page shows. The notice of 16 March 1880 is cut short on purpose, because it goes on to name people
+
+Example: `9.13.9!` reads “Ada!” with the key of 1874: 9 is a, 13 is d.
+
+**How we tested it**
+
+- 1874: a program learnt the key from the notice of 6 July only and got 22 of its 23 numbers right
+- That key opened the notice of 9 July, which had been put aside: 105 of 107 letters. We corrected two ourselves, the b in “barn” and the u in “hus”
+- The best of 40,000 random keys gave nothing like Swedish
+- March 1880: the key learnt from two notices opened a third that had been put aside. All three are machine text
+
+**Published by others**
+
+- The unknown “teckentydare” solved Alfred’s code within three days in July 1874. The credit for the solution belongs to this person. The editors of Göteborgsposten solved the two notices of August 1880 and described the system.
+- The GitHub user bryceadams published the same two notices of 6 and 9 July 1874 on 29 December 2026 at 17:35 CET ([cyphersolver, no. 5144](https://github.com/dbourdeau/cyphersolver/issues/5144)). Our page has been public since 26 December 2026, 23:39 CET. This is not a race: several people with similar tools now read such texts at about the same time.
+
+**What is not proven**
+
+Everything from 1880 rests on machine text. We have not seen those printed pages, so single numbers and words may be wrong. In the notices of August 1880 three numbers do not fit the rule. No Swedish speaker has checked the readings. What the printed “B—” before “Okändt” means is open. We found no earlier published solution up to 26 December 2026, but Google Books and Reddit could not be searched. We do not know who the people were, and we did not look.
+
+### Copenhagen 1866 and 1873: “Father is at home”, and a circle of friends whose key got out
+
+- Status: **Candidate**. Only our own checks. We found no earlier solution, but we could not search everything.
+- How sure: **Likely**. Two keys turn 19 printed notices into Danish. One AI reader copied the print, and no Danish speaker or specialist has checked the readings.
+- Found: 26 Dec 2026
+- Page public since: 26 December 2026, 15:38 CET
+- Identifiers: Dagstelegraphen, 24 and 28 May 1866; Dagens Nyheder, 8 to 19 January 1873; Royal Danish Library, open collection
+- Full proof: https://portal.werchota.ai/copenhagen-1866/
+- Folder: https://github.com/werchota-ai/discoveries/tree/main/cipher-ads-copenhagen-1866
+- Data: [All 19 notices with coded numbers, reading, translation and link (CSV)](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-copenhagen-1866/notices.csv)
+- Data: [The keys (CSV)](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-copenhagen-1866/key.csv)
+- Data: [Small program that turns the coded text into letters (Python)](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-copenhagen-1866/decode.py)
+
+In May 1866 Jacobo wrote to Julie in Dagstelegraphen that he would come on Sunday. Her answer: “Father is at home. Do not come to the farm, but to the place you know. Your Apricot.” In January 1873 a circle of friends, who call themselves a society, put 17 notices in another number code into Dagens Nyheder. On 17 January E. warned them all: “The key has been betrayed or worked out.”
+
+**What we found**
+
+- Dagstelegraphen, 24 and 28 May 1866: two notices, 221 letters. All fit one row that counts backwards from n to a and goes on with o
+- The Sunday he meant was 27 May. Her answer was printed on Monday the 28th
+- Dagens Nyheder, 8 to 19 January 1873: 17 notices, 3,510 coded letters, one mixed key. Most stand under the heading 61711217, which we cannot explain
+- The friends write about lunch, wild boar, a priest in the rain and “the double coachman”. Letters stand for their names
+
+Example: `9.14.20.20.10.18` reads “Fatter” (English: “Father”) with the key of 1866: 9 is f, 14 is a, 20 is t.
+
+**How we tested it**
+
+- 1866: the key a program learnt from one notice opens the other
+- 1873: a program learnt the key from the two notices of 8 January only. It gave 22 of its 23 signs the same letter as our key, and with it the 15 other notices read as Danish
+- 500 random keys gave nothing like it
+- We looked at the printed page of every notice in the table
+
+**Published by others**
+
+- The key of 1873 was out in 1873: E. says so in print, “betrayed or worked out”. So somebody outside the circle may have read these notices then. We found no printed solution.
+- We know of nobody who has published these 19 notices. The GitHub user ajbeling published four other coded notices from Copenhagen, of 1889, on 28 December 2026 at 08:04 CET ([cyphersolver, no. 4610](https://github.com/dbourdeau/cyphersolver/issues/4610)). Our page has been public since 26 December 2026, 15:38 CET. This is not a race: several people with similar tools now read such texts at about the same time.
+
+**What is not proven**
+
+One AI reader copied the print; an independent second copy is missing. In the texts of 1873 we corrected about 30 single letters where the print is plainly wrong. Spaces, capitals and punctuation are ours. No Danish speaker has checked the readings, and a Danish reader may hear more in the jokes. That Julie and Jacobo were a couple is an assumption, and the names may be invented. Google Books could not be searched. We do not know who the writers were, and we are not looking for families.
+
 ### Madrid 1891 to 1909: “Mucho te quiero. Estoy muy triste.”
 
 - Status: **Candidate**. Only our own checks. No specialist has checked the readings.
@@ -434,6 +600,10 @@ Example: `2035-291227-3034-22351434-1927` reads “Mucho te quiero” (English: 
 - Jacinto: the best of 20,000 random keys was clearly worse
 - Jacinto, printed page of 22 September: all 254 signs fit the key without a correction. The seven places where the digitised text did not fit were machine errors
 - El Liberal: of all 120 ways to give five digits to five vowels, ours turns 120 of 127 coded words from seven printed ads into words found in the newspaper, the next best 89. No ad was set aside
+
+**Published by others**
+
+- The GitHub user coforfe published many of the same El Liberal notices of 1908 to 1909 on 29 December 2026 at 12:28 CET ([cyphersolver, no. 4994](https://github.com/dbourdeau/cyphersolver/issues/4994), [own collection](https://github.com/coforfe/anuncios-en-clave)). 21 of our 37 dates are in both tables (compared on 30 December 2026). Our page has been public since 25 December 2026. Where the two readings differ, please compare both with the printed page. This is not a race: several people with similar tools now read such texts at about the same time.
 
 **What is not proven**
 
@@ -761,6 +931,8 @@ No manuscript expert has checked the pair, and our literature search is not comp
 
 ## News
 
+- **30 Dec 2026:** New: secret notices from [New York and Chicago](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-new-york-1876/), [Oslo](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-oslo-1913/), [Gothenburg](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-gothenburg-1874/) and [Copenhagen](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-copenhagen-1866/), each with the coded text, the key and a small program.
+- **30 Dec 2026:** Others published some of the same notices at about the same time: ajbeling (New York), bryceadams (Oslo and Gothenburg) and coforfe ([Madrid](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-madrid-1891-1909/)). Each of these entries now names them, with both times.
 - **25 Dec 2026:** New: [secret love ads in two Madrid newspapers, 1891 to 1909](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-madrid-1891-1909/), with all 37 dates from El Liberal as a table.
 - **25 Dec 2026:** New: [wrong units on sea charts, in the US list of dams and in the list of protected areas](https://github.com/werchota-ai/discoveries/blob/main/wrong-units-charts-dams/). We wrote to the owners of all three on the same day.
 - **24 Dec 2026:** This front page is new: one table, one scale for how sure we are, and the same five sections for every find.

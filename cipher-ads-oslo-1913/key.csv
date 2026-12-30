@@ -1,0 +1,101 @@
+key,cipher,plain
+halo,a,g
+halo,b,i
+halo,d,l
+halo,e,m
+halo,f,h
+halo,g,d
+halo,h,p
+halo,i,n
+halo,k,b
+halo,l,f
+halo,m,e
+halo,n,a
+halo,o,t
+halo,p,s
+halo,r,k
+halo,s,u
+halo,t,v
+halo,v,s
+halo,x,r
+halo,y,o
+Arendal 1889,1,d
+Arendal 1889,2,a
+Arendal 1889,4,b
+Arendal 1889,5,e
+Arendal 1889,6,f
+Arendal 1889,7,h
+Arendal 1889,8,g
+Arendal 1889,9,i
+Arendal 1889,10,k
+Arendal 1889,11,j
+Arendal 1889,12,l
+Arendal 1889,13,m
+Arendal 1889,14,o
+Arendal 1889,15,n
+Arendal 1889,16,p
+Arendal 1889,18,v
+Arendal 1889,19,r
+Arendal 1889,21,s
+Arendal 1889,22,u
+Arendal 1889,24,y
+Arendal 1889,25,t
+Arendal 1889,26,v
+Arendal 1889,28,ø
+Arendal 1889,30,æ
+Stavanger 1878,1,a
+Stavanger 1878,2,b
+Stavanger 1878,3,c
+Stavanger 1878,4,d
+Stavanger 1878,5,e
+Stavanger 1878,6,f
+Stavanger 1878,7,g
+Stavanger 1878,8,h
+Stavanger 1878,9,i
+Stavanger 1878,10,j
+Stavanger 1878,11,k
+Stavanger 1878,12,l
+Stavanger 1878,13,m
+Stavanger 1878,14,n
+Stavanger 1878,15,o
+Stavanger 1878,16,p
+Stavanger 1878,17,q
+Stavanger 1878,18,r
+Stavanger 1878,19,s
+Stavanger 1878,20,t
+Stavanger 1878,21,u
+Stavanger 1878,22,v
+Stavanger 1878,23,w
+Stavanger 1878,24,x
+Stavanger 1878,25,y
+Stavanger 1878,26,z
+Stavanger 1878,27,æ
+Stavanger 1878,28,ø
+Oslo 1927,28,a
+Oslo 1927,27,b
+Oslo 1927,26,c
+Oslo 1927,25,d
+Oslo 1927,24,e
+Oslo 1927,23,f
+Oslo 1927,22,g
+Oslo 1927,21,h
+Oslo 1927,20,i
+Oslo 1927,19,j
+Oslo 1927,18,k
+Oslo 1927,17,l
+Oslo 1927,16,m
+Oslo 1927,15,n
+Oslo 1927,14,o
+Oslo 1927,13,p
+Oslo 1927,12,q
+Oslo 1927,11,r
+Oslo 1927,10,s
+Oslo 1927,9,t
+Oslo 1927,8,u
+Oslo 1927,7,v
+Oslo 1927,6,w
+Oslo 1927,5,x
+Oslo 1927,4,y
+Oslo 1927,3,z
+Oslo 1927,2,æ
+Oslo 1927,1,ø
