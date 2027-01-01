@@ -103,6 +103,7 @@ The dated news, the open corrections and the clear labels were inspired by [Bran
 We leave mistakes visible and say what changed.
 
 <!-- corrections -->
+- **2 Jan 2027:** [Museum gaps](museum-gaps/) and [Wartime paintings](wartime-paintings/): four of our picture matches were published before us, on 6 December 2026, by [The Wartime Art Index](https://www.wartimeartindex.app) of the historian Benjamin Breen: the Bril in Chicago, the La Fargue pair in Minneapolis, and “Nuns at Work” and one Guardi interior in New York. We did not know this work until 1 January 2027. The credit for these four is theirs.
 - **1 Jan 2027:** [Vienna 1870 to 1873](cipher-ads-vienna-1870-1873/): for about 80 minutes we had written that the numbers are page and line, that the dictionary is missing, that “France” is beaten and that the sister is in “Metz”. The printed dictionary is found. The second number counts the words on the page, and the words are “Français” (the French) and “métropole” (the capital).
 - **28 Dec 2026:** [Le Figaro](cipher-ads-le-figaro-1876-1900/): we had read the ads to “Marie” (1886 to 1888) as prayers. Didier Müller corrected us on 26 December 2026: it is more likely a declaration of love to a woman called Marie.
 - **28 Dec 2026:** [Wartime paintings](wartime-paintings/): we had written that the Met’s text for “Nuns at Work” has changed and that we had not read the new version. We read it again on 26 December 2026: it still begins in Rome in 1953.

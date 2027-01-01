@@ -24,6 +24,10 @@ Nazi officials photographed the art they took or bought. We let the pictures sea
 - 3,684 museum pictures that cannot be the wartime object were searched as a control. None passed both tests
 - A second test compares the brushwork, because a good copy can share the composition
 
+### Found before us
+
+[The Wartime Art Index](https://www.wartimeartindex.app), led by the historian Benjamin Breen (University of California, Santa Cruz), matched “Nuns at Work” (1982.60.13) and the Guardi interior 1997.117.4 with their wartime photographs on 6 December 2026. We came to both on our own on 22 December and learned of that work on 1 January 2027. The credit for these two matches is theirs.
+
 ## What is not proven
 
 No museum, conservator or provenance specialist has checked these. The records show that all six went back to France after the war. Nothing here says who owns a painting today, or that a museum did something wrong. The Montreal “Christ” is 118.8 cm high today, but 113 cm in the wartime record. We read the Met’s text for “Nuns at Work” again on 26 December 2026: it still begins in Rome in 1953.

@@ -57,6 +57,10 @@ Museums write down where a painting has been. Often some years are missing. We c
 
 The Roos in Minneapolis, the “Raising of Lazarus” in Amsterdam and the Courbet in Cleveland were on our list of early leads before.
 
+### Found before us
+
+[The Wartime Art Index](https://www.wartimeartindex.app), led by the historian Benjamin Breen (University of California, Santa Cruz), had two of these cases on 6 December 2026: the [Bril in Chicago](https://www.wartimeartindex.app/leads/chicago-bril) and the [La Fargue pair in Minneapolis](https://www.wartimeartindex.app/leads/minneapolis-la-fargue). We came to them on our own on 21 and 22 December and learned of that work on 1 January 2027. The credit for these two is theirs. The missing bird is our observation.
+
 ## What is not proven
 
 We compared photographs, not paintings. A very exact copy can pass our test: in a trial it happened with 3 of 38 known pairs of twins. The Roos has 3 of 12 testable cracks that do not fit. One bird is missing on the old plate of the Chicago picture. A long feather on the old plate of the Amsterdam panel cannot be seen today. The Bern case has no photograph. For the Courbet there are three simple explanations: later painting, cleaning, or a retouched photograph. Several standard books were not available to us. We make no claim about who owns a painting, and the museums may know more in their files.

@@ -1339,6 +1339,10 @@
  ],
  "corrections": [
   {
+   "date": "2027-01-02",
+   "text": "[Museum gaps](museum-gaps/) and [Wartime paintings](wartime-paintings/): four of our picture matches were published before us, on 6 December 2026, by [The Wartime Art Index](https://www.wartimeartindex.app) of the historian Benjamin Breen: the Bril in Chicago, the La Fargue pair in Minneapolis, and “Nuns at Work” and one Guardi interior in New York. We did not know this work until 1 January 2027. The credit for these four is theirs."
+  },
+  {
    "date": "2027-01-01",
    "text": "[Vienna 1870 to 1873](cipher-ads-vienna-1870-1873/): for about 80 minutes we had written that the numbers are page and line, that the dictionary is missing, that “France” is beaten and that the sister is in “Metz”. The printed dictionary is found. The second number counts the words on the page, and the words are “Français” (the French) and “métropole” (the capital)."
   },
