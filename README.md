@@ -26,6 +26,7 @@ Newest first in each topic. Every find has its own folder with the same five sec
 | [Ten museum paintings whose photo is the wrong way round](mirrored-museum-photos/) | Ten public photos of paintings are mirror images, most likely a slip when they were scanned. | Solid | 22 Dec 2026 |
 | [A painting at the Met appears to be one the Nazis seized in Vienna in 1938](met-brest-1773/) | The cracks in the paint match a photograph taken in Vienna about 1938. | Likely | 21 Dec 2026 |
 | **Ciphers** | | | |
+| [Rio de Janeiro 1909: “Either you come back on the first steamer, or I will compromise you”, a threat in secret letters](cipher-notice-rio-1909/) | On two days in March 1909 a newspaper in Rio de Janeiro printed a notice in secret letters. Two halves of an alphabet change places. It is a threat: the other person must come back by ship, or the writer will make her husband leave her. | Solid | 1 Jan 2027 |
 | [Vienna 1870 to 1873: “Today sad news, the French beaten!”, 53 love notices written in page and word numbers](cipher-ads-vienna-1870-1873/) | For three years one writer sent secret notices to a woman through a Vienna newspaper. The numbers are pages and words of a French dictionary of 1860. We found the book half an hour after this page went online, and it corrected some of our words. | Solid | 1 Jan 2027 |
 | [New York and Chicago 1871 to 1879: “Letter concealed in box of bonbon 14th by express”](cipher-ads-new-york-1876/) | Five short coded notices in two American newspapers can be read with four simple keys. One was published by somebody else hours before us. | Likely | 26 Dec 2026 |
 | [Oslo 1913: “I love you more than life”, three “Halo!” notices and four from other years](cipher-ads-oslo-1913/) | A man wrote to a woman through Aftenposten in a secret alphabet. Notices from Stavanger, Arendal and Oslo hide their words in numbers. | Likely | 26 Dec 2026 |
@@ -51,7 +52,7 @@ Newest first in each topic. Every find has its own folder with the same five sec
 <!-- scale -->
 | Word | What it means | Finds |
 |---|---|---|
-| **Solid** | The find holds in two separate ways, for example a sealed test and an independent repeat. | 9 |
+| **Solid** | The find holds in two separate ways, for example a sealed test and an independent repeat. | 10 |
 | **Likely** | Our own checks passed, but one independent proof is missing. | 16 |
 | **Early lead** | It fits, but there is too little to call it a find. | 3 |
 | **Known before us** | Somebody was first, and we name them. | 1 |
@@ -81,6 +82,7 @@ The dated news, the open corrections and the clear labels were inspired by [Bran
 ## News
 
 <!-- news -->
+- **2 Jan 2027:** New: [a threat in secret letters in a Rio newspaper, March 1909](cipher-notice-rio-1909/). Two halves of the alphabet change places.
 - **1 Jan 2027:** New: [53 love notices in a Vienna newspaper, 1870 to 1873](cipher-ads-vienna-1870-1873/), written in pages and words of a French dictionary of 1860.
 - **30 Dec 2026:** New: secret notices from [New York and Chicago](cipher-ads-new-york-1876/), [Oslo](cipher-ads-oslo-1913/), [Gothenburg](cipher-ads-gothenburg-1874/) and [Copenhagen](cipher-ads-copenhagen-1866/), each with the coded text, the key and a small program.
 - **30 Dec 2026:** Others published some of the same notices at about the same time: ajbeling (New York), bryceadams (Oslo and Gothenburg) and coforfe ([Madrid](cipher-ads-madrid-1891-1909/)). Each of these entries now names them, with both times.

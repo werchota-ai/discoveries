@@ -1,6 +1,6 @@
 # What AI found in public archives
 
-Author: Malcolm Werchota, werchota.ai, Bregenz, Austria (malcolm@werchota.ai). Status: 1 January 2027. Website: https://portal.werchota.ai/discoveries/
+Author: Malcolm Werchota, werchota.ai, Bregenz, Austria (malcolm@werchota.ai). Status: 2 January 2027. Website: https://portal.werchota.ai/discoveries/
 
 This file is built from findings.json. Please do not edit it by hand.
 
@@ -30,6 +30,7 @@ This file is built from findings.json. Please do not edit it by hand.
 | Six more museum paintings very probably have a missing wartime chapter | Likely | Candidate | No museum has confirmed it | https://portal.werchota.ai/wartime-paintings/ |
 | Ten museum paintings whose photo is the wrong way round | Solid | Candidate | The owners of the photos have not confirmed it yet | https://github.com/werchota-ai/discoveries/tree/main/mirrored-museum-photos |
 | A painting at the Met appears to be one the Nazis seized in Vienna in 1938 | Likely | Candidate | We wrote to the museum on 21 December 2026. No outside specialist has confirmed it | https://portal.werchota.ai/brest-1773/ |
+| Rio de Janeiro 1909: “Either you come back on the first steamer, or I will compromise you”, a threat in secret letters | Solid | Candidate | As far as we could find on 1 January 2027, nobody has described or read this notice. Other Rio newspapers of March 1909 are not checked | https://portal.werchota.ai/rio-1909-20270102/ |
 | Vienna 1870 to 1873: “Today sad news, the French beaten!”, 53 love notices written in page and word numbers | Solid | Passed our sealed test | Only our own checks. As far as we could find on 1 January 2027, nobody has described or read this series | https://portal.werchota.ai/vienna-1870-1873-20270101/ |
 | New York and Chicago 1871 to 1879: “Letter concealed in box of bonbon 14th by express” | Likely | Candidate | Only our own checks. For four of the five we found no earlier solution; ajbeling published the notice of 15 September 1874 a few hours before our page | https://portal.werchota.ai/new-york-1876/ |
 | Oslo 1913: “I love you more than life”, three “Halo!” notices and four from other years | Likely | Passed our sealed test | The test was done for “Halo!” only. A writer in Aftenposten had solved such a series by 1914, without printing the words | https://portal.werchota.ai/oslo-1913/ |
@@ -410,6 +411,45 @@ No conservator has compared the two. A second version of the picture has to be r
 ## Ciphers
 
 In the 19th century, couples who could not meet openly used the personal ads. Many of these messages had stayed unread, as far as we know.
+
+### Rio de Janeiro 1909: “Either you come back on the first steamer, or I will compromise you”, a threat in secret letters
+
+- Status: **Candidate**. As far as we could find on 1 January 2027, nobody has described or read this notice. Other Rio newspapers of March 1909 are not checked.
+- How sure: **Solid**. One simple rule reads the whole text, and a second AI reader found the same rule without help. Open is what was behind it: one notice only, and it may have been serious, a joke or a story.
+- Found: 1 Jan 2027
+- Page public since: 2 January 2027, 00:13 CET
+- Identifiers: Correio da Manhã, Rio de Janeiro, no. 2801 (17 March 1909) and no. 2802 (18 March 1909), page 3; Internet Archive, CorreioDaManha_RJ_1909_02801 and CorreioDaManha_RJ_1909_02802
+- Full proof: https://portal.werchota.ai/rio-1909-20270102/
+- Folder: https://github.com/werchota-ai/discoveries/tree/main/cipher-notice-rio-1909
+- Data: [Small program that swaps the two halves of the alphabet (Python)](https://github.com/werchota-ai/discoveries/blob/main/cipher-notice-rio-1909/decode.py)
+
+The Correio da Manhã printed the same coded notice on 17 and 18 March 1909, both times on page 3, between news items. The alphabet has 24 letters, without W and Z. A changes places with M, B with N, and so on to L and Y. The language is Portuguese.
+
+**What we found**
+
+- “I warn you: either you come back on the first steamer by 10 or 15 March, or I will compromise you, so that your husband leaves you”
+- “Telegraph me to say whether you are coming by 10 or 15 March, or whether you are willing to go with me, so that I can fetch you there”
+- The numbers and the word between them, “10 ou 15”, were printed openly
+- Left out on purpose: the signature, a pet name, two places and two personal lines. The signature is one word, and we do not know if it is a real name
+
+Example: `jcyhmg` reads “voltas” (you come back): J becomes V, C becomes O, Y becomes L.
+
+**How we tested it**
+
+- With this rule, 194 of the 357 letters stand in words that also occur in other Rio newspapers of our set
+- The best of the 22 other shifts reaches 24 letters, the best of 1,000 random keys 28
+- A second AI reader got only the coded text, without language or key, and found the same language, the same rule and the same text
+- We compared our copy with the picture of the printed page
+- The same key was searched in the issues of January to September 1909 that we hold: only these two days
+
+**Published by others**
+
+- Mark Vladimir Prizmic read four other coded notes from Rio, printed in the Jornal do Commercio from 1871 to 1876 ([“Já sei tudo”, Zenodo, 28 December 2026](https://zenodo.org/records/25743358)).
+- Alessandra El Far wrote about love notes in the same newspaper in the 1870s ([Revista Brasileira de História, 2017](https://www.scielo.br/j/rbh/a/cYsVFNnzjhG76VCZrQCDnRh/)).
+
+**What is not proven**
+
+It is one notice, not a series. It names 10 or 15 March, but it was printed on 17 and 18 March: handed in late, or the wrong month. The type-setter made mistakes, about one letter in 40. We do not know who wrote it, or how it ended. Brazil’s National Library does not let programs search its newspaper pages, so other newspapers are not checked. Both readers were AIs; no Portuguese speaker has checked the reading.
 
 ### Vienna 1870 to 1873: “Today sad news, the French beaten!”, 53 love notices written in page and word numbers
 
@@ -978,6 +1018,7 @@ No manuscript expert has checked the pair, and our literature search is not comp
 
 ## News
 
+- **2 Jan 2027:** New: [a threat in secret letters in a Rio newspaper, March 1909](https://github.com/werchota-ai/discoveries/blob/main/cipher-notice-rio-1909/). Two halves of the alphabet change places.
 - **1 Jan 2027:** New: [53 love notices in a Vienna newspaper, 1870 to 1873](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-vienna-1870-1873/), written in pages and words of a French dictionary of 1860.
 - **30 Dec 2026:** New: secret notices from [New York and Chicago](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-new-york-1876/), [Oslo](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-oslo-1913/), [Gothenburg](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-gothenburg-1874/) and [Copenhagen](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-copenhagen-1866/), each with the coded text, the key and a small program.
 - **30 Dec 2026:** Others published some of the same notices at about the same time: ajbeling (New York), bryceadams (Oslo and Gothenburg) and coforfe ([Madrid](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-madrid-1891-1909/)). Each of these entries now names them, with both times.
