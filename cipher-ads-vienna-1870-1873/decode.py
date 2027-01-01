@@ -1,7 +1,7 @@
 """Turn the coded notices in notices.csv into words with key.csv and letters.csv.
 
 Usage: python3 decode.py [date, for example 1870-08-22]
-"360,54" is page 360, line 54 of a French dictionary. "#528" is a single number: the page on which a letter begins.
+"360,54" is page 360, word 54 on that page of Landais, Petit dictionnaire des dictionnaires français (Paris, Didier, 1860). "#528" is a single number: the page on which a letter begins.
 Words that the newspaper printed openly stay as they are. Nothing is repaired: <479,19> is a code that is not in the key.
 It ends with an error if a line differs from the column words_from_key.
 """
@@ -18,7 +18,7 @@ def rows(name):
         return list(csv.DictReader(f))
 
 
-KEY = {r["code"]: r["word"] for r in rows("key.csv")}
+KEY = {r["page_and_number"]: r["word"] for r in rows("key.csv")}
 LETTER = {"#" + r["page"]: r["letter"] for r in rows("letters.csv")}
 
 

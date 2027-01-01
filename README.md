@@ -26,7 +26,7 @@ Newest first in each topic. Every find has its own folder with the same five sec
 | [Ten museum paintings whose photo is the wrong way round](mirrored-museum-photos/) | Ten public photos of paintings are mirror images, most likely a slip when they were scanned. | Solid | 22 Dec 2026 |
 | [A painting at the Met appears to be one the Nazis seized in Vienna in 1938](met-brest-1773/) | The cracks in the paint match a photograph taken in Vienna about 1938. | Likely | 21 Dec 2026 |
 | **Ciphers** | | | |
-| [Vienna 1870 to 1873: “Today sad news, France beaten!”, 53 love notices written in page and line numbers](cipher-ads-vienna-1870-1873/) | For three years one writer sent secret notices to a woman through a Vienna newspaper. The numbers are pages and lines of a French dictionary, and the book itself is still missing. | Likely | 1 Jan 2027 |
+| [Vienna 1870 to 1873: “Today sad news, the French beaten!”, 53 love notices written in page and word numbers](cipher-ads-vienna-1870-1873/) | For three years one writer sent secret notices to a woman through a Vienna newspaper. The numbers are pages and words of a French dictionary of 1860. We found the book half an hour after this page went online, and it corrected some of our words. | Solid | 1 Jan 2027 |
 | [New York and Chicago 1871 to 1879: “Letter concealed in box of bonbon 14th by express”](cipher-ads-new-york-1876/) | Five short coded notices in two American newspapers can be read with four simple keys. One was published by somebody else hours before us. | Likely | 26 Dec 2026 |
 | [Oslo 1913: “I love you more than life”, three “Halo!” notices and four from other years](cipher-ads-oslo-1913/) | A man wrote to a woman through Aftenposten in a secret alphabet. Notices from Stavanger, Arendal and Oslo hide their words in numbers. | Likely | 26 Dec 2026 |
 | [Gothenburg 1874: “Many children, and a big house”, a stranger’s wish in secret numbers](cipher-ads-gothenburg-1874/) | Alfred congratulated Ada in a newspaper, in numbers. Three days later a stranger who had solved the code answered in it. | Likely | 26 Dec 2026 |
@@ -51,8 +51,8 @@ Newest first in each topic. Every find has its own folder with the same five sec
 <!-- scale -->
 | Word | What it means | Finds |
 |---|---|---|
-| **Solid** | The find holds in two separate ways, for example a sealed test and an independent repeat. | 8 |
-| **Likely** | Our own checks passed, but one independent proof is missing. | 17 |
+| **Solid** | The find holds in two separate ways, for example a sealed test and an independent repeat. | 9 |
+| **Likely** | Our own checks passed, but one independent proof is missing. | 16 |
 | **Early lead** | It fits, but there is too little to call it a find. | 3 |
 | **Known before us** | Somebody was first, and we name them. | 1 |
 | **Confirmed** | Someone outside our team has checked it and agrees. No find is here yet. | 0 |
@@ -81,7 +81,7 @@ The dated news, the open corrections and the clear labels were inspired by [Bran
 ## News
 
 <!-- news -->
-- **1 Jan 2027:** New: [53 love notices in a Vienna newspaper, 1870 to 1873](cipher-ads-vienna-1870-1873/), written in pages and lines of a French dictionary. The dictionary is still missing. Can you find it?
+- **1 Jan 2027:** New: [53 love notices in a Vienna newspaper, 1870 to 1873](cipher-ads-vienna-1870-1873/), written in pages and words of a French dictionary of 1860.
 - **30 Dec 2026:** New: secret notices from [New York and Chicago](cipher-ads-new-york-1876/), [Oslo](cipher-ads-oslo-1913/), [Gothenburg](cipher-ads-gothenburg-1874/) and [Copenhagen](cipher-ads-copenhagen-1866/), each with the coded text, the key and a small program.
 - **30 Dec 2026:** Others published some of the same notices at about the same time: ajbeling (New York), bryceadams (Oslo and Gothenburg) and coforfe ([Madrid](cipher-ads-madrid-1891-1909/)). Each of these entries now names them, with both times.
 - **25 Dec 2026:** New: [secret love ads in two Madrid newspapers, 1891 to 1909](cipher-ads-madrid-1891-1909/), with all 37 dates from El Liberal as a table.
@@ -103,6 +103,7 @@ The dated news, the open corrections and the clear labels were inspired by [Bran
 We leave mistakes visible and say what changed.
 
 <!-- corrections -->
+- **1 Jan 2027:** [Vienna 1870 to 1873](cipher-ads-vienna-1870-1873/): for about 80 minutes we had written that the numbers are page and line, that the dictionary is missing, that “France” is beaten and that the sister is in “Metz”. The printed dictionary is found. The second number counts the words on the page, and the words are “Français” (the French) and “métropole” (the capital).
 - **28 Dec 2026:** [Le Figaro](cipher-ads-le-figaro-1876-1900/): we had read the ads to “Marie” (1886 to 1888) as prayers. Didier Müller corrected us on 26 December 2026: it is more likely a declaration of love to a woman called Marie.
 - **28 Dec 2026:** [Wartime paintings](wartime-paintings/): we had written that the Met’s text for “Nuns at Work” has changed and that we had not read the new version. We read it again on 26 December 2026: it still begins in Rome in 1953.
 - **24 Dec 2026:** findings.json and findings.md had fallen behind. They still said 82 faint asteroids and called the Ananke pair “not yet reported”, and the mirrored photos were missing. All three are fixed, and a [check script](tools/check.py) now compares the files.

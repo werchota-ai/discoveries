@@ -30,7 +30,7 @@ This file is built from findings.json. Please do not edit it by hand.
 | Six more museum paintings very probably have a missing wartime chapter | Likely | Candidate | No museum has confirmed it | https://portal.werchota.ai/wartime-paintings/ |
 | Ten museum paintings whose photo is the wrong way round | Solid | Candidate | The owners of the photos have not confirmed it yet | https://github.com/werchota-ai/discoveries/tree/main/mirrored-museum-photos |
 | A painting at the Met appears to be one the Nazis seized in Vienna in 1938 | Likely | Candidate | We wrote to the museum on 21 December 2026. No outside specialist has confirmed it | https://portal.werchota.ai/brest-1773/ |
-| Vienna 1870 to 1873: “Today sad news, France beaten!”, 53 love notices written in page and line numbers | Likely | Candidate | Only our own checks. As far as we could find on 1 January 2027, nobody has described or read this series | https://portal.werchota.ai/vienna-1870-1873-20270101/ |
+| Vienna 1870 to 1873: “Today sad news, the French beaten!”, 53 love notices written in page and word numbers | Solid | Passed our sealed test | Only our own checks. As far as we could find on 1 January 2027, nobody has described or read this series | https://portal.werchota.ai/vienna-1870-1873-20270101/ |
 | New York and Chicago 1871 to 1879: “Letter concealed in box of bonbon 14th by express” | Likely | Candidate | Only our own checks. For four of the five we found no earlier solution; ajbeling published the notice of 15 September 1874 a few hours before our page | https://portal.werchota.ai/new-york-1876/ |
 | Oslo 1913: “I love you more than life”, three “Halo!” notices and four from other years | Likely | Passed our sealed test | The test was done for “Halo!” only. A writer in Aftenposten had solved such a series by 1914, without printing the words | https://portal.werchota.ai/oslo-1913/ |
 | Gothenburg 1874: “Many children, and a big house”, a stranger’s wish in secret numbers | Likely | Passed our sealed test | The test was done for the two notices of 1874. An unknown “teckentydare” (sign-reader) solved the code in 1874 | https://portal.werchota.ai/gothenburg-1874/ |
@@ -411,31 +411,31 @@ No conservator has compared the two. A second version of the picture has to be r
 
 In the 19th century, couples who could not meet openly used the personal ads. Many of these messages had stayed unread, as far as we know.
 
-### Vienna 1870 to 1873: “Today sad news, France beaten!”, 53 love notices written in page and line numbers
+### Vienna 1870 to 1873: “Today sad news, the French beaten!”, 53 love notices written in page and word numbers
 
-- Status: **Candidate**. Only our own checks. As far as we could find on 1 January 2027, nobody has described or read this series.
-- How sure: **Likely**. The key came from one half of the notices and then opened the other half. But we worked from machine-read text, not from the printed page, both readers were AIs, and the dictionary has not been found.
+- Status: **Passed our sealed test**. Only our own checks. As far as we could find on 1 January 2027, nobody has described or read this series.
+- How sure: **Solid**. Two separate proofs: the key from one half of the notices opened the other half, and the printed dictionary, found later, fits the locked key. Still open: we worked from machine-read text, not from the printed newspaper, and no French speaker has checked the readings.
 - Found: 1 Jan 2027
 - Page public since: 1 January 2027, 19:43 CET
-- Identifiers: Fremden-Blatt, Vienna (Austrian National Library, ANNO, code fdb), 53 issues from 4 August 1870 to 10 September 1873; text from Europeana Newspapers, Public Domain Mark
+- Identifiers: Fremden-Blatt, Vienna (Austrian National Library, ANNO, code fdb), 53 issues from 4 August 1870 to 10 September 1873; text from Europeana Newspapers, Public Domain Mark. Dictionary: Landais 1860, Internet Archive, bub_gb_nST0CrtfIkEC, Public Domain Mark
 - Full proof: https://portal.werchota.ai/vienna-1870-1873-20270101/
 - Folder: https://github.com/werchota-ai/discoveries/tree/main/cipher-ads-vienna-1870-1873
 - Data: [All notices with coded text, words from the key, short English and link to the page (CSV)](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-vienna-1870-1873/notices.csv)
-- Data: [The key, 652 codes (CSV)](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-vienna-1870-1873/key.csv)
+- Data: [The key, 693 codes, each compared with the printed book (CSV)](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-vienna-1870-1873/key.csv)
 - Data: [The page on which each letter begins (CSV)](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-vienna-1870-1873/letters.csv)
 - Data: [Small program that turns the numbers into words (Python)](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-vienna-1870-1873/decode.py)
 
-Between 4 August 1870 and 10 September 1873 the Viennese daily Fremden-Blatt printed 53 private notices that are mostly numbers. Each pair is a page and a line of a French dictionary of about 580 pages. Of 2,288 number pairs we can read 2,217. They tell of a secret love during the war of 1870, of stolen letters, a quarrel, a meeting, and a silence at the end.
+Between 4 August 1870 and 10 September 1873 the Viennese daily Fremden-Blatt printed 53 private notices that are mostly numbers. Each pair is a page and the number of a word on that page of Napoléon Landais, “Petit dictionnaire des dictionnaires français illustré” (Paris, Didier, 1860). Of 2,288 number pairs we can read 2,258. They tell of a secret love during the war of 1870, of stolen letters, a quarrel, a meeting, and a silence at the end.
 
 **What we found**
 
-- 22 August 1870: “Today sad news, France beaten! That is the end of the prologue. Only now will the real drama unfold, in several acts”
+- 22 August 1870: “Today sad news, the French beaten! That is the end of the prologue. Only now will the real drama unfold, in several acts”
 - 24 August 1870 corrects it in the same code: the fifteenth word of the day before yesterday must read “se” instead of 479,19. The fifteenth code of 22 August is indeed 479,19
 - 4 December 1870, a notice meant to mislead: “If anyone ever suspected our correspondence, this insertion, made in my absence, will surely convince them of the contrary”
 - 10 September 1873, the last one: “Your silence plunges me into despair.” She should write to “Arthur, number 1001”, at the post office in Salzburg
 - Names and places are spelled with single numbers, the page on which a letter begins: 528, 451, 291, 188, 487, 528 is T-R-I-E-S-T
 
-Example: `376, 44` reads “nouvelle” (news): page 376, line 44 of the dictionary.
+Example: `376, 44` reads “nouvelle” (news): page 376, word 44 of the dictionary.
 
 **How we tested it**
 
@@ -444,7 +444,9 @@ Example: `376, 44` reads “nouvelle” (news): page 376, line 44 of the diction
 - 2,000 random keys, 1,000 of them with real French words in dictionary order: none gave word sequences as good as the locked key
 - A second AI reader saw only the raw notices and the hint that the numbers may be page and line of a dictionary. It chose the same word in 302 of 323 codes
 - Of 371 neighbours in the locked key, 357 stand in alphabetical order (96 percent)
-- After the test we added or changed about 280 codes from the sense of the sentences. The column “when” in the key marks them
+- The printed dictionary was found after the key was locked. Of 360 locked words that can be compared, 331 stand on exactly the right page and 280 have exactly the right number. The same words dealt out at random: at best 11 and 3 in 1,000 tries
+- At 16 numbers the book has another word than our guess, and it fits the sentence better. We corrected them, for example “Français” instead of “France” and “métropole” (the capital) instead of “Metz”
+- The column “printed_there_in_the_book” in the key says for every code whether the book has our word at that number
 
 **Published by others**
 
@@ -453,7 +455,7 @@ Example: `376, 44` reads “nouvelle” (news): page 376, line 44 of the diction
 
 **What is not proven**
 
-The printed dictionary has not been found, so single words can be wrong, above all rare ones. “France”, “beaten” and “Metz” are among the codes added after the test. 71 codes are not read. Nobody has compared our copy of the numbers with the printed pages. Both readers were AIs; no French speaker and no outside expert has checked the readings. Many issues of 1871 to 1873 are missing in the text we used, so notices may be missing. Google Books was not searched. That one writer wrote all 53 is our conclusion from the one key and the references between them. We do not know who these people were, and we are not looking. One name that is spelled out and one very private line are left out on purpose.
+77 of the 693 codes in the key do not match the word printed at that number: we read them as slips of the sender or of the machine that read the newspaper, or our program could not count the page safely. Single words can be wrong. 30 codes are not read. Nobody has compared our copy of the numbers with the printed newspaper. Both readers were AIs; no French speaker and no outside expert has checked the readings. That “the capital” means Paris is our assumption. The two people may have owned another printing with the same pages. Many issues of 1871 to 1873 are missing in the text we used, so notices may be missing. Google Books was not searched. That one writer wrote all 53 is our conclusion from the one key and the references between them. We do not know who these people were, and we are not looking. One name that is spelled out and one very private line are left out on purpose.
 
 ### New York and Chicago 1871 to 1879: “Letter concealed in box of bonbon 14th by express”
 
@@ -976,7 +978,7 @@ No manuscript expert has checked the pair, and our literature search is not comp
 
 ## News
 
-- **1 Jan 2027:** New: [53 love notices in a Vienna newspaper, 1870 to 1873](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-vienna-1870-1873/), written in pages and lines of a French dictionary. The dictionary is still missing. Can you find it?
+- **1 Jan 2027:** New: [53 love notices in a Vienna newspaper, 1870 to 1873](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-vienna-1870-1873/), written in pages and words of a French dictionary of 1860.
 - **30 Dec 2026:** New: secret notices from [New York and Chicago](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-new-york-1876/), [Oslo](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-oslo-1913/), [Gothenburg](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-gothenburg-1874/) and [Copenhagen](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-copenhagen-1866/), each with the coded text, the key and a small program.
 - **30 Dec 2026:** Others published some of the same notices at about the same time: ajbeling (New York), bryceadams (Oslo and Gothenburg) and coforfe ([Madrid](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-madrid-1891-1909/)). Each of these entries now names them, with both times.
 - **25 Dec 2026:** New: [secret love ads in two Madrid newspapers, 1891 to 1909](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-madrid-1891-1909/), with all 37 dates from El Liberal as a table.
@@ -994,6 +996,7 @@ No manuscript expert has checked the pair, and our literature search is not comp
 
 ## Corrections
 
+- **1 Jan 2027:** [Vienna 1870 to 1873](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-vienna-1870-1873/): for about 80 minutes we had written that the numbers are page and line, that the dictionary is missing, that “France” is beaten and that the sister is in “Metz”. The printed dictionary is found. The second number counts the words on the page, and the words are “Français” (the French) and “métropole” (the capital).
 - **28 Dec 2026:** [Le Figaro](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-le-figaro-1876-1900/): we had read the ads to “Marie” (1886 to 1888) as prayers. Didier Müller corrected us on 26 December 2026: it is more likely a declaration of love to a woman called Marie.
 - **28 Dec 2026:** [Wartime paintings](https://github.com/werchota-ai/discoveries/blob/main/wartime-paintings/): we had written that the Met’s text for “Nuns at Work” has changed and that we had not read the new version. We read it again on 26 December 2026: it still begins in Rome in 1953.
 - **24 Dec 2026:** findings.json and findings.md had fallen behind. They still said 82 faint asteroids and called the Ananke pair “not yet reported”, and the mirrored photos were missing. All three are fixed, and a [check script](https://github.com/werchota-ai/discoveries/blob/main/tools/check.py) now compares the files.
