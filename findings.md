@@ -1,6 +1,6 @@
 # What AI found in public archives
 
-Author: Malcolm Werchota, werchota.ai, Bregenz, Austria (malcolm@werchota.ai). Status: 30 December 2026. Website: https://portal.werchota.ai/discoveries/
+Author: Malcolm Werchota, werchota.ai, Bregenz, Austria (malcolm@werchota.ai). Status: 1 January 2027. Website: https://portal.werchota.ai/discoveries/
 
 This file is built from findings.json. Please do not edit it by hand.
 
@@ -30,6 +30,7 @@ This file is built from findings.json. Please do not edit it by hand.
 | Six more museum paintings very probably have a missing wartime chapter | Likely | Candidate | No museum has confirmed it | https://portal.werchota.ai/wartime-paintings/ |
 | Ten museum paintings whose photo is the wrong way round | Solid | Candidate | The owners of the photos have not confirmed it yet | https://github.com/werchota-ai/discoveries/tree/main/mirrored-museum-photos |
 | A painting at the Met appears to be one the Nazis seized in Vienna in 1938 | Likely | Candidate | We wrote to the museum on 21 December 2026. No outside specialist has confirmed it | https://portal.werchota.ai/brest-1773/ |
+| Vienna 1870 to 1873: “Today sad news, France beaten!”, 53 love notices written in page and line numbers | Likely | Candidate | Only our own checks. As far as we could find on 1 January 2027, nobody has described or read this series | https://portal.werchota.ai/vienna-1870-1873-20270101/ |
 | New York and Chicago 1871 to 1879: “Letter concealed in box of bonbon 14th by express” | Likely | Candidate | Only our own checks. For four of the five we found no earlier solution; ajbeling published the notice of 15 September 1874 a few hours before our page | https://portal.werchota.ai/new-york-1876/ |
 | Oslo 1913: “I love you more than life”, three “Halo!” notices and four from other years | Likely | Passed our sealed test | The test was done for “Halo!” only. A writer in Aftenposten had solved such a series by 1914, without printing the words | https://portal.werchota.ai/oslo-1913/ |
 | Gothenburg 1874: “Many children, and a big house”, a stranger’s wish in secret numbers | Likely | Passed our sealed test | The test was done for the two notices of 1874. An unknown “teckentydare” (sign-reader) solved the code in 1874 | https://portal.werchota.ai/gothenburg-1874/ |
@@ -409,6 +410,50 @@ No conservator has compared the two. A second version of the picture has to be r
 ## Ciphers
 
 In the 19th century, couples who could not meet openly used the personal ads. Many of these messages had stayed unread, as far as we know.
+
+### Vienna 1870 to 1873: “Today sad news, France beaten!”, 53 love notices written in page and line numbers
+
+- Status: **Candidate**. Only our own checks. As far as we could find on 1 January 2027, nobody has described or read this series.
+- How sure: **Likely**. The key came from one half of the notices and then opened the other half. But we worked from machine-read text, not from the printed page, both readers were AIs, and the dictionary has not been found.
+- Found: 1 Jan 2027
+- Page public since: 1 January 2027, 19:43 CET
+- Identifiers: Fremden-Blatt, Vienna (Austrian National Library, ANNO, code fdb), 53 issues from 4 August 1870 to 10 September 1873; text from Europeana Newspapers, Public Domain Mark
+- Full proof: https://portal.werchota.ai/vienna-1870-1873-20270101/
+- Folder: https://github.com/werchota-ai/discoveries/tree/main/cipher-ads-vienna-1870-1873
+- Data: [All notices with coded text, words from the key, short English and link to the page (CSV)](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-vienna-1870-1873/notices.csv)
+- Data: [The key, 652 codes (CSV)](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-vienna-1870-1873/key.csv)
+- Data: [The page on which each letter begins (CSV)](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-vienna-1870-1873/letters.csv)
+- Data: [Small program that turns the numbers into words (Python)](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-vienna-1870-1873/decode.py)
+
+Between 4 August 1870 and 10 September 1873 the Viennese daily Fremden-Blatt printed 53 private notices that are mostly numbers. Each pair is a page and a line of a French dictionary of about 580 pages. Of 2,288 number pairs we can read 2,217. They tell of a secret love during the war of 1870, of stolen letters, a quarrel, a meeting, and a silence at the end.
+
+**What we found**
+
+- 22 August 1870: “Today sad news, France beaten! That is the end of the prologue. Only now will the real drama unfold, in several acts”
+- 24 August 1870 corrects it in the same code: the fifteenth word of the day before yesterday must read “se” instead of 479,19. The fifteenth code of 22 August is indeed 479,19
+- 4 December 1870, a notice meant to mislead: “If anyone ever suspected our correspondence, this insertion, made in my absence, will surely convince them of the contrary”
+- 10 September 1873, the last one: “Your silence plunges me into despair.” She should write to “Arthur, number 1001”, at the post office in Salzburg
+- Names and places are spelled with single numbers, the page on which a letter begins: 528, 451, 291, 188, 487, 528 is T-R-I-E-S-T
+
+Example: `376, 44` reads “nouvelle” (news): page 376, line 44 of the dictionary.
+
+**How we tested it**
+
+- The rule was written and hashed first. The notices were then split by hash into two halves, and the key was made from one half only and locked
+- The locked key covers 858 of the 1,188 codes (72 percent) in the half that was kept back
+- 2,000 random keys, 1,000 of them with real French words in dictionary order: none gave word sequences as good as the locked key
+- A second AI reader saw only the raw notices and the hint that the numbers may be page and line of a dictionary. It chose the same word in 302 of 323 codes
+- Of 371 neighbours in the locked key, 357 stand in alphabetical order (96 percent)
+- After the test we added or changed about 280 codes from the sense of the sentences. The column “when” in the key marks them
+
+**Published by others**
+
+- French dictionary codes in Le Figaro were read without the book by the GitHub user Tarrucks on 28 December 2026 ([cyphersolver, no. 4799](https://github.com/dbourdeau/cyphersolver/issues/4799)). So the kind of code is not new.
+- Other coded notices from the same newspaper, of 1885 and of 1913 to 1914, were published by bryceadams on 30 December 2026 ([no. 5540](https://github.com/dbourdeau/cyphersolver/issues/5540) and [no. 5542](https://github.com/dbourdeau/cyphersolver/issues/5542)). They use other keys.
+
+**What is not proven**
+
+The printed dictionary has not been found, so single words can be wrong, above all rare ones. “France”, “beaten” and “Metz” are among the codes added after the test. 71 codes are not read. Nobody has compared our copy of the numbers with the printed pages. Both readers were AIs; no French speaker and no outside expert has checked the readings. Many issues of 1871 to 1873 are missing in the text we used, so notices may be missing. Google Books was not searched. That one writer wrote all 53 is our conclusion from the one key and the references between them. We do not know who these people were, and we are not looking. One name that is spelled out and one very private line are left out on purpose.
 
 ### New York and Chicago 1871 to 1879: “Letter concealed in box of bonbon 14th by express”
 
@@ -931,6 +976,7 @@ No manuscript expert has checked the pair, and our literature search is not comp
 
 ## News
 
+- **1 Jan 2027:** New: [53 love notices in a Vienna newspaper, 1870 to 1873](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-vienna-1870-1873/), written in pages and lines of a French dictionary. The dictionary is still missing. Can you find it?
 - **30 Dec 2026:** New: secret notices from [New York and Chicago](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-new-york-1876/), [Oslo](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-oslo-1913/), [Gothenburg](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-gothenburg-1874/) and [Copenhagen](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-copenhagen-1866/), each with the coded text, the key and a small program.
 - **30 Dec 2026:** Others published some of the same notices at about the same time: ajbeling (New York), bryceadams (Oslo and Gothenburg) and coforfe ([Madrid](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-madrid-1891-1909/)). Each of these entries now names them, with both times.
 - **25 Dec 2026:** New: [secret love ads in two Madrid newspapers, 1891 to 1909](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-madrid-1891-1909/), with all 37 dates from El Liberal as a table.
