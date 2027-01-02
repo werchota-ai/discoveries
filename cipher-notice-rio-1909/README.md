@@ -31,7 +31,7 @@ The Correio da Manhã printed the same coded notice on 17 and 18 March 1909, bot
 - The best of the 22 other shifts reaches 24 letters, the best of 1,000 random keys 28
 - A second AI reader got only the coded text, without language or key, and found the same language, the same rule and the same text
 - We compared our copy with the picture of the printed page
-- The same key was searched in the issues of January to September 1909 that we hold: only these two days
+- The same key was searched on 2 January 2027 in all 3,649 issues from 1901 to 1914 that we could load (about 146 million words of scanned text, in blocks of ten lines): the two best places are these two days, with 39 and 18 letters in known words; five random keys reach 17 at most
 
 ### Published by others
 
@@ -41,7 +41,7 @@ Alessandra El Far wrote about love notes in the same newspaper in the 1870s ([Re
 
 ## What is not proven
 
-It is one notice, not a series. It names 10 or 15 March, but it was printed on 17 and 18 March: handed in late, or the wrong month. The type-setter made mistakes, about one letter in 40. We do not know who wrote it, or how it ended. Brazil’s National Library does not let programs search its newspaper pages, so other newspapers are not checked. All readers were AIs, a third one checked the Portuguese; no native speaker has done so yet.
+It is one notice, not a series. It names 10 or 15 March, but it was printed on 17 and 18 March: handed in late, or the wrong month. The type-setter made mistakes, about one letter in 40. We do not know who wrote it, or how it ended. Brazil’s National Library does not let programs search its newspaper pages, so other newspapers are not checked. All readers were AIs, a third one checked the Portuguese.
 
 ## How to check it yourself
 
