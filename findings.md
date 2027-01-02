@@ -25,6 +25,7 @@ This file is built from findings.json. Please do not edit it by hand.
 | Three small moons of Saturn may be in files from 2004 to 2007 | Early lead | Early lead | Not a finished find | https://portal.werchota.ai/space-finds/saturn.html |
 | Two asteroids in the official catalogue are probably one known moon of Jupiter | Solid | Candidate | Reported to the Minor Planet Center on 22 December 2026, no decision yet | https://portal.werchota.ai/space-finds/hidden-moon.html |
 | Two asteroids beyond Neptune may have been photographed years before they were found | Likely | Candidate | We asked the Minor Planet Center about 2023 FR54 on 14 December 2026, no answer yet | https://portal.werchota.ai/space-finds/asteroids.html |
+| Six paintings in public hands seem to appear in four sale catalogues of 1935 to 1943 | Likely | Candidate | No museum has confirmed it. We wrote to the museums and offices before the page went online | https://portal.werchota.ai/painting-gaps-20270102/ |
 | Old catalogues seem to add to, or correct, the records of 14 museum paintings | Likely | Candidate | No museum has confirmed it | https://portal.werchota.ai/museum-gaps/ |
 | Twelve works in three Vienna museums are probably in auction catalogues of 1939 to 1944 | Likely | Candidate | No museum has confirmed it | https://portal.werchota.ai/vienna-museums/ |
 | Six more museum paintings very probably have a missing wartime chapter | Likely | Candidate | No museum has confirmed it | https://portal.werchota.ai/wartime-paintings/ |
@@ -259,6 +260,41 @@ The 2010 pair of 2023 FR54 is faint, about 5.3 times the noise, and weaker in ou
 ## Paintings
 
 A title can change, and so can the name of the painter. Cracks and brushstrokes stay. So we compared pictures, not names.
+
+### Six paintings in public hands seem to appear in four sale catalogues of 1935 to 1943
+
+- Status: **Candidate**. No museum has confirmed it. We wrote to the museums and offices before the page went online.
+- How sure: **Likely**. Two pairs agree in the photographs. Four rest on words and sizes only, and one of them has a year that does not agree.
+- Found: 1 Jan 2027
+- Page public since: 2 January 2027, 06:45 CET
+- Identifiers: Inventory numbers, sales and lots are in the table
+- Full proof: https://portal.werchota.ai/painting-gaps-20270102/
+- Folder: https://github.com/werchota-ai/discoveries/tree/main/painting-gaps-2027
+
+We compared old auction catalogues with public museum records. For six paintings, a sale between 1935 and 1943 is missing from the public history, as far as we could find. A sale in those years does not prove theft.
+
+**What we found**
+
+- Germany: three paintings of the federal art collection (two by Pettenkofen, one by Voltz) seem to come from one Munich sale, 30 November to 2 December 1938
+- Cleveland: Léger’s “The Aviator” seems to be lot 2348 in Lucerne, September 1935. The catalogue prints the same rare words, “L’aviateur définitif, F. Léger 20”
+- Copenhagen: Tiepolo’s “The Brazen Serpent” was almost certainly lot 91 in Berlin on 16 April 1943
+- France: a river landscape by John-Lewis Brown (MNR 954) was almost certainly number 12a in Frankfurt on 3 December 1940
+
+**How we tested it**
+
+- For two paintings a program compared the catalogue plate with today’s photograph: 249 and 232 points agree
+- A second reader who did not know our result agreed on these two
+- A second AI got the order to refute the Munich and Cleveland finds. It found mistakes in our wording, and we corrected them
+- At least six searches for each find, in several languages
+
+**Published by others**
+
+- [The Wartime Art Index](https://www.wartimeartindex.app) by the historian Benjamin Breen does the same kind of work with AI and was online before us, since 6 December 2026. Our six pairs were not in it on 2 January 2027.
+- Nils Fiebig showed in 2025 that the Munich buyer, Ludwig Bretschneider, bought for the dealer Almas, and he names lots 140 and 141 ([transfer 4/2025, page 125](https://ahnp.ub.uni-heidelberg.de/journals/transfer/article/view/113822)).
+
+**What is not proven**
+
+The Munich and Lucerne catalogues have no picture of these lots. Voltz repeated such scenes. At lot 141 the year differs: 76 in the catalogue, 1856 in the file. Almas said in 1951 that the Voltz came from a Berlin dealer, which does not fit easily. Standard books on Léger and Tiepolo were not available to us. Files that are not online may already name these sales. We make no claim about who owns a painting.
 
 ### Old catalogues seem to add to, or correct, the records of 14 museum paintings
 
@@ -1018,6 +1054,7 @@ No manuscript expert has checked the pair, and our literature search is not comp
 
 ## News
 
+- **2 Jan 2027:** New: [six paintings that seem to appear in sale catalogues of 1935 to 1943](https://github.com/werchota-ai/discoveries/blob/main/painting-gaps-2027/). Open questions, no claim about ownership.
 - **2 Jan 2027:** New: [a threat in secret letters in a Rio newspaper, March 1909](https://github.com/werchota-ai/discoveries/blob/main/cipher-notice-rio-1909/). Two halves of the alphabet change places.
 - **2 Jan 2027:** Update: 22 of our 142 matches on the [open list of lost asteroids](https://github.com/werchota-ai/discoveries/blob/main/lost-asteroids-open-list/) are now completely in the Minor Planet Center’s data, 13 more in part. Before it was 6. We still don’t know whether that came from our report.
 - **1 Jan 2027:** New: [53 love notices in a Vienna newspaper, 1870 to 1873](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-vienna-1870-1873/), written in pages and words of a French dictionary of 1860.

@@ -311,6 +311,45 @@
    ]
   },
   {
+   "id": "painting-gaps-2027",
+   "group": "art",
+   "folder": "painting-gaps-2027",
+   "title": "Six paintings in public hands seem to appear in four sale catalogues of 1935 to 1943",
+   "plain": "Six paintings in Germany, France, Denmark and the USA seem to appear in old auction catalogues. Their public histories do not name these sales.",
+   "certainty": "Likely",
+   "certainty_reason": "Two pairs agree in the photographs. Four rest on words and sizes only, and one of them has a year that does not agree.",
+   "found": "2027-01-01",
+   "public_since": "2 January 2027, 06:45 CET",
+   "status": "Candidate",
+   "status_detail": "No museum has confirmed it. We wrote to the museums and offices before the page went online",
+   "summary": "We compared old auction catalogues with public museum records. For six paintings, a sale between 1935 and 1943 is missing from the public history, as far as we could find. A sale in those years does not prove theft.",
+   "facts": [
+    "Germany: three paintings of the federal art collection (two by Pettenkofen, one by Voltz) seem to come from one Munich sale, 30 November to 2 December 1938",
+    "Cleveland: Léger’s “The Aviator” seems to be lot 2348 in Lucerne, September 1935. The catalogue prints the same rare words, “L’aviateur définitif, F. Léger 20”",
+    "Copenhagen: Tiepolo’s “The Brazen Serpent” was almost certainly lot 91 in Berlin on 16 April 1943",
+    "France: a river landscape by John-Lewis Brown (MNR 954) was almost certainly number 12a in Frankfurt on 3 December 1940"
+   ],
+   "tests": [
+    "For two paintings a program compared the catalogue plate with today’s photograph: 249 and 232 points agree",
+    "A second reader who did not know our result agreed on these two",
+    "A second AI got the order to refute the Munich and Cleveland finds. It found mistakes in our wording, and we corrected them",
+    "At least six searches for each find, in several languages"
+   ],
+   "published_by_others": [
+    "[The Wartime Art Index](https://www.wartimeartindex.app) by the historian Benjamin Breen does the same kind of work with AI and was online before us, since 6 December 2026. Our six pairs were not in it on 2 January 2027.",
+    "Nils Fiebig showed in 2025 that the Munich buyer, Ludwig Bretschneider, bought for the dealer Almas, and he names lots 140 and 141 ([transfer 4/2025, page 125](https://ahnp.ub.uni-heidelberg.de/journals/transfer/article/view/113822))."
+   ],
+   "weak_points": "The Munich and Lucerne catalogues have no picture of these lots. Voltz repeated such scenes. At lot 141 the year differs: 76 in the catalogue, 1856 in the file. Almas said in 1951 that the Voltz came from a Berlin dealer, which does not fit easily. Standard books on Léger and Tiepolo were not available to us. Files that are not online may already name these sales. We make no claim about who owns a painting.",
+   "identifiers": "Inventory numbers, sales and lots are in the table",
+   "proof": "https://portal.werchota.ai/painting-gaps-20270102/",
+   "data": [],
+   "check": [
+    "Open a link in the last column of the table. It leads to the old catalogue.",
+    "Compare the words, the size and the signature with the museum’s own page.",
+    "For Copenhagen and MNR 954, compare the plate with today’s photograph."
+   ]
+  },
+  {
    "id": "museum-gaps",
    "group": "art",
    "folder": "museum-gaps",
@@ -1322,6 +1361,10 @@
   }
  ],
  "news": [
+  {
+   "date": "2027-01-02",
+   "text": "New: [six paintings that seem to appear in sale catalogues of 1935 to 1943](painting-gaps-2027/). Open questions, no claim about ownership."
+  },
   {
    "date": "2027-01-02",
    "text": "New: [a threat in secret letters in a Rio newspaper, March 1909](cipher-notice-rio-1909/). Two halves of the alphabet change places."

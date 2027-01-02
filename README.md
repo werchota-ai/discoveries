@@ -20,6 +20,7 @@ Newest first in each topic. Every find has its own folder with the same five sec
 | [Two asteroids in the official catalogue are probably one known moon of Jupiter](jupiter-moon-ananke/) | Two entries in the asteroid register seem to be one moon of Jupiter that has been known since 1951. | Solid | 21 Dec 2026 |
 | [Two asteroids beyond Neptune may have been photographed years before they were found](two-far-asteroids/) | Old archive photos seem to show two distant asteroids years before they were discovered. | Likely | 14 Dec 2026 |
 | **Paintings** | | | |
+| [Six paintings in public hands seem to appear in four sale catalogues of 1935 to 1943](painting-gaps-2027/) | Six paintings in Germany, France, Denmark and the USA seem to appear in old auction catalogues. Their public histories do not name these sales. | Likely | 1 Jan 2027 |
 | [Old catalogues seem to add to, or correct, the records of 14 museum paintings](museum-gaps/) | Old auction catalogues and files seem to add or correct something for 14 paintings in eight museums. | Likely | 23 Dec 2026 |
 | [Twelve works in three Vienna museums are probably in auction catalogues of 1939 to 1944](vienna-museums/) | Old catalogue photos give an auction and a lot number for works whose past is not clear. | Likely | 23 Dec 2026 |
 | [Six more museum paintings very probably have a missing wartime chapter](wartime-paintings/) | Six works in New York, Montreal and Stockholm match photos of art that Nazi officials took or bought. | Likely | 22 Dec 2026 |
@@ -53,7 +54,7 @@ Newest first in each topic. Every find has its own folder with the same five sec
 | Word | What it means | Finds |
 |---|---|---|
 | **Solid** | The find holds in two separate ways, for example a sealed test and an independent repeat. | 10 |
-| **Likely** | Our own checks passed, but one independent proof is missing. | 16 |
+| **Likely** | Our own checks passed, but one independent proof is missing. | 17 |
 | **Early lead** | It fits, but there is too little to call it a find. | 3 |
 | **Known before us** | Somebody was first, and we name them. | 1 |
 | **Confirmed** | Someone outside our team has checked it and agrees. No find is here yet. | 0 |
@@ -82,6 +83,7 @@ The dated news, the open corrections and the clear labels were inspired by [Bran
 ## News
 
 <!-- news -->
+- **2 Jan 2027:** New: [six paintings that seem to appear in sale catalogues of 1935 to 1943](painting-gaps-2027/). Open questions, no claim about ownership.
 - **2 Jan 2027:** New: [a threat in secret letters in a Rio newspaper, March 1909](cipher-notice-rio-1909/). Two halves of the alphabet change places.
 - **2 Jan 2027:** Update: 22 of our 142 matches on the [open list of lost asteroids](lost-asteroids-open-list/) are now completely in the Minor Planet Center’s data, 13 more in part. Before it was 6. We still don’t know whether that came from our report.
 - **1 Jan 2027:** New: [53 love notices in a Vienna newspaper, 1870 to 1873](cipher-ads-vienna-1870-1873/), written in pages and words of a French dictionary of 1860.
