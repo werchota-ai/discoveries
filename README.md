@@ -82,8 +82,8 @@ The dated news, the open corrections and the clear labels were inspired by [Bran
 ## News
 
 <!-- news -->
-- **2 Jan 2027:** Update: 22 of our 142 matches on the [open list of lost asteroids](lost-asteroids-open-list/) are now completely in the Minor Planet Center’s data, 13 more in part. Before it was 6. We still don’t know whether that came from our report.
 - **2 Jan 2027:** New: [a threat in secret letters in a Rio newspaper, March 1909](cipher-notice-rio-1909/). Two halves of the alphabet change places.
+- **2 Jan 2027:** Update: 22 of our 142 matches on the [open list of lost asteroids](lost-asteroids-open-list/) are now completely in the Minor Planet Center’s data, 13 more in part. Before it was 6. We still don’t know whether that came from our report.
 - **1 Jan 2027:** New: [53 love notices in a Vienna newspaper, 1870 to 1873](cipher-ads-vienna-1870-1873/), written in pages and words of a French dictionary of 1860.
 - **30 Dec 2026:** New: secret notices from [New York and Chicago](cipher-ads-new-york-1876/), [Oslo](cipher-ads-oslo-1913/), [Gothenburg](cipher-ads-gothenburg-1874/) and [Copenhagen](cipher-ads-copenhagen-1866/), each with the coded text, the key and a small program.
 - **30 Dec 2026:** Others published some of the same notices at about the same time: ajbeling (New York), bryceadams (Oslo and Gothenburg) and coforfe ([Madrid](cipher-ads-madrid-1891-1909/)). Each of these entries now names them, with both times.

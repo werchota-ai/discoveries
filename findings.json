@@ -524,7 +524,7 @@
     "Mark Vladimir Prizmic read four other coded notes from Rio, printed in the Jornal do Commercio from 1871 to 1876 ([“Já sei tudo”, Zenodo, 28 December 2026](https://zenodo.org/records/25743358)).",
     "Alessandra El Far wrote about love notes in the same newspaper in the 1870s ([Revista Brasileira de História, 2017](https://www.scielo.br/j/rbh/a/cYsVFNnzjhG76VCZrQCDnRh/))."
    ],
-   "weak_points": "It is one notice, not a series. It names 10 or 15 March, but it was printed on 17 and 18 March: handed in late, or the wrong month. The type-setter made mistakes, about one letter in 40. We do not know who wrote it, or how it ended. Brazil’s National Library does not let programs search its newspaper pages, so other newspapers are not checked. Both readers were AIs; no Portuguese speaker has checked the reading.",
+   "weak_points": "It is one notice, not a series. It names 10 or 15 March, but it was printed on 17 and 18 March: handed in late, or the wrong month. The type-setter made mistakes, about one letter in 40. We do not know who wrote it, or how it ended. Brazil’s National Library does not let programs search its newspaper pages, so other newspapers are not checked. All readers were AIs, a third one checked the Portuguese; no native speaker has done so yet.",
    "identifiers": "Correio da Manhã, Rio de Janeiro, no. 2801 (17 March 1909) and no. 2802 (18 March 1909), page 3; Internet Archive, CorreioDaManha_RJ_1909_02801 and CorreioDaManha_RJ_1909_02802",
    "proof": "https://portal.werchota.ai/rio-1909-20270102/",
    "data": [
@@ -1324,11 +1324,11 @@
  "news": [
   {
    "date": "2027-01-02",
-   "text": "Update: 22 of our 142 matches on the [open list of lost asteroids](lost-asteroids-open-list/) are now completely in the Minor Planet Center’s data, 13 more in part. Before it was 6. We still don’t know whether that came from our report."
+   "text": "New: [a threat in secret letters in a Rio newspaper, March 1909](cipher-notice-rio-1909/). Two halves of the alphabet change places."
   },
   {
    "date": "2027-01-02",
-   "text": "New: [a threat in secret letters in a Rio newspaper, March 1909](cipher-notice-rio-1909/). Two halves of the alphabet change places."
+   "text": "Update: 22 of our 142 matches on the [open list of lost asteroids](lost-asteroids-open-list/) are now completely in the Minor Planet Center’s data, 13 more in part. Before it was 6. We still don’t know whether that came from our report."
   },
   {
    "date": "2027-01-01",

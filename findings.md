@@ -449,7 +449,7 @@ Example: `jcyhmg` reads “voltas” (you come back): J becomes V, C becomes O, 
 
 **What is not proven**
 
-It is one notice, not a series. It names 10 or 15 March, but it was printed on 17 and 18 March: handed in late, or the wrong month. The type-setter made mistakes, about one letter in 40. We do not know who wrote it, or how it ended. Brazil’s National Library does not let programs search its newspaper pages, so other newspapers are not checked. Both readers were AIs; no Portuguese speaker has checked the reading.
+It is one notice, not a series. It names 10 or 15 March, but it was printed on 17 and 18 March: handed in late, or the wrong month. The type-setter made mistakes, about one letter in 40. We do not know who wrote it, or how it ended. Brazil’s National Library does not let programs search its newspaper pages, so other newspapers are not checked. All readers were AIs, a third one checked the Portuguese; no native speaker has done so yet.
 
 ### Vienna 1870 to 1873: “Today sad news, the French beaten!”, 53 love notices written in page and word numbers
 
@@ -1018,8 +1018,8 @@ No manuscript expert has checked the pair, and our literature search is not comp
 
 ## News
 
-- **2 Jan 2027:** Update: 22 of our 142 matches on the [open list of lost asteroids](https://github.com/werchota-ai/discoveries/blob/main/lost-asteroids-open-list/) are now completely in the Minor Planet Center’s data, 13 more in part. Before it was 6. We still don’t know whether that came from our report.
 - **2 Jan 2027:** New: [a threat in secret letters in a Rio newspaper, March 1909](https://github.com/werchota-ai/discoveries/blob/main/cipher-notice-rio-1909/). Two halves of the alphabet change places.
+- **2 Jan 2027:** Update: 22 of our 142 matches on the [open list of lost asteroids](https://github.com/werchota-ai/discoveries/blob/main/lost-asteroids-open-list/) are now completely in the Minor Planet Center’s data, 13 more in part. Before it was 6. We still don’t know whether that came from our report.
 - **1 Jan 2027:** New: [53 love notices in a Vienna newspaper, 1870 to 1873](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-vienna-1870-1873/), written in pages and words of a French dictionary of 1860.
 - **30 Dec 2026:** New: secret notices from [New York and Chicago](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-new-york-1876/), [Oslo](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-oslo-1913/), [Gothenburg](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-gothenburg-1874/) and [Copenhagen](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-copenhagen-1866/), each with the coded text, the key and a small program.
 - **30 Dec 2026:** Others published some of the same notices at about the same time: ajbeling (New York), bryceadams (Oslo and Gothenburg) and coforfe ([Madrid](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-madrid-1891-1909/)). Each of these entries now names them, with both times.

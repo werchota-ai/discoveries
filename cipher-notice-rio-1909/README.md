@@ -41,7 +41,7 @@ Alessandra El Far wrote about love notes in the same newspaper in the 1870s ([Re
 
 ## What is not proven
 
-It is one notice, not a series. It names 10 or 15 March, but it was printed on 17 and 18 March: handed in late, or the wrong month. The type-setter made mistakes, about one letter in 40. We do not know who wrote it, or how it ended. Brazil’s National Library does not let programs search its newspaper pages, so other newspapers are not checked. Both readers were AIs; no Portuguese speaker has checked the reading.
+It is one notice, not a series. It names 10 or 15 March, but it was printed on 17 and 18 March: handed in late, or the wrong month. The type-setter made mistakes, about one letter in 40. We do not know who wrote it, or how it ended. Brazil’s National Library does not let programs search its newspaper pages, so other newspapers are not checked. All readers were AIs, a third one checked the Portuguese; no native speaker has done so yet.
 
 ## How to check it yourself
 
