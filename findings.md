@@ -18,7 +18,7 @@ This file is built from findings.json. Please do not edit it by hand.
 
 | Find | How sure | Status | Outside contact | Full proof |
 |---|---|---|---|---|
-| Open list: 142 lost asteroids and comets may have turned up again | Likely | Candidate | Reported to the Minor Planet Center. 6 are now in its data, and we don’t know whether that came from our report | https://portal.werchota.ai/asteroid-list/ |
+| Open list: 142 lost asteroids and comets may have turned up again | Likely | Candidate | Reported to the Minor Planet Center. 22 are now in its data, and we don’t know whether that came from our report | https://portal.werchota.ai/asteroid-list/ |
 | 80 faint asteroids in public telescope pictures that match nothing on record | Likely | Candidate | Not yet reported to the Minor Planet Center, which must first accept us as a submitter | https://github.com/werchota-ai/discoveries/tree/main/faint-asteroids-2025 |
 | 2,800 groups of unidentified sightings that each fit one asteroid orbit | Likely | Candidate | Not sent to the Minor Planet Center | https://github.com/werchota-ai/discoveries/tree/main/unlinked-asteroid-sightings |
 | Jupiter’s lost moon appears in three later sightings that nobody had named | Likely | Candidate | Reported to the Minor Planet Center on 22 December 2026, no answer yet | https://portal.werchota.ai/space-finds/lost-moon.html |
@@ -55,7 +55,7 @@ Telescopes record far more than anyone can sort. We looked for objects in pictur
 
 ### Open list: 142 lost asteroids and comets may have turned up again
 
-- Status: **Candidate**. Reported to the Minor Planet Center. 6 are now in its data, and we don’t know whether that came from our report.
+- Status: **Candidate**. Reported to the Minor Planet Center. 22 are now in its data, and we don’t know whether that came from our report.
 - How sure: **Likely**. Every line has its own result. 41 of the 142 have not passed our stricter test so far.
 - Found: 24 Dec 2026
 - Identifiers: Names of all asteroids and comets are in the list; Isolated Tracklet File of the Minor Planet Center
@@ -65,12 +65,12 @@ Telescopes record far more than anyone can sort. We looked for objects in pictur
 - Data: [Everything, with all sightings (JSON)](https://portal.werchota.ai/asteroid-list/matches.json)
 - Data: [The checking program (Python)](https://portal.werchota.ai/asteroid-list/check_match.py)
 
-Telescopes see many asteroids for only a few weeks and then lose them. When a nameless sighting from another year fits the path of a lost one, we report the match to the Minor Planet Center, the world’s register of asteroids, and list it. The list keeps changing, so it lives on our website and this folder explains its files. The numbers here are from 24 December 2026, 19:35 CET.
+Telescopes see many asteroids for only a few weeks and then lose them. When a nameless sighting from another year fits the path of a lost one, we report the match to the Minor Planet Center, the world’s register of asteroids, and list it. The list keeps changing, so it lives on our website and this folder explains its files. The numbers here are from 2 January 2027, 02:01 CET.
 
 **What we found**
 
 - 142 matches are on the list, 3 of them comets. We have reported 143, and 1 is held back
-- 6 of them are now in the Center’s data
+- 22 of them are now completely in the Center’s data, 13 more in part (2 January 2027)
 - Typically 7 years passed without a sighting. The longest silence lasted 22 years
 
 **How we tested it**
@@ -82,7 +82,7 @@ Telescopes see many asteroids for only a few weeks and then lose them. When a na
 
 **What is not proven**
 
-We reported the matches before the stricter test was done, and 41 of the 142 have not passed it so far. Not proven isn’t the same as wrong: often the new nights are too few or too close together to rule out chance. A match brings no discovery credit, because the asteroid keeps its name and its discoverer. Others search the same public data, and so does the Center itself. The Center decides.
+We reported the matches before the stricter test was done, and 38 of the 142 have not passed it so far and are not completely in the Center’s data either. Not proven isn’t the same as wrong: often the new nights are too few or too close together to rule out chance. A match brings no discovery credit, because the asteroid keeps its name and its discoverer. Others search the same public data, and so does the Center itself. The Center decides.
 
 ### 80 faint asteroids in public telescope pictures that match nothing on record
 
@@ -1018,6 +1018,7 @@ No manuscript expert has checked the pair, and our literature search is not comp
 
 ## News
 
+- **2 Jan 2027:** Update: 22 of our 142 matches on the [open list of lost asteroids](https://github.com/werchota-ai/discoveries/blob/main/lost-asteroids-open-list/) are now completely in the Minor Planet Center’s data, 13 more in part. Before it was 6. We still don’t know whether that came from our report.
 - **2 Jan 2027:** New: [a threat in secret letters in a Rio newspaper, March 1909](https://github.com/werchota-ai/discoveries/blob/main/cipher-notice-rio-1909/). Two halves of the alphabet change places.
 - **1 Jan 2027:** New: [53 love notices in a Vienna newspaper, 1870 to 1873](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-vienna-1870-1873/), written in pages and words of a French dictionary of 1860.
 - **30 Dec 2026:** New: secret notices from [New York and Chicago](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-new-york-1876/), [Oslo](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-oslo-1913/), [Gothenburg](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-gothenburg-1874/) and [Copenhagen](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-copenhagen-1866/), each with the coded text, the key and a small program.

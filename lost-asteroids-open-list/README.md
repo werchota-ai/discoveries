@@ -1,19 +1,19 @@
 # Open list: 142 lost asteroids and comets may have turned up again
 
-**Status: Candidate.** Reported to the Minor Planet Center. 6 are now in its data, and we don’t know whether that came from our report.
+**Status: Candidate.** Reported to the Minor Planet Center. 22 are now in its data, and we don’t know whether that came from our report.
 
 **Certainty: Likely.** Every line has its own result. 41 of the 142 have not passed our stricter test so far.
 
 ## In plain words
 
-Telescopes see many asteroids for only a few weeks and then lose them. When a nameless sighting from another year fits the path of a lost one, we report the match to the Minor Planet Center, the world’s register of asteroids, and list it. The list keeps changing, so it lives on our website and this folder explains its files. The numbers here are from 24 December 2026, 19:35 CET.
+Telescopes see many asteroids for only a few weeks and then lose them. When a nameless sighting from another year fits the path of a lost one, we report the match to the Minor Planet Center, the world’s register of asteroids, and list it. The list keeps changing, so it lives on our website and this folder explains its files. The numbers here are from 2 January 2027, 02:01 CET.
 
 ## In depth
 
 ### What we found
 
 - 142 matches are on the list, 3 of them comets. We have reported 143, and 1 is held back
-- 6 of them are now in the Center’s data
+- 22 of them are now completely in the Center’s data, 13 more in part (2 January 2027)
 - Typically 7 years passed without a sighting. The longest silence lasted 22 years
 
 ### How we tested it
@@ -32,7 +32,7 @@ Telescopes see many asteroids for only a few weeks and then lose them. When a na
 
 ## What is not proven
 
-We reported the matches before the stricter test was done, and 41 of the 142 have not passed it so far. Not proven isn’t the same as wrong: often the new nights are too few or too close together to rule out chance. A match brings no discovery credit, because the asteroid keeps its name and its discoverer. Others search the same public data, and so does the Center itself. The Center decides.
+We reported the matches before the stricter test was done, and 38 of the 142 have not passed it so far and are not completely in the Center’s data either. Not proven isn’t the same as wrong: often the new nights are too few or too close together to rule out chance. A match brings no discovery credit, because the asteroid keeps its name and its discoverer. Others search the same public data, and so does the Center itself. The Center decides.
 
 ## How to check it yourself
 

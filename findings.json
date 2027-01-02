@@ -35,11 +35,11 @@
    "certainty_reason": "Every line has its own result. 41 of the 142 have not passed our stricter test so far.",
    "found": "2026-12-24",
    "status": "Candidate",
-   "status_detail": "Reported to the Minor Planet Center. 6 are now in its data, and we don’t know whether that came from our report",
-   "summary": "Telescopes see many asteroids for only a few weeks and then lose them. When a nameless sighting from another year fits the path of a lost one, we report the match to the Minor Planet Center, the world’s register of asteroids, and list it. The list keeps changing, so it lives on our website and this folder explains its files. The numbers here are from 24 December 2026, 19:35 CET.",
+   "status_detail": "Reported to the Minor Planet Center. 22 are now in its data, and we don’t know whether that came from our report",
+   "summary": "Telescopes see many asteroids for only a few weeks and then lose them. When a nameless sighting from another year fits the path of a lost one, we report the match to the Minor Planet Center, the world’s register of asteroids, and list it. The list keeps changing, so it lives on our website and this folder explains its files. The numbers here are from 2 January 2027, 02:01 CET.",
    "facts": [
     "142 matches are on the list, 3 of them comets. We have reported 143, and 1 is held back",
-    "6 of them are now in the Center’s data",
+    "22 of them are now completely in the Center’s data, 13 more in part (2 January 2027)",
     "Typically 7 years passed without a sighting. The longest silence lasted 22 years"
    ],
    "tests": [
@@ -48,7 +48,7 @@
     "The new sightings are moved to 100 wrong places in the sky. A match passes if at most 1 of them fits too",
     "Our public program rejected the one match we had made wrong on purpose"
    ],
-   "weak_points": "We reported the matches before the stricter test was done, and 41 of the 142 have not passed it so far. Not proven isn’t the same as wrong: often the new nights are too few or too close together to rule out chance. A match brings no discovery credit, because the asteroid keeps its name and its discoverer. Others search the same public data, and so does the Center itself. The Center decides.",
+   "weak_points": "We reported the matches before the stricter test was done, and 38 of the 142 have not passed it so far and are not completely in the Center’s data either. Not proven isn’t the same as wrong: often the new nights are too few or too close together to rule out chance. A match brings no discovery credit, because the asteroid keeps its name and its discoverer. Others search the same public data, and so does the Center itself. The Center decides.",
    "identifiers": "Names of all asteroids and comets are in the list; Isolated Tracklet File of the Minor Planet Center",
    "proof": "https://portal.werchota.ai/asteroid-list/",
    "data": [
@@ -1322,6 +1322,10 @@
   }
  ],
  "news": [
+  {
+   "date": "2027-01-02",
+   "text": "Update: 22 of our 142 matches on the [open list of lost asteroids](lost-asteroids-open-list/) are now completely in the Minor Planet Center’s data, 13 more in part. Before it was 6. We still don’t know whether that came from our report."
+  },
   {
    "date": "2027-01-02",
    "text": "New: [a threat in secret letters in a Rio newspaper, March 1909](cipher-notice-rio-1909/). Two halves of the alphabet change places."
