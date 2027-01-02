@@ -27,7 +27,7 @@ Newest first in each topic. Every find has its own folder with the same five sec
 | [Ten museum paintings whose photo is the wrong way round](mirrored-museum-photos/) | Ten public photos of paintings are mirror images, most likely a slip when they were scanned. | Solid | 22 Dec 2026 |
 | [A painting at the Met appears to be one the Nazis seized in Vienna in 1938](met-brest-1773/) | The cracks in the paint match a photograph taken in Vienna about 1938. | Likely | 21 Dec 2026 |
 | **Ciphers** | | | |
-| [Rome 1899 to 1907: “Could I fly into your arms!”, 50 love notes in the small ads, partly in code](cipher-ads-rome-1899-1907/) | Between 1899 and 1907 fifty love notes appeared in the small ads of Il Popolo Romano, a daily newspaper in Rome. Most of the text is plain Italian. Names and delicate words are in code, and three notices of August 1900 are mostly or fully in code. One letter stands for another, always the same. | Solid | 2 Jan 2027 |
+| [Rome 1899 to 1907: “Could I fly into your arms!”, 56 love notes in the small ads, partly in code](cipher-ads-rome-1899-1907/) | Between 1899 and 1907 fifty-six love notes appeared in the small ads of Il Popolo Romano, a daily newspaper in Rome. Most of the text is plain Italian. Names and delicate words are in code, and four notices of August and September 1900 are mostly or fully in code. Then the newspaper said that code was not allowed. One letter stands for another, always the same. | Solid | 2 Jan 2027 |
 | [Rio de Janeiro 1909: “Either you come back on the first steamer, or I will compromise you”, a threat in secret letters](cipher-notice-rio-1909/) | On two days in March 1909 a newspaper in Rio de Janeiro printed a notice in secret letters. Two halves of an alphabet change places. It is a threat: the other person must come back by ship, or the writer will make her husband leave her. | Solid | 1 Jan 2027 |
 | [Vienna 1870 to 1873: “Today sad news, the French beaten!”, 53 love notices written in page and word numbers](cipher-ads-vienna-1870-1873/) | For three years one writer sent secret notices to a woman through a Vienna newspaper. The numbers are pages and words of a French dictionary of 1860. We found the book half an hour after this page went online, and it corrected some of our words. | Solid | 1 Jan 2027 |
 | [New York and Chicago 1871 to 1879: “Letter concealed in box of bonbon 14th by express”](cipher-ads-new-york-1876/) | Five short coded notices in two American newspapers can be read with four simple keys. One was published by somebody else hours before us. | Likely | 26 Dec 2026 |
@@ -84,7 +84,7 @@ The dated news, the open corrections and the clear labels were inspired by [Bran
 ## News
 
 <!-- news -->
-- **2 Jan 2027:** New: [50 love notes in the small ads of a Rome newspaper, 1899 to 1907](cipher-ads-rome-1899-1907/), partly in code.
+- **2 Jan 2027:** New: [56 love notes in the small ads of a Rome newspaper, 1899 to 1907](cipher-ads-rome-1899-1907/), partly in code.
 - **2 Jan 2027:** New: [six paintings that seem to appear in sale catalogues of 1935 to 1943](painting-gaps-2027/). Open questions, no claim about ownership.
 - **2 Jan 2027:** New: [a threat in secret letters in a Rio newspaper, March 1909](cipher-notice-rio-1909/). Two halves of the alphabet change places.
 - **2 Jan 2027:** Update: 22 of our 142 matches on the [open list of lost asteroids](lost-asteroids-open-list/) are now completely in the Minor Planet Center’s data, 13 more in part. Before it was 6. We still don’t know whether that came from our report.
