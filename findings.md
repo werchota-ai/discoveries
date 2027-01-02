@@ -31,6 +31,7 @@ This file is built from findings.json. Please do not edit it by hand.
 | Six more museum paintings very probably have a missing wartime chapter | Likely | Candidate | No museum has confirmed it | https://portal.werchota.ai/wartime-paintings/ |
 | Ten museum paintings whose photo is the wrong way round | Solid | Candidate | The owners of the photos have not confirmed it yet | https://github.com/werchota-ai/discoveries/tree/main/mirrored-museum-photos |
 | A painting at the Met appears to be one the Nazis seized in Vienna in 1938 | Likely | Candidate | We wrote to the museum on 21 December 2026. No outside specialist has confirmed it | https://portal.werchota.ai/brest-1773/ |
+| Rome 1899 to 1907: “Could I fly into your arms!”, 50 love notes in the small ads, partly in code | Solid | Passed our sealed test | As far as we could find on 2 January 2027, nobody has described or read this series | https://portal.werchota.ai/rome-1899-1907-20270102/ |
 | Rio de Janeiro 1909: “Either you come back on the first steamer, or I will compromise you”, a threat in secret letters | Solid | Candidate | As far as we could find on 1 January 2027, nobody has described or read this notice. Other Rio newspapers of March 1909 are not checked | https://portal.werchota.ai/rio-1909-20270102/ |
 | Vienna 1870 to 1873: “Today sad news, the French beaten!”, 53 love notices written in page and word numbers | Solid | Passed our sealed test | Only our own checks. As far as we could find on 1 January 2027, nobody has described or read this series | https://portal.werchota.ai/vienna-1870-1873-20270101/ |
 | New York and Chicago 1871 to 1879: “Letter concealed in box of bonbon 14th by express” | Likely | Candidate | Only our own checks. For four of the five we found no earlier solution; ajbeling published the notice of 15 September 1874 a few hours before our page | https://portal.werchota.ai/new-york-1876/ |
@@ -447,6 +448,50 @@ No conservator has compared the two. A second version of the picture has to be r
 ## Ciphers
 
 In the 19th century, couples who could not meet openly used the personal ads. Many of these messages had stayed unread, as far as we know.
+
+### Rome 1899 to 1907: “Could I fly into your arms!”, 50 love notes in the small ads, partly in code
+
+- Status: **Passed our sealed test**. As far as we could find on 2 January 2027, nobody has described or read this series.
+- How sure: **Solid**. The key came from one notice and reads the others, and a second AI reader found the same key without help. Open is who the people were and how it ended.
+- Found: 2 Jan 2027
+- Page public since: 2 January 2027, 07:46 CET
+- Identifiers: Il Popolo Romano, Rome, 6 February 1899 to 10 December 1907; Internet Archive, collection ilpopoloromano, items TO00191258_1899_00036 to TO00191258_1907_00341
+- Full proof: https://portal.werchota.ai/rome-1899-1907-20270102/
+- Folder: https://github.com/werchota-ai/discoveries/tree/main/cipher-ads-rome-1899-1907
+- Data: [All 50 notices with our English translation (CSV)](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-rome-1899-1907/notices.csv)
+- Data: [Small program with the key (Python)](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-rome-1899-1907/decode.py)
+
+The notices stand in the column “Corrispondenze”, mostly on page 4, from 6 February 1899 to 10 December 1907. The heading is mostly “Bori”. 19 code letters are known; U for Z stands in one word only.
+
+**What we found**
+
+- 29 August 1900, all in code: “Did you see message number two hundred and twenty-nine? I imagine you healthy, as I am … Could I fly into your arms! My God, how happy I would make you!”
+- The newspaper of 20 August 1900 is no. 229, and it holds a notice in the same key
+- 22 December 1900, in plain Italian: “I would rather have died than suffer so many humiliations. How wrongly you judge me!”
+- 10 December 1907, the last notice we found: “Please collect the letter at the post office”
+- Until October 1899 the writer uses male forms, from 4 November 1899 female ones. In two coded notices of August 1900 the reader is a woman. Perhaps the plain text was a disguise
+- A second pair, “Iside”, used another code in the same column in August and September 1899: every letter moved one step
+- Left out on purpose: surnames, one address, a go-between and a few private lines
+
+Example: `maboza` reads “felice” (happy): M becomes F, A becomes E, B becomes L, O becomes I, Z becomes C.
+
+**How we tested it**
+
+- The key was made from one notice (29 August 1900) and fixed before the other notices were read
+- Test on 49 notices, rule written down before: 32 pass. Of the other 17, seven have too little code, seven hold names or unusual words, three run words together
+- 38.2 percent of 621 coded letters stand in words that the newspaper itself prints; the best of 1,000 random keys reaches 3.9 percent
+- A second AI reader got 28 coded texts without language or key: same language, same key, 992 of 992 letters the same
+- One notice (10 December 1907) was found after the test and is counted apart
+
+**Published by others**
+
+- Bryce Adams read a love notice in the Gazzetta Ferrarese of 1886 ([cyphersolver no. 5539, 30 December 2026](https://github.com/dbourdeau/cyphersolver/issues/5539)).
+- TheLightningCount read two notices in Il Piccolo, Trieste, 1909 and 1907 ([cyphersolver no. 5777](https://github.com/dbourdeau/cyphersolver/issues/5777) and [no. 5857](https://github.com/dbourdeau/cyphersolver/issues/5857), 31 December 2026).
+- Elonka Dunin, Klaus Schmeh and Dennis Müller described coded notices in French newspapers ([HistoCrypt 2024](https://dspace.ut.ee/items/4b15b2d8-617f-44b8-9cc1-a1cd1def3eac)).
+
+**What is not proven**
+
+21 of the 32 passing notices repeat only the heading and the signature in code; the new sentences rest on the three long notices, the single words and the second reader. Both readers are AI programs. That all 50 notices belong to the same two people is our assumption. Three words of 29 August 1900, “Cantu demuou afai”, look Sardinian and are not read for sure. The archive has no issues for January to June 1900 and July 1905 to June 1906, and a few notices may be missing.
 
 ### Rio de Janeiro 1909: “Either you come back on the first steamer, or I will compromise you”, a threat in secret letters
 
@@ -1054,6 +1099,7 @@ No manuscript expert has checked the pair, and our literature search is not comp
 
 ## News
 
+- **2 Jan 2027:** New: [50 love notes in the small ads of a Rome newspaper, 1899 to 1907](https://github.com/werchota-ai/discoveries/blob/main/cipher-ads-rome-1899-1907/), partly in code.
 - **2 Jan 2027:** New: [six paintings that seem to appear in sale catalogues of 1935 to 1943](https://github.com/werchota-ai/discoveries/blob/main/painting-gaps-2027/). Open questions, no claim about ownership.
 - **2 Jan 2027:** New: [a threat in secret letters in a Rio newspaper, March 1909](https://github.com/werchota-ai/discoveries/blob/main/cipher-notice-rio-1909/). Two halves of the alphabet change places.
 - **2 Jan 2027:** Update: 22 of our 142 matches on the [open list of lost asteroids](https://github.com/werchota-ai/discoveries/blob/main/lost-asteroids-open-list/) are now completely in the Minor Planet Center’s data, 13 more in part. Before it was 6. We still don’t know whether that came from our report.
